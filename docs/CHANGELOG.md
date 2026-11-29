@@ -41,3 +41,6 @@
 ## 2026-11-29
 
 - 동일 요청의 재확인 결과를 `docs/PROMPT_HISTORY.md` PH-121에 누적: 원격 이미지 12장 모두 CDN 주소 기록됨(미기록 0장). 로컬 미추적 이미지 7장은 원격에 없음. 근거: `git fetch origin` 후 `git ls-tree origin/main`, `git status --short`, `2프로필/이미지주소.md` 대조. 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`. Git 반영 전.
+- 이미지 현황 재확인: 원격 이미지 19장, CDN 주소 기록 12건, 미기록 7장. 직전 확인에서 로컬에만 있던 7장도 현재 원격에 존재하여 결과 정정. 근거: 원격 재갱신 후 `git ls-tree origin/main`과 `2프로필/이미지주소.md` 대조. 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`. Git 반영 전.
+- 이미지 7장의 jsDelivr CDN 주소를 `2프로필/이미지주소.md`에 추가(총 19건). 근거: 7개 주소 모두 HTTP HEAD 200 및 image/png 3건, image/jpeg 4건 응답 확인. 수정 파일: `2프로필/이미지주소.md`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`. Git 반영 전.
+- CDN 주소 7건 표시 요청을 `docs/PROMPT_HISTORY.md` PH-124에 누적 기록. 근거: `2프로필/이미지주소.md`의 마지막 7건 대조. 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`. Git 반영 전.
