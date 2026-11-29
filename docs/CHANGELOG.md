@@ -47,3 +47,6 @@
 
 - `2프로필/이미지주소.md`에 누락된 유기적 형태 PNG 5개의 jsDelivr CDN 주소 추가(기존 19개 포함 총 24개). 근거: `git fetch origin` 후 `git ls-tree origin/main`과 주소 목록 대조, 추가 5개 모두 HTTP HEAD 200 및 image/png 확인. 유기적 형태5.png는 main 주소 404로 정상 응답한 커밋 16514c9b729037c992622bd8575e830adb9804c6 고정 주소 사용. 사용자 제공 기록 규칙 및 요청은 `docs/PROMPT_HISTORY.md` PH-131~132에 기록. 수정 파일: `2프로필/이미지주소.md`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`. Git 반영 전.
 - 2026-11-29 10:59:34 KST: CDN 주소 기록 여부 재확인 결과를 `docs/PROMPT_HISTORY.md` PH-128에 누적. 근거: 로컬 `2프로필/이미지주소.md` 직접 확인, 최근 추가 5개 포함 총 24개 주소 존재. 주소 문서 자체는 변경 없음. 이번 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`. Git 반영 전.
+
+- 2026-11-29: `2프로필/이미지주소.md`에 신규 이미지 9개(bubble-01~04.png, hero-background.webp, hero_assets_preview.png, organic-lower.png, organic-ribbon.png, organic-upper.png)의 jsDelivr CDN 주소 추가(총 33개). 근거: `git fetch origin` 후 원격 커밋 abf17da4813b6cca1a8432ec534c4920e9305198의 이미지 목록과 기존 주소 대조, 추가 주소 9개 모두 HTTP HEAD 200 및 image/png 8개·image/webp 1개 확인. 동일 사용자 요청은 PH-132에 누적. 수정 파일: `2프로필/이미지주소.md`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`. Git 반영 전.
+- 2026-11-29 11:54:53 KST: CDN 주소 기록 재확인 결과를 `docs/PROMPT_HISTORY.md` PH-128에 누적. 근거: 로컬 `2프로필/이미지주소.md`의 신규 9개 전체 URL 문자열 존재 확인, 총 33개 주소 집계. 주소 문서 변경 없음. 이번 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`. Git 반영 전.

@@ -1964,6 +1964,11 @@ KGR.jpg 이미지도 cdn주소로 전환해서 이미지 주소에 기록해
 - 재수행 작업 상태: 완료. 동일 원문이므로 기존 항목에 누적.
 
 - 입력 시각: 2026-11-28 23:49:27 KST (요청 처리 중 확인한 시각)
+- 재입력 확인 시각: 2026-11-29 11:54:53 KST (요청 처리 중 확인한 시각; 정확한 수신 시각 확인 불가)
+- 재수행 결과: `2프로필/이미지주소.md`의 최근 추가 9개(bubble-01~04.png, hero-background.webp, hero_assets_preview.png, organic-lower.png, organic-ribbon.png, organic-upper.png)의 전체 CDN URL 문자열이 모두 존재함을 대조 확인. 문서에 기록된 CDN 주소는 총 33개. 이번에는 파일 기록 여부만 확인했으며 CDN 접속은 재검사하지 않음.
+- 재수행 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
+- 재수행 작업 상태: 완료. 동일 원문이므로 PH-128에 누적.
+
 - 수행 결과: 로컬 `2프로필/이미지주소.md`를 직접 읽어 기존 2장과 추가한 10장, 총 12장의 CDN 주소가 모두 기록되어 있음을 확인. 이전 대화의 기록 누락 3건도 대화 근거로 추가했으며 정확한 입력 시각은 확인 불가로 표시.
 - 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
 - 작업 상태: 완료
@@ -2030,6 +2035,11 @@ cdn주소로 변환한 이미지 주소가 이미지주소.md파일에 기록되
 ````
 
 ### PH-132 · 10:51:31 KST
+
+- 재입력 확인 시각: 2026-11-29 11:49:05 KST (요청 처리 중 확인한 시각; 정확한 수신 시각 확인 불가)
+- 재수행 결과: 원격 갱신 후 `2프로필/image/` 이미지 33개와 기존 CDN 주소 24개를 대조하여 신규 9개(bubble-01~04.png, hero-background.webp, hero_assets_preview.png, organic-lower.png, organic-ribbon.png, organic-upper.png)의 jsDelivr main 주소를 `2프로필/이미지주소.md`에 추가. 9개 모두 HTTP HEAD 200 및 image/png 8개·image/webp 1개 확인. 총 33개 기록, 누락 없음.
+- 재수행 수정 파일: `2프로필/이미지주소.md`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
+- 재수행 작업 상태: 완료. 동일 원문이므로 기존 항목에 누적.
 
 - 입력 시각: 2026-11-29 10:51:31 KST (요청 처리 중 확인한 시각; 정확한 수신 시각 확인 불가)
 - 수행 결과: `git fetch origin` 후 기존 `2프로필/이미지주소.md`와 원격 `2프로필/image/`의 이미지 24개를 대조하여 누락 5개(유기적 형태 1.png, 유기적 형태2.png, 유기적 형태3.png, 유기적 형태4.png, 유기적 형태5.png)의 CDN 주소 추가. 5개 모두 HTTP HEAD 200 및 image/png 응답 확인. 유기적 형태5.png의 main 주소는 404로, 정상 응답한 커밋 16514c9b729037c992622bd8575e830adb9804c6 고정 주소 사용. 총 24개 기록. 확인 범위는 기존 주소 문서가 관리하는 2프로필 이미지 폴더.
