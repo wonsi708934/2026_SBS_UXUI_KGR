@@ -50,3 +50,15 @@
 
 - 2026-11-29: `2프로필/이미지주소.md`에 신규 이미지 9개(bubble-01~04.png, hero-background.webp, hero_assets_preview.png, organic-lower.png, organic-ribbon.png, organic-upper.png)의 jsDelivr CDN 주소 추가(총 33개). 근거: `git fetch origin` 후 원격 커밋 abf17da4813b6cca1a8432ec534c4920e9305198의 이미지 목록과 기존 주소 대조, 추가 주소 9개 모두 HTTP HEAD 200 및 image/png 8개·image/webp 1개 확인. 동일 사용자 요청은 PH-132에 누적. 수정 파일: `2프로필/이미지주소.md`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`. Git 반영 전.
 - 2026-11-29 11:54:53 KST: CDN 주소 기록 재확인 결과를 `docs/PROMPT_HISTORY.md` PH-128에 누적. 근거: 로컬 `2프로필/이미지주소.md`의 신규 9개 전체 URL 문자열 존재 확인, 총 33개 주소 집계. 주소 문서 변경 없음. 이번 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`. Git 반영 전.
+
+## 2026-11-30
+
+- 엔딩 고정 영역(`pin-spacer pin-spacer-ending-highlight`)의 장식 이미지 5개 및 빈 이미지 래퍼 제거. 전용 CSS와 패럴랙스 코드 정리. 엔딩 문구와 스크롤 하이라이트 설정 유지. 수정 파일: `2프로필/index.html`, `2프로필/styles.css`, `2프로필/script.js`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`. 근거: Git diff 대조, 엔딩 footer 내 이미지 0개와 문구 존재 확인, `node --check 2프로필/script.js` 통과. 브라우저 시각 검증 미실시. 사용자 제공 기록 규칙은 PH-131에 재입력 사실 누적, 이미지 제거 요청은 PH-133에 기록. Git 반영 전.
+- 사용자 요청 “삭제 취소”에 따라 직전 엔딩 이미지 제거를 취소하고 이미지 5개, 전용 스타일 및 패럴랙스 코드를 복원. 앞선 삭제 기록은 작업 이력으로 보존하며 현재 제품 상태는 삭제 이전과 동일. 이번 복원 파일: `2프로필/index.html`, `2프로필/styles.css`, `2프로필/script.js`. 기록 파일: `docs/PROMPT_HISTORY.md`(PH-134), `docs/CHANGELOG.md`. 근거: 세 제품 파일의 `git diff --exit-code` 통과(HEAD 대비 차이 없음), `node --check 2프로필/script.js` 통과. 기록 변경은 Git 반영 전.
+- `showcase__track` 내부의 데스크톱·모니터·모바일 목업 이미지 3개 제거. 카드 및 레이아웃 구조 유지, 접근성 설명 갱신. 수정 파일: `2프로필/index.html`, `docs/PROMPT_HISTORY.md`(PH-135), `docs/CHANGELOG.md`. 근거: HTML 대상 영역 내 img 0개, 엔딩 영역 이미지 5개 유지 및 Git diff 대조. 브라우저 시각 검증 미실시. Git 반영 전.
+- 클래스 위치 안내 요청(PH-136) 기록: `rg -n`으로 `2프로필/index.html` 83행의 `li.showcase__card.showcase__card--desktop` 확인. 이번 요청에서는 제품 코드 변경 없음. 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`. Git 반영 전.
+- `back` 요소 배치 원인 안내(PH-137): HTML 83~84행에서 `</li>` 뒤에 `.back`이 있어 카드 내부가 아닌 형제 요소로 배치됨을 확인. 올바른 중첩 구조 안내. 제품 코드 변경 없음. 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`. 근거: HTML 및 `.showcase__track`의 flex 스타일 확인. Git 반영 전.
+- web-btn 클릭 코드 위치 안내(PH-138): 기존 jQuery 준비 콜백 시작 부분에 핸들러를 넣고 `.web-btn.active` CSS 선택자를 사용하도록 설명. 근거: `2프로필/script.js` 6행 및 `2프로필/styles.css` 78행 확인. 제품 코드 변경 없음. 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`. Git 반영 전.
+- 버튼 색상 코드 검토(PH-140): `2프로필/script.js`의 클래스 선택자 점 누락 확인, 클릭 대상에 active를 추가하는 코드 안내. JavaScript 구문 검사 통과, CSS active 규칙 정상 확인. HTML의 중복 li 닫는 태그도 안내. 제품 코드 변경 없음. 중단된 WEB 입력(PH-139)은 정확한 수신 시각 확인 불가로 누락 기록 보완. 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`. Git 반영 전.
+- 팝업 HTML 위치 안내(PH-141): 현재 `2프로필/index.html` 106~107행 사이(main 바깥, body 내부)에 dialog 배치 예시 제시. 버튼 위치는 유지하고 JavaScript 클릭 연결 필요성을 설명. 근거: 현재 HTML 닫는 태그 위치 확인. 제품 코드 변경 없음. 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`. Git 반영 전.
+- button 사용 질문(PH-142) 기록: HTML 85행의 기존 WEB button을 팝업 열기 용도로 사용 가능함과 dialog 및 JavaScript 연결 관계 안내. 제품 코드 변경 없음. 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`. 근거: 현재 web-btn 마크업 확인. Git 반영 전.

@@ -78,11 +78,17 @@
 </section>
 <!-- 세 번째 프레임: PC는 스크롤 연동 가로 이동, 터치 화면은 직접 넘김 -->
 <section class="showcase" aria-label="프로필 디자인 작업물">
-  <div class="showcase__viewport" tabindex="0" role="region" aria-label="작업물 3개, 좌우 방향키 또는 스크롤로 탐색">
+  <div class="showcase__viewport" tabindex="0" role="region" aria-label="작업물 영역">
     <ol class="showcase__track">
-      <li class="showcase__card showcase__card--desktop"><img src="https://cdn.jsdelivr.net/gh/wonsi708934/2026_SBS_UXUI_KGR@main/2%ED%94%84%EB%A1%9C%ED%95%84/image/%EB%AA%A8%EB%8B%88%ED%84%B01.png" alt="프로필 웹사이트의 데스크톱 화면 목업" width="1458" height="972" loading="lazy" /></li>
-      <li class="showcase__card showcase__card--monitor"><img src="https://cdn.jsdelivr.net/gh/wonsi708934/2026_SBS_UXUI_KGR@main/2%ED%94%84%EB%A1%9C%ED%95%84/image/%EB%AA%A8%EB%8B%88%ED%84%B02.png" alt="모니터에 표시된 About me. 프로필 페이지" width="1404" height="937" loading="lazy" /></li>
-      <li class="showcase__card showcase__card--mobile"><img src="https://cdn.jsdelivr.net/gh/wonsi708934/2026_SBS_UXUI_KGR@main/2%ED%94%84%EB%A1%9C%ED%95%84/image/%EB%AA%A8%EB%8B%88%ED%84%B03.png" alt="프로필 웹사이트의 모바일 반응형 화면 목업" width="1171" height="781" loading="lazy" /></li>
+      <li class="showcase__card showcase__card--desktop">
+        <div class="back">
+          <button type="button" class="web-btn">WEB</button>
+          <button type="button" class="pro-btn">PROCESS</button>
+          <button type="button" class="pdf-btn">PDF</button>
+        </div></li>
+
+      <li class="showcase__card showcase__card--monitor"></li>
+      <li class="showcase__card showcase__card--mobile"></li>
     </ol>
   </div>
 </section>
@@ -98,5 +104,6 @@
   </div>
 </footer>
 </main>
+
 </body>
 </html>

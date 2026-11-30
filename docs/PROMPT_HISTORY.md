@@ -2034,6 +2034,11 @@ cdn주소로 변환한 이미지 주소가 이미지주소.md파일에 기록되
 </INSTRUCTIONS>
 ````
 
+- 재입력 확인 시각: 2026-11-30 19:39:47 KST (처리 중 확인 시각; 정확한 수신 시각 확인 불가)
+- 재수행 결과: 사용자 제공 작업 기록 규칙과 하위 AGENTS.md를 확인하여 이번 이미지 제거 작업에 적용. 자동 제공 환경 메타데이터는 원문 기록에서 제외.
+- 재수행 수정 파일: docs/PROMPT_HISTORY.md, docs/CHANGELOG.md
+- 재수행 작업 상태: 완료. 동일 규칙 원문은 PH-131에 누적.
+
 ### PH-132 · 10:51:31 KST
 
 - 재입력 확인 시각: 2026-11-29 11:49:05 KST (요청 처리 중 확인한 시각; 정확한 수신 시각 확인 불가)
@@ -2050,4 +2055,128 @@ cdn주소로 변환한 이미지 주소가 이미지주소.md파일에 기록되
 
 ````text
 리포지터리에 올라와있는 이미지 중 cdn주소로 변환하지 못한 이미지를 cdn 주소로 변환할거야.
+````
+
+## 2026-11-30
+
+### PH-133
+
+- 입력 확인 시각: 2026-11-30 19:39:47 KST (처리 중 확인 시각; 정확한 수신 시각 확인 불가)
+- 수행 결과: GSAP ending-highlight가 고정하는 엔딩 영역의 장식 이미지 5개, 전용 CSS 및 패럴랙스 코드를 제거. 엔딩 문구와 하이라이트 설정 유지. 정적 HTML 대조 및 JavaScript 구문 검사 통과. 브라우저 시각 검증은 수행하지 않음.
+- 수정 파일: `2프로필/index.html`, `2프로필/styles.css`, `2프로필/script.js`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
+- 작업 상태: 완료
+
+원문:
+
+````text
+pin-spacer pin-spacer-ending-highlight 클래스에 들어가 있는 이미지를 삭제해줘
+````
+### PH-134
+
+- 입력 확인 시각: 2026-11-30 19:41:28 KST (처리 중 확인 시각; 정확한 수신 시각 확인 불가)
+- 수행 결과: 직전 제거한 엔딩 장식 이미지 5개, 전용 CSS, 패럴랙스 코드 및 주석을 삭제 이전 상태로 복원. 세 제품 파일의 Git diff 없음 및 JavaScript 구문 검사 통과.
+- 수정 파일: `2프로필/index.html`, `2프로필/styles.css`, `2프로필/script.js`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md` (제품 파일은 이번 작업으로 복원되어 HEAD 대비 차이 없음)
+- 작업 상태: 완료
+
+원문:
+
+````text
+삭제 취소
+````
+### PH-135
+
+- 입력 확인 시각: 2026-11-30 19:44:10 KST (처리 중 확인 시각; 정확한 수신 시각 확인 불가)
+- 수행 결과: showcase__track 안의 목업 이미지 3개를 제거. 카드와 레이아웃 구조는 유지하고 접근성 설명을 작업물 영역으로 갱신. HTML 대조로 대상 이미지 0개와 엔딩 이미지 5개 유지 확인. 브라우저 시각 검증 미실시.
+- 수정 파일: `2프로필/index.html`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
+- 작업 상태: 완료
+
+원문:
+
+````text
+showcase__track 클래스에 있는 이미지 삭제해
+````
+### PH-136
+
+- 입력 확인 시각: 2026-11-30 19:56:30 KST (처리 중 확인 시각; 정확한 수신 시각 확인 불가)
+- 수행 결과: `2프로필/index.html` 83행에서 해당 li 요소 확인. 부모는 `ol.showcase__track`. 코드 변경 없이 위치 안내.
+- 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
+- 작업 상태: 완료
+
+원문:
+
+````text
+showcase__card showcase__card--desktop 클래스를 html 코드에서 위치를 알려줘
+````
+### PH-137
+
+- 입력 확인 시각: 2026-11-30 20:07:30 KST (처리 중 확인 시각; 정확한 수신 시각 확인 불가)
+- 수행 결과: `2프로필/index.html` 83행에서 li가 먼저 닫히고 84행에 div.back이 배치되어 형제 요소가 된 것을 확인. back을 li 닫는 태그 앞에 넣는 구조를 안내. 제품 코드 변경 없음.
+- 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
+- 작업 상태: 완료
+
+원문:
+
+````text
+back 클래스가 showcase__card에 들어가야 하는데, 왜 안들어간 걸까?
+````
+### PH-138
+
+- 입력 확인 시각: 2026-11-30 20:45:02 KST (처리 중 확인 시각; 정확한 수신 시각 확인 불가)
+- 수행 결과: script.js 6행의 jQuery 준비 콜백 시작 부분, GSAP 검사 이전에 web-btn 클릭 핸들러를 넣도록 안내. active 클래스 추가 예시 및 styles.css 78행의 잘못된 선택자 `.web-btn. active`를 `.web-btn.active`로 고치는 방법 설명. 제품 코드 변경 없음.
+- 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
+- 작업 상태: 완료
+
+원문:
+
+````text
+web-btn 눌렀을 때 색깔이 변하는 js코드는 어디에 넣으면 좋을까
+````
+### PH-139
+
+- 입력 시각: 확인 불가 (PH-138 이후, PH-140 이전)
+- 수행 결과: WEB 단독 입력에 대해 확인이 필요하다는 안내 후 사용자가 턴을 중단. 제품 코드 변경 없음. 이번 후속 요청 처리 시 누락 기록 보완.
+- 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md` (후속 요청에서 기록 보완)
+- 작업 상태: 중단
+
+원문:
+
+````text
+WEB
+````
+
+### PH-140
+
+- 입력 확인 시각: 2026-11-30 20:56:01 KST (처리 중 확인 시각; 정확한 수신 시각 확인 불가)
+- 수행 결과: script.js 9~22행의 web-btn/pro-btn/pdf-btn 선택자에 클래스용 점이 빠진 것을 확인. 클릭한 버튼에 active를 추가하는 통합 예시와 중복 ready 콜백 정리 방법 안내. CSS active 선택자는 정상. HTML 88~89행의 중복 li 닫는 태그도 확인. node --check 통과로 JavaScript 구문 오류가 아닌 선택자 오류임을 확인. 제품 코드 변경 없음.
+- 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
+- 작업 상태: 완료
+
+원문:
+
+````text
+web/process/pdf를 눌렀을 때 색상 변화를 위한 코드를 넣었는데,오류가 발생한 부분을 알려줘
+````
+### PH-141
+
+- 입력 확인 시각: 2026-11-30 21:05:18 KST (처리 중 확인 시각; 정확한 수신 시각 확인 불가)
+- 수행 결과: 페이지 내부 팝업 기준으로 index.html 106행의 main 닫는 태그와 107행의 body 닫는 태그 사이에 dialog HTML을 배치하도록 안내. 버튼은 기존 위치 유지, 팝업은 카드 스크롤 영역 밖에 배치. HTML만으로 클릭 연결은 되지 않아 JavaScript showModal 연결 필요함을 설명. 제품 코드 변경 없음.
+- 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
+- 작업 상태: 완료
+
+원문:
+
+````text
+web-btn 버튼을 눌렀을 때, 팝업이 뜨게 하려면 관련 코드로 적을 html 위치를 알고싶어
+````
+### PH-142
+
+- 입력 확인 시각: 2026-11-30 21:07:35 KST (처리 중 확인 시각; 정확한 수신 시각 확인 불가)
+- 수행 결과: 현재 web-btn이 button 태그임을 확인. 팝업을 여는 버튼으로 사용 가능하며 팝업 내용은 별도 dialog에 작성하고 JavaScript로 연결해야 함을 안내. 제품 코드 변경 없음.
+- 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
+- 작업 상태: 완료
+
+원문:
+
+````text
+button코드를 사용해도 되나?
 ````

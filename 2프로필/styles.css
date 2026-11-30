@@ -64,8 +64,29 @@ ul, ol { padding: 0; margin: 0; list-style: none; }
 .showcase__track { display: flex; gap: 41px; width: max-content; padding-inline: max(40px, calc((100vw - 1400px) / 2)); }
 .showcase__card { position: relative; flex: 0 0 auto; width: 1160px; aspect-ratio: 1160 / 781; overflow: hidden; background: #ccc; scroll-snap-align: center; }
 .showcase__card img { position: absolute; max-width: none; object-fit: cover; }
-.showcase__card--desktop img { left: -12.8448%; top: -12.1639%; width: 125.6897%; height: 124.4558%; }
+.showcase__card--desktop img { left: -12.8448%; top: -12.1639%; width: 125.6897%; height: 124.4558%; position: relative;}
+.back {
+    background-color: rgba(0, 0, 0, 0.5);
+    position: absolute;
+    left: 0; top: 0; right: 0; bottom: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
 .showcase__card--monitor img { left: -10.5172%; top: -9.9872%; width: 121.0345%; height: 119.9744%; }
+
+.web-btn.active {
+color : red;
+}
+.pro-btn.active{
+color : red;
+}
+.pdf-btn.active{
+color : red;
+}
+
+
+
 .showcase__card--mobile img { left: -.4685%; top: 0; width: 100.9369%; height: 100%; }
 .showcase.is-enhanced .showcase__viewport { overflow: hidden; scroll-snap-type: none; }
 /* 네 번째 프레임: 자유 배치 그래픽과 중앙 엔딩 문구 */

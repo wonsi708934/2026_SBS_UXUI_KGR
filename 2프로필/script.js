@@ -4,6 +4,27 @@
   if (!window.jQuery) return;
 
   jQuery(async function ($) {
+
+    $(document).ready(function(){
+    $(".web-btn").click(function() {
+        $(".web-btn").addClass("active");
+    });
+});
+
+$(document).ready(function(){
+    $(".pro-btn").click(function() {
+        $(".pro-btn").addClass("active");
+    });
+});
+
+$(document).ready(function(){
+    $(".pdf-btn").click(function() {
+        $(".pdf-btn").addClass("active");
+    });
+});
+
+
+
     if (!window.gsap || !window.ScrollTrigger) return;
     gsap.registerPlugin(ScrollTrigger);
 
