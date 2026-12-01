@@ -2180,3 +2180,364 @@ web-btn 버튼을 눌렀을 때, 팝업이 뜨게 하려면 관련 코드로 적
 ````text
 button코드를 사용해도 되나?
 ````
+
+### PH-143
+
+- 입력 시각: 2026-12-01 08:56 KST
+- 수행 결과: 저장소 작업 기록 규칙을 확인하고, 후속 Figma 열람 요청 처리 시 적용함.
+- 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
+- 작업 상태: 완료
+
+원문:
+
+````text
+# AGENTS.md instructions for C:\KGR325study\2026_SBS_UXUI_KGR
+
+<INSTRUCTIONS>
+# Codex 작업 기록 규칙
+
+이 저장소에서 작업하는 Codex 에이전트는 사용자 요청을 처리할 때 다음 규칙을 따른다.
+
+1. 모든 사용자 입력을 `docs/PROMPT_HISTORY.md`에 시간순으로 기록한다. 대화만 한 경우에도 원문, 입력 시각(KST), 수행 결과, 수정 파일, 작업 상태를 남긴다.
+2. 원문이 완전히 같은 입력은 새 항목을 만들지 않고 기존 항목에 입력 시각과 결과를 추가한다. 단순히 의미가 비슷한 입력은 별도 항목으로 남긴다.
+3. 실제 변경이 확인된 파일만 수정 파일로 적는다. 변경이 없으면 `없음`, 확인할 수 없으면 `확인 불가`로 표시한다. 결과를 확인할 수 없는 과거 작업은 추측하지 않는다.
+4. 코드·디자인·문서의 주요 변경이 있으면 `docs/CHANGELOG.md`에 날짜, 변경 내용, 파일 및 확인 근거를 추가한다. Git 커밋이 없는 변경은 `Git 반영 전`으로 표시한다.
+5. 기록은 기존 내용을 보존하면서 추가·정정한다. 과거 기록을 삭제하거나 전체 문서를 새로 생성해 덮어쓰지 않는다. 정정 시에는 변경 이유와 확인 근거를 남긴다.
+6. 개인정보, 전화번호, 이메일 주소, 인증 정보, API Key, 토큰, 비밀번호 및 기타 비밀은 기록하지 않는다. 원문에 포함되면 해당 부분만 `[비공개]`로 대체한다. 세션 원본이나 도구 출력 전체를 저장소에 복사하지 않는다.
+7. 작업을 마치기 전에 두 기록 파일을 업데이트하고, 기록 내용과 실제 파일 변경을 대조한다. 기록을 위한 문서 수정만으로 제품 기능이나 디자인 코드를 변경하지 않는다.
+
+</INSTRUCTIONS>
+````
+
+### PH-144
+
+- 입력 시각: 2026-12-01 08:56 KST
+- 수행 결과: Figma `시안3` 노드(1920×3563)를 열람하고 화면과 텍스트 레이어를 확인함. 포트폴리오 표지, 자기소개, 작업물 카드와 팝업, 마무리 영역으로 구성됨.
+- 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
+- 작업 상태: 완료
+
+원문:
+
+````text
+https://www.figma.com/design/0r91pcrACup2CEBh3N4RYQ/[비공개]?node-id=553-288&t=jpgJIP7kjnstTIkw-1 읽어봐
+````
+
+### PH-145
+
+- 입력 시각: 2026-12-01 09:24 KST
+- 수행 결과: `2프로필/styles.css`의 선택자·선언·미디어 쿼리를 줄바꿈하고 들여쓰기를 통일함. 원본과 비교해 공백 외 CSS 내용 및 주석이 동일함을 확인하고 `git diff --check`를 통과함.
+- 수정 파일: `2프로필/styles.css`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
+- 작업 상태: 완료
+
+원문:
+
+````text
+2프로필 폴더 안에 있는 css를 줄바꿈해서 보기 좋게 정리해줘
+````
+
+### PH-146
+
+- 입력 시각: 2026-12-01 09:27 KST
+- 수행 결과: `2프로필/styles.css`의 기본 스타일 영역에 `button` 노멀라이즈 규칙을 추가함. 기본 모양·여백·테두리·배경을 초기화하고 글꼴과 글자색을 상속하며 클릭 커서를 지정함. `git diff --check` 통과.
+- 수정 파일: `2프로필/styles.css`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
+- 작업 상태: 완료
+
+원문:
+
+````text
+button 태그 노멀라이즈 css에 진행해줘
+````
+
+### PH-147
+
+- 입력 시각: 2026-12-01 09:47 KST
+- 수행 결과: 이름이 다른 `project-pop`과 `.project-popup`을 일치시키고, 카드의 잘림 영역 밖에 네이티브 `dialog`를 배치함. WEB·PROCESS·PDF 버튼으로 모달을 열고 닫기 버튼·Esc·바깥 클릭으로 닫도록 연결함. 팝업 크기를 화면에 맞게 조정하고 관련 버튼 CSS의 잘못된 단위와 전환값을 수정함. 브라우저에서 열기·닫기 및 모바일 390px 표시 확인, `node --check`와 `git diff --check` 통과.
+- 수정 파일: `2프로필/index.html`, `2프로필/styles.css`, `2프로필/script.js`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
+- 작업 상태: 완료
+
+원문:
+
+````text
+project-popup 코드에서 잘못된 부분 수정 보완해줘
+````
+
+### PH-148
+
+- 입력 시각: 2026-12-01 09:54 KST
+- 수행 결과: `2프로필`의 파일 구성과 HTML·CSS·JavaScript 연결을 확인함. 표지·소개·작업물·엔딩 및 팝업 구조, 반응형·애니메이션 흐름, 외부 이미지 의존성과 임시 콘텐츠를 파악함. 제품 코드 변경 없음.
+- 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`
+- 작업 상태: 완료
+
+원문:
+
+````text
+2프로필 파일을 전체적으로 먼저 파악해봐
+````
+
+### PH-149
+
+- 입력 시각: 2026-12-01 10:00 KST
+- 수행 결과: HTML 구조를 열람하고 W3C 문서의 관련 기준을 확인함. 외부 HTML 검사 연결 실패 후 실행 승인이 중단되어 검수를 완료하지 못함. 제품 파일 변경 없음.
+- 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`
+- 작업 상태: 중단
+
+원문:
+
+````text
+html 웹표준 준수하는지 검수해줘
+````
+
+### PH-150
+
+- 입력 시각: 2026-12-01 10:02 KST
+- 수행 결과: 프로필 사진·이름을 제외하고 로컬 HTML 구조·속성을 검수함. 태그 중첩, 중복 ID, ARIA 참조, 이미지 대체 텍스트, 버튼 type에서 오류를 찾지 못함. 빈 작업물 목록 항목 2개와 소개 문장의 제목 단계는 의미 구조 개선 대상으로, 이미지 크기 속성 누락 4개는 성능 권고로 구분함. W3C Nu 공식 검사기는 실행하지 못했으므로 전체 적합성 확정은 보류함. 제품 파일 변경 없음.
+- 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`
+- 작업 상태: 완료
+
+원문:
+
+````text
+html 웹표준 준수하는지 검수해줘
+단, 프로필 사진과 이름은 빼고 검수할 수 있어?
+````
+
+### PH-151
+
+- 입력 시각: 2026-12-01 10:07 KST
+- 수행 결과: 빈 항목 삭제, 단일 카드 CSS 및 가로 스크롤 조건 변경을 임시 적용했으나 후속 복구 요청에 따라 모두 되돌림. 제품 파일의 최종 상태는 이 요청 직전과 동일함. 근거: PH-152 복구 결과와 대상 코드 대조.
+- 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md` (제품 파일의 임시 변경은 복구됨)
+- 작업 상태: 취소
+
+원문:
+
+````text
+빈 <li> 오류 해결 요청
+````
+
+### PH-152
+
+- 입력 시각: 2026-12-01 10:10 KST
+- 수행 결과: 직전 요청에서 제거한 빈 `<li>` 두 개와 관련 CSS 선택자, 원래 `if (desktop)` 가로 스크롤 조건을 복구함. 팝업 등 이전 작업은 유지. `node --check`와 `git diff --check` 통과.
+- 수정 파일: `2프로필/index.html`, `2프로필/styles.css`, `2프로필/script.js`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`
+- 작업 상태: 완료
+
+원문:
+
+````text
+방금한 작업 복구해줘
+````
+
+### PH-153
+
+- 입력 시각: 2026-12-01 10:12 KST
+- 수행 결과: 입력이 중간에서 끝난 것으로 보여 CSS 문제 검토 요청으로 해석함. 수정 여부 질문에 대한 응답이 없어 보고만 진행. 작업물 버튼 hover 및 active 텍스트 대비 부족과 빈 카드의 회색 배경·스크롤 표시 문제를 확인함. CSS 선언 161개 규칙의 중복 속성은 찾지 못함. 제품 코드 변경 없음.
+- 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`
+- 작업 상태: 완료
+
+원문:
+
+````text
+css에서 발생할 수 있는 문제 작
+````
+
+### PH-154
+
+- 입력 시각: 2026-12-01 10:15 KST
+- 수행 결과: 중앙정렬 대상 확인을 요청했으나 답변이 없어 현재 구조의 팝업·작업물 카드·버튼을 각각 검토하고 CSS 방안과 제약을 설명함. 제품 코드 변경 없음.
+- 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`
+- 작업 상태: 완료
+
+원문:
+
+````text
+우선 화면에 중앙정렬 할 수 있어?  코드 수정하지 말고 여러가지 방안을 알려줘
+````
+
+### PH-155
+
+- 입력 시각: 2026-12-01 10:17 KST
+- 수행 결과: 중앙정렬 대상이 프로젝트 팝업임을 확인. 기존 `dialog`의 `position: fixed`, 뷰포트 기반 크기, `margin: auto`를 대조하고 패널 중앙정렬 및 내부 콘텐츠 정렬 방안을 설명함. 제품 코드 변경 없음.
+- 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`
+- 작업 상태: 완료
+
+원문:
+
+````text
+- 프로젝트 팝업
+````
+
+### PH-156
+
+- 입력 시각: 2026-12-01 10:21 KST
+- 수행 결과: 현재 프로젝트 팝업의 버튼 클릭, 제목 변경, 즉시 모달 표시, 배경·크기, 닫기 동작과 애니메이션 부재를 HTML·CSS·JavaScript 대조로 설명함. 제품 코드 변경 없음.
+- 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`
+- 작업 상태: 완료
+
+원문:
+
+````text
+지금 popup 재생되는 형태를 설명해봐
+````
+
+### PH-157
+
+- 입력 시각: 2026-12-01 10:29 KST
+- 수행 결과: 팝업을 열 때 클릭한 버튼의 `.back` 실제 너비·높이를 읽어 CSS 변수로 전달하고 팝업 크기에 적용함. 화면 크기 변경 시 재계산하며 뷰포트보다 큰 경우 여백을 남기고 제한함. 브라우저 1920×897 화면에서 `.back`과 팝업 모두 1083×729px, 닫기 및 버튼 상태 해제 확인. `node --check`와 `git diff --check` 통과.
+- 수정 파일: `2프로필/styles.css`, `2프로필/script.js`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`
+- 작업 상태: 완료
+
+원문:
+
+````text
+현재 팝업에서 버튼을 누르면 흰 화면이 크게 나오는데, 나는  이 popup화면 크기가 back 동일했으면 좋겠더
+````
+
+### PH-158
+
+- 입력 시각: 2026-12-01 10:33 KST
+- 수행 결과: 팝업을 `.back`과 같은 화면 좌표·크기로 표시하는 방법을 설명함. 현재 크기만 동기화하는 코드에 `getBoundingClientRect()`의 `left`·`top` 전달을 추가하고, 대화상자의 자동 중앙정렬 CSS를 해제해야 함을 안내. 제품 코드 변경 없음.
+- 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`
+- 작업 상태: 완료
+
+원문:
+
+````text
+나는 팝업 화면이 버튼을 클릭하면 back화면 위치에서 같은 사이즈로 생기게 하고 싶어. 어떻게 해야하는지 방법을 알려줘
+````
+
+### PH-159
+
+- 입력 시각: 2026-12-01 10:37 KST
+- 수행 결과: 팝업 위치·크기 변경을 준비하며 현재 코드를 확인했으나, 사용자 중단 요청으로 제품 코드는 수정하지 않음.
+- 수정 파일: `docs/PROMPT_HISTORY.md`, `2프로필/docs/PROMPT_HISTORY.md`
+- 작업 상태: 중단
+- 정정(2026-12-01 10:42 KST): 최초 기재한 입력 분은 확인 근거가 없어 정확한 시각으로 취급하지 않음. 확인 가능한 범위는 2026-12-01 10:33~10:40 KST임.
+
+원문:
+
+````text
+설명한대로 수정해줘
+````
+
+### PH-160
+
+- 입력 시각: 2026-12-01 10:38 KST
+- 수행 결과: 진행 중이던 팝업 위치·크기 변경 작업을 중단함. 제품 코드 변경 없음.
+- 수정 파일: `docs/PROMPT_HISTORY.md`, `2프로필/docs/PROMPT_HISTORY.md`
+- 작업 상태: 완료
+- 정정(2026-12-01 10:42 KST): 최초 기재한 입력 분은 확인 근거가 없어 정확한 시각으로 취급하지 않음. 확인 가능한 범위는 2026-12-01 10:33~10:40 KST임.
+
+원문:
+
+````text
+멈춰
+````
+
+### PH-161
+
+- 입력 시각: 2026-12-01 10:40 KST
+- 수행 결과: 팝업에 1440×1000px 크기, 지정한 padding과 flex 정렬을 적용함. 닫힌 `dialog`는 숨기고 열린 상태에서만 flex로 표시함. 기존 `.back` 크기 동기화 코드를 제거함. 브라우저에서 팝업 표시 크기와 계산된 스타일을 확인했고 `node --check`, `git diff --check`를 통과함.
+- 수정 파일: `2프로필/styles.css`, `2프로필/script.js`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`, `2프로필/docs/CHANGELOG.md`
+- 작업 상태: 완료
+
+원문:
+
+````text
+popup 사이즈를 display: flex;
+width: 1440px;
+height: 1000px;
+padding: 17px 21px 959px 1395px;
+justify-content: flex-end;
+align-items: center;로 맞춰줘
+````
+
+### PH-162
+
+- 입력 시각: 2026-12-01 10:44 KST
+- 수행 결과: 직전 작업(PH-161)의 1440×1000px 고정 크기, 큰 padding 및 열린 `dialog` flex 설정을 제거하고, 이전 `.back` 크기 동기화 및 뷰포트 크기 제한 방식으로 복구함. JavaScript 문법 및 Git diff 검사 통과.
+- 수정 파일: `2프로필/styles.css`, `2프로필/script.js`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`, `2프로필/docs/CHANGELOG.md`
+- 작업 상태: 완료
+
+원문:
+
+````text
+이전 작업 취소
+````
+
+### PH-163
+
+- 입력 시각: 2026-12-01 10:46 KST
+- 수행 결과: 팝업의 제목과 안내 문구를 제거하고 관련 JavaScript·CSS를 정리함. 닫기 버튼 ×와 접근성 이름은 유지함. 브라우저에서 팝업의 표시 텍스트가 ×뿐임을 확인하고 열기·닫기, 크기 및 JavaScript 문법을 검사함.
+- 수정 파일: `2프로필/index.html`, `2프로필/styles.css`, `2프로필/script.js`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`, `2프로필/docs/CHANGELOG.md`
+- 작업 상태: 완료
+
+원문:
+
+````text
+popup안 글자만 지워줘
+````
+
+### PH-164
+
+- 입력 시각: 2026-12-01 10:52 KST
+- 수행 결과: 이전 브라우저 테스트 주소 `http://127.0.0.1:8765/`에서 동일한 연결 거부 오류를 재현함. 프로젝트 파일에 localhost 주소·새 창 이동·iframe 참조가 없고, 이 주소의 임시 테스트 서버가 종료되어 있었음을 확인함. 서버 재시작 후 HTTP 200 및 브라우저 페이지 로딩을 확인함. 사용자가 본 주소가 다른 경우 해당 주소의 원인은 미확인.
+- 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`
+- 작업 상태: 완료 (이전 테스트 주소 기준)
+
+원문:
+
+````text
+ERR_CONNECTION_REFUSED 오류 안내가 나왔어. 어디서 발생한 문제인지 찾아봐
+````
+
+### PH-165
+
+- 입력 시각: 2026-12-01 11:24 KST
+- 수행 결과: 현재 팝업이 닫기 버튼만 포함하는 구조임을 확인하고, 이미지 컨테이너 추가와 이미지 크기·비율 지정 방법을 안내함. 제품 코드 변경 없음.
+- 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`
+- 작업 상태: 완료
+
+원문:
+
+````text
+popup 안에 이미지를 넣을 공간을 만들고 싶은데, 어떻게 하면 되는지 설명해줘
+````
+
+### PH-166
+
+- 입력 시각: 2026-12-01 11:31 KST
+- 수행 결과: 팝업 안에 빈 이미지 영역을 추가하고 영역 크기·배경·향후 이미지 비율 유지 규칙을 설정함. 닫기 버튼이 영역 위에 표시되도록 조정함. 브라우저에서 영역 표시, 이미지 0개, 팝업 열기·닫기 및 기존 크기를 확인함.
+- 수정 파일: `2프로필/index.html`, `2프로필/styles.css`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`, `2프로필/docs/CHANGELOG.md`
+- 작업 상태: 완료
+
+원문:
+
+````text
+일단 만들어봐
+````
+
+### PH-167
+
+- 입력 시각: 2026-12-01 11:32 KST
+- 수행 결과: 팝업 안 이미지 자리 요소를 추가하고 2px 빨간 테두리를 적용함. 브라우저에서 팝업 안쪽 1033×639px 영역과 빨간 테두리, 기존 팝업 크기 및 닫기 버튼 표시를 확인함.
+- 수정 파일: `2프로필/index.html`, `2프로필/styles.css`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`, `2프로필/docs/CHANGELOG.md`
+- 작업 상태: 완료
+
+원문:
+
+````text
+이미지가 들어갈 공간을 빨간색 선으로 표시
+````
+
+### PH-168
+
+- 입력 시각: 2026-12-01 11:46 KST
+- 수행 결과: JavaScript에서 `%`의 나머지가 0인지 비교하는 `if` 조건문과 중괄호 안에 실행할 코드를 작성하는 예시를 안내함. 제품 코드 변경 없음.
+- 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`
+- 작업 상태: 완료
+
+원문:
+
+````text
+if (나머지 연산자 식==0 ){ 더이상 어떤 걸 써야 할지 모르겠어
+````

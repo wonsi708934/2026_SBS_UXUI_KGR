@@ -288,3 +288,178 @@ https://khjsbs324.github.io/scroll-animation-lab/
 - 검증 결과: 실제 브라우저 1440×950 및 1920×800에서 마지막 이미지 도달·유지 중간·고정 해제 직전까지 세 번째 카드가 완전히 표시되고 풋터는 화면 아래에 있음을 확인함. 유지 거리는 각각 약 808px/680px. 고정 종료 후 풋터로 정상 전환됨. End 키로 마지막 이미지에 도달한 상태에서도 고정 유지 확인. 390px에서 데스크톱 고정 해제 및 직접 가로 스크롤 유지. 브라우저 JS 오류 0개, node --check script.js 및 git diff --check 통과.
 - 최종 수정 파일: `script.js`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
 - 최종 작업 상태: 완료
+
+### 20. 프로젝트 파일 전체 구조 파악
+
+- 작업 일시: 2026-12-01 09:54 KST
+- 원문: `2프로필 파일을 전체적으로 먼저 파악해봐`
+- 수행 결과: `index.html`, `styles.css`, `script.js`, 이미지 및 기록 파일을 열람하고 화면 구성, 반응형 스타일, 애니메이션·팝업 동작, 외부 이미지 참조 및 임시 콘텐츠를 파악함. 제품 파일 변경 없음.
+- 수정 파일: `docs/PROMPT_HISTORY.md` (이 폴더 기준), 저장소 루트 `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
+- 작업 상태: 완료
+
+### 21. HTML 웹표준 검수 요청
+
+- 작업 일시: 2026-12-01 10:00 KST
+- 원문: `html 웹표준 준수하는지 검수해줘`
+- 수행 결과: HTML 구조와 관련 표준을 열람했으나 외부 HTML 검사 연결 실패 후 실행 승인이 중단되어 검수를 완료하지 못함. 제품 파일 변경 없음.
+- 수정 파일: `docs/PROMPT_HISTORY.md` (이 폴더 기준), 저장소 루트 `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
+- 작업 상태: 중단
+
+### 22. 프로필 사진·이름 제외 HTML 웹표준 검수
+
+- 작업 일시: 2026-12-01 10:02 KST
+- 원문:
+
+  ````text
+  html 웹표준 준수하는지 검수해줘
+  단, 프로필 사진과 이름은 빼고 검수할 수 있어?
+  ````
+- 수행 결과: 프로필 사진·이름 제외 로컬 구조 검사에서 태그 중첩, 중복 ID, ARIA 참조, 대체 텍스트 및 버튼 type 오류를 찾지 못함. 빈 작업물 목록 항목 2개, 소개 문장의 제목 단계, 이미지 크기 속성 4개 누락을 개선 대상으로 확인. W3C Nu 공식 검사기는 실행하지 못해 전체 적합성 확정은 보류함. 제품 파일 변경 없음.
+- 수정 파일: `docs/PROMPT_HISTORY.md` (이 폴더 기준), 저장소 루트 `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
+- 작업 상태: 완료
+
+### 23. 빈 작업물 목록 항목 정리
+
+- 작업 일시: 2026-12-01 10:07 KST
+- 원문: `빈 <li> 오류 해결 요청`
+- 수행 결과: 빈 항목 제거와 가로 스크롤 보완을 임시 적용했으나 후속 복구 요청으로 모두 원상 복구. 제품 파일 최종 상태는 요청 직전과 동일함.
+- 수정 파일: `docs/PROMPT_HISTORY.md` (이 폴더 기준), 저장소 루트 `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md` (제품 파일 임시 변경 복구)
+- 작업 상태: 취소
+
+### 24. 직전 작업 복구
+
+- 작업 일시: 2026-12-01 10:10 KST
+- 원문: `방금한 작업 복구해줘`
+- 수행 결과: 빈 `<li>` 2개, 관련 CSS 선택자와 원래 데스크톱 가로 스크롤 조건을 복구. 이전 팝업 변경은 유지. JavaScript 문법 및 Git diff 검사 통과.
+- 수정 파일: `index.html`, `styles.css`, `script.js`, `docs/PROMPT_HISTORY.md` (이 폴더 기준), 저장소 루트 `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
+- 작업 상태: 완료
+
+### 25. CSS 문제 검토 요청
+
+- 작업 일시: 2026-12-01 10:12 KST
+- 원문: `css에서 발생할 수 있는 문제 작`
+- 수행 결과: 수정 여부 질문에 대한 응답이 없어 CSS 문제 보고만 진행. 버튼 hover·active 텍스트 대비 부족, 빈 카드의 회색 배경·스크롤 표시 문제를 확인함. CSS 선언 중복은 찾지 못함. 제품 코드 변경 없음.
+- 수정 파일: `docs/PROMPT_HISTORY.md` (이 폴더 기준), 저장소 루트 `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
+- 작업 상태: 완료
+
+### 26. 화면 중앙정렬 방안 요청
+
+- 작업 일시: 2026-12-01 10:15 KST
+- 원문: `우선 화면에 중앙정렬 할 수 있어?  코드 수정하지 말고 여러가지 방안을 알려줘`
+- 수행 결과: 정렬 대상 확인을 요청했으나 답변이 없어 팝업·작업물 카드·버튼 각각의 CSS 중앙정렬 방식과 영향을 안내함. 제품 코드 변경 없음.
+- 수정 파일: `docs/PROMPT_HISTORY.md` (이 폴더 기준), 저장소 루트 `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
+- 작업 상태: 완료
+
+### 27. 중앙정렬 대상 지정
+
+- 작업 일시: 2026-12-01 10:17 KST
+- 원문: `- 프로젝트 팝업`
+- 수행 결과: 프로젝트 팝업의 현행 중앙 배치 설정을 확인하고 패널 및 내부 콘텐츠 중앙정렬 방안을 안내함. 제품 코드 변경 없음.
+- 수정 파일: `docs/PROMPT_HISTORY.md` (이 폴더 기준), 저장소 루트 `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
+- 작업 상태: 완료
+
+### 28. 프로젝트 팝업 표시 방식 설명
+
+- 작업 일시: 2026-12-01 10:21 KST
+- 원문: `지금 popup 재생되는 형태를 설명해봐`
+- 수행 결과: 현재 팝업이 버튼 클릭 시 즉시 열리고 버튼별 제목이 바뀌며 닫기 버튼·Esc·외부 클릭으로 닫히는 구조를 확인해 설명. 팝업 자체에는 별도 재생 애니메이션이 없음. 제품 코드 변경 없음.
+- 수정 파일: `docs/PROMPT_HISTORY.md` (이 폴더 기준), 저장소 루트 `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
+- 작업 상태: 완료
+
+### 29. 프로젝트 팝업 크기 조정
+
+- 작업 일시: 2026-12-01 10:29 KST
+- 원문: `현재 팝업에서 버튼을 누르면 흰 화면이 크게 나오는데, 나는  이 popup화면 크기가 back 동일했으면 좋겠더`
+- 수행 결과: 클릭한 카드의 `.back` 렌더링 크기를 팝업에 적용하고 리사이즈 시 갱신함. 팝업의 최대 크기는 뷰포트 여백 내로 제한. 브라우저 1920×897에서 `.back`과 팝업 모두 1083×729px, 닫기 동작과 선택 상태 해제 확인. JavaScript 문법·Git diff 검사 통과.
+- 수정 파일: `styles.css`, `script.js`, `docs/PROMPT_HISTORY.md` (이 폴더 기준), 저장소 루트 `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
+- 작업 상태: 완료
+
+### 30. 팝업을 back 위치에 표시하는 방법 안내
+
+- 작업 일시: 2026-12-01 10:33 KST
+- 원문: `나는 팝업 화면이 버튼을 클릭하면 back화면 위치에서 같은 사이즈로 생기게 하고 싶어. 어떻게 해야하는지 방법을 알려줘`
+- 수행 결과: `.back`의 화면 좌표와 크기를 읽어 고정 위치 팝업에 적용하고 기존 자동 중앙정렬을 해제하는 방법을 안내. 제품 코드 변경 없음.
+- 수정 파일: `docs/PROMPT_HISTORY.md` (이 폴더 기준), 저장소 루트 `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
+- 작업 상태: 완료
+
+### 31. 팝업 위치·크기 수정 요청
+
+- 작업 일시: 2026-12-01 10:37 KST
+- 원문: `설명한대로 수정해줘`
+- 수행 결과: 현재 코드를 확인했으나 사용자 중단 요청으로 제품 코드 변경 없이 중단함.
+- 수정 파일: `docs/PROMPT_HISTORY.md` (이 폴더 기준), 저장소 루트 `docs/PROMPT_HISTORY.md`
+- 작업 상태: 중단
+- 정정(2026-12-01 10:42 KST): 최초 기재한 입력 분은 확인 근거가 없어 정확한 시각으로 취급하지 않음. 확인 가능한 범위는 2026-12-01 10:33~10:40 KST임.
+
+### 32. 진행 중 작업 중단 요청
+
+- 작업 일시: 2026-12-01 10:38 KST
+- 원문: `멈춰`
+- 수행 결과: 팝업 위치·크기 변경 작업을 중단함. 제품 코드 변경 없음.
+- 수정 파일: `docs/PROMPT_HISTORY.md` (이 폴더 기준), 저장소 루트 `docs/PROMPT_HISTORY.md`
+- 작업 상태: 완료
+- 정정(2026-12-01 10:42 KST): 최초 기재한 입력 분은 확인 근거가 없어 정확한 시각으로 취급하지 않음. 확인 가능한 범위는 2026-12-01 10:33~10:40 KST임.
+
+### 33. 팝업 고정 크기와 flex 설정 요청
+
+- 작업 일시: 2026-12-01 10:40 KST
+- 원문: `popup 사이즈를 display: flex; width: 1440px; height: 1000px; padding: 17px 21px 959px 1395px; justify-content: flex-end; align-items: center;로 맞춰줘`
+- 수행 결과: 요청한 1440×1000px 크기와 padding·flex 정렬을 적용함. 열린 `dialog`에만 flex를 적용하고 사용하지 않는 `.back` 크기 동기화 코드를 제거함. 브라우저에서 표시 크기와 계산 스타일 확인, JavaScript 문법·Git diff 검사 통과.
+- 수정 파일: `styles.css`, `script.js`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md` (이 폴더 기준), 저장소 루트 `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
+- 작업 상태: 완료
+
+### 34. 직전 팝업 설정 변경 취소
+
+- 작업 일시: 2026-12-01 10:44 KST
+- 원문: `이전 작업 취소`
+- 수행 결과: 직전 1440×1000px 고정 크기·padding·flex 설정을 제거하고 이전 `.back` 크기 동기화 방식으로 복구함. JavaScript 문법 및 Git diff 검사 통과.
+- 수정 파일: `styles.css`, `script.js`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md` (이 폴더 기준), 저장소 루트 `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
+- 작업 상태: 완료
+
+### 35. 팝업 안 글자 제거
+
+- 작업 일시: 2026-12-01 10:46 KST
+- 원문: `popup안 글자만 지워줘`
+- 수행 결과: 팝업 제목·안내 문구와 관련 JavaScript·CSS를 제거함. 닫기 버튼과 접근성 이름은 유지함. 브라우저에서 표시 텍스트 ×만 남고 열기·닫기 및 크기가 유지됨을 확인함.
+- 수정 파일: `index.html`, `styles.css`, `script.js`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md` (이 폴더 기준), 저장소 루트 `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
+- 작업 상태: 완료
+
+### 36. 연결 거부 오류 원인 조사
+
+- 작업 일시: 2026-12-01 10:52 KST
+- 원문: `ERR_CONNECTION_REFUSED 오류 안내가 나왔어. 어디서 발생한 문제인지 찾아봐`
+- 수행 결과: 이전 테스트 주소 `http://127.0.0.1:8765/`에서 연결 거부를 재현함. 임시 서버가 종료된 상태였고, 프로젝트 코드에는 해당 주소로 이동시키는 부분이 없음을 확인함. 서버 재시작 후 HTTP 200 및 브라우저 로딩 확인. 사용자가 본 주소가 다른 경우 원인 미확인.
+- 수정 파일: `docs/PROMPT_HISTORY.md` (이 폴더 기준), 저장소 루트 `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
+- 작업 상태: 완료 (이전 테스트 주소 기준)
+
+### 37. 팝업 이미지 공간 추가 방법 안내
+
+- 작업 일시: 2026-12-01 11:24 KST
+- 원문: `popup 안에 이미지를 넣을 공간을 만들고 싶은데, 어떻게 하면 되는지 설명해줘`
+- 수행 결과: 팝업 안 이미지 컨테이너와 이미지 크기·비율 CSS를 추가하는 방법을 안내함. 제품 코드 변경 없음.
+- 수정 파일: `docs/PROMPT_HISTORY.md` (이 폴더 기준), 저장소 루트 `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
+- 작업 상태: 완료
+
+### 38. 팝업 이미지 영역 추가
+
+- 작업 일시: 2026-12-01 11:31 KST
+- 원문: `일단 만들어봐`
+- 수행 결과: 팝업 안에 빈 이미지 영역을 추가하고 크기·배경·이미지 비율 유지 규칙을 설정함. 닫기 버튼을 영역 위에 표시함. 브라우저에서 이미지 0개, 영역 표시, 팝업 열기·닫기 및 크기 확인.
+- 수정 파일: `index.html`, `styles.css`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md` (이 폴더 기준), 저장소 루트 `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
+- 작업 상태: 완료
+
+### 39. 이미지 공간 빨간 테두리 표시
+
+- 작업 일시: 2026-12-01 11:32 KST
+- 원문: `이미지가 들어갈 공간을 빨간색 선으로 표시`
+- 수행 결과: 이미지 자리 요소에 2px 빨간 테두리를 적용함. 브라우저에서 팝업 안쪽 영역과 테두리, 기존 팝업 크기와 닫기 버튼을 확인함.
+- 수정 파일: `index.html`, `styles.css`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md` (이 폴더 기준), 저장소 루트 `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
+- 작업 상태: 완료
+
+### 40. 나머지 연산자 조건문 작성 방법 안내
+
+- 작업 일시: 2026-12-01 11:46 KST
+- 원문: `if (나머지 연산자 식==0 ){ 더이상 어떤 걸 써야 할지 모르겠어`
+- 수행 결과: JavaScript `%` 연산자와 `if` 조건문 안에 실행할 코드를 작성하는 예시를 안내함. 제품 코드 변경 없음.
+- 수정 파일: `docs/PROMPT_HISTORY.md` (이 폴더 기준), 저장소 루트 `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
+- 작업 상태: 완료

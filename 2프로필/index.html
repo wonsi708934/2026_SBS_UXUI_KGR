@@ -17,6 +17,14 @@
 <script defer src="./script.js"></script>
 </head>
 <body>
+<dialog id="project-popup" class="project-popup" aria-label="프로젝트 팝업">
+  <button type="button" class="project-popup__close" aria-label="팝업 닫기">×</button>
+  <div class="project-popup__media">
+    <div class="project-popup__image-slot">
+      <!-- 프로젝트 이미지를 여기에 추가합니다. -->
+    </div>
+  </div>
+</dialog>
 <main>
 <!-- 시안2 첫 프레임: 8개 원본 이미지를 합치지 않고 독립적으로 배치합니다. -->
 <section class="hero" aria-labelledby="hero-title">
@@ -82,10 +90,11 @@
     <ol class="showcase__track">
       <li class="showcase__card showcase__card--desktop">
         <div class="back">
-          <button type="button" class="web-btn">WEB</button>
-          <button type="button" class="pro-btn">PROCESS</button>
-          <button type="button" class="pdf-btn">PDF</button>
-        </div></li>
+          <button type="button" class="back-btn web-btn" aria-haspopup="dialog" aria-controls="project-popup">WEB</button>
+          <button type="button" class="back-btn pro-btn" aria-haspopup="dialog" aria-controls="project-popup">PROCESS</button>
+          <button type="button" class="back-btn pdf-btn" aria-haspopup="dialog" aria-controls="project-popup">PDF</button>
+        </div>
+      </li>
 
       <li class="showcase__card showcase__card--monitor"></li>
       <li class="showcase__card showcase__card--mobile"></li>

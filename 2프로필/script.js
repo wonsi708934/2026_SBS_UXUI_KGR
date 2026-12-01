@@ -1,29 +1,50 @@
 ﻿/* global jQuery, gsap, ScrollTrigger */
 (function () {
   "use strict";
+  const popup = document.querySelector(".project-popup");
+  const popupButtons = document.querySelectorAll(".back-btn");
+
+  if (popup) {
+    let activeTrigger = null;
+    function syncPopupSize() {
+      const source = activeTrigger && activeTrigger.closest(".back");
+      if (!source) return;
+      const bounds = source.getBoundingClientRect();
+      popup.style.setProperty("--popup-width", bounds.width + "px");
+      popup.style.setProperty("--popup-height", bounds.height + "px");
+    }
+
+    popupButtons.forEach(function (button) {
+      button.addEventListener("click", function () {
+        popupButtons.forEach(function (item) { item.classList.remove("active"); });
+        button.classList.add("active");
+        activeTrigger = button;
+        syncPopupSize();
+        if (!popup.open) popup.showModal();
+      });
+    });
+
+    window.addEventListener("resize", function () {
+      if (popup.open) syncPopupSize();
+    });
+    popup.querySelector(".project-popup__close").addEventListener("click", function () {
+      popup.close();
+    });
+    popup.addEventListener("close", function () {
+      activeTrigger = null;
+      popupButtons.forEach(function (button) { button.classList.remove("active"); });
+    });
+    popup.addEventListener("click", function (event) {
+      const bounds = popup.getBoundingClientRect();
+      const outside = event.clientX < bounds.left || event.clientX > bounds.right ||
+        event.clientY < bounds.top || event.clientY > bounds.bottom;
+      if (event.target === popup && outside) popup.close();
+    });
+  }
+
   if (!window.jQuery) return;
 
   jQuery(async function ($) {
-
-    $(document).ready(function(){
-    $(".web-btn").click(function() {
-        $(".web-btn").addClass("active");
-    });
-});
-
-$(document).ready(function(){
-    $(".pro-btn").click(function() {
-        $(".pro-btn").addClass("active");
-    });
-});
-
-$(document).ready(function(){
-    $(".pdf-btn").click(function() {
-        $(".pdf-btn").addClass("active");
-    });
-});
-
-
 
     if (!window.gsap || !window.ScrollTrigger) return;
     gsap.registerPlugin(ScrollTrigger);
