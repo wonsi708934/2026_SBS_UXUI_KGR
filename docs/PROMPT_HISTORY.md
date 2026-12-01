@@ -2660,3 +2660,31 @@ if (나머지 연산자 식==0 ){ 더이상 어떤 걸 써야 할지 모르겠�
 - 수행 결과: 직전 PH-179의 프로필 배경 이미지 적용을 취소. styles.css의 .profile에서 추가했던 배경 이미지·위치·1440×950 크기·반복 속성 및 주석을 제거하여 이전 코드로 복원. 기존 이미지 파일과 CDN 주소 기록 유지.
 - 수정 파일: `2프로필/styles.css`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`, `2프로필/docs/CHANGELOG.md` (저장소 루트 기준)
 - 작업 상태: 완료
+### PH-181
+
+- 입력 시각: 2026-12-01 18:37 KST (처리 중 확인; 정확한 수신 시각 확인 불가)
+- 원문: `사진이 들어가 있는 class 찾아줘`
+- 수행 결과: 2프로필/index.html의 이미지 태그 확인. 인물 사진 KGR.jpg는 63행 .profile__portrait 안에 있으며 img 자체에는 클래스가 없음을 안내. 배경 이미지는 36행 .hero__background 안의 img임을 함께 구분. 제품 코드 변경 없음.
+- 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`, `2프로필/docs/CHANGELOG.md`
+- 작업 상태: 완료
+### PH-182
+
+- 입력 시각: 2026-12-01 18:38 KST (처리 중 확인; 정확한 수신 시각 확인 불가)
+- 원문: `사진이 들어가 있는 뒷 배경 클래스는 뭐야?`
+- 수행 결과: 인물 사진과 소개글 전체 배경 영역은 .profile, 그 내부 콘텐츠 묶음은 .profile__inner, 사진 틀 자체의 회색 배경은 .profile__portrait임을 구분하여 안내. HTML 프로필 구조와 CSS 회색 배경 규칙 확인. 제품 코드 변경 없음.
+- 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`, `2프로필/docs/CHANGELOG.md`
+- 작업 상태: 완료
+### PH-183
+
+- 입력 시각: 2026-12-01 18:42 KST (처리 중 확인; 정확한 수신 시각 확인 불가)
+- 원문: `ending__canvas를 꾸미고 싶어`
+- 수행 결과: ending__canvas에 연보라·분홍 그라데이션, 둥근 테두리와 여백 추가. 기존 장식 이미지 5개를 가장자리로 재배치하고 중앙 엔딩 제목의 크기·색상·굵기 조정. 감사 문구와 짧은 보조 문장 추가. 1440·390·320px에서 텍스트가 캔버스 내부에 들어오는지 및 이미지 5개 decode 성공 확인. 1440px 화면 전환 직후 일시적 문서 너비 증가가 있었으나 전환 안정화 후 가로 넘침 없음 확인; 390·320px에서도 가로 넘침 없음. 브라우저 콘솔 오류 0개, PC 스크린샷 시각 확인, git diff --check 통과. 마지막 추가 재확인 시 브라우저 종료로 도구 실패했으며 앞선 검증 결과를 근거로 완료.
+- 수정 파일: `2프로필/index.html`, `2프로필/styles.css`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`, `2프로필/docs/CHANGELOG.md` (저장소 루트 기준)
+- 작업 상태: 완료
+### PH-184
+
+- 입력 시각: 2026-12-01 18:53 KST (처리 중 확인; 정확한 수신 시각 확인 불가)
+- 원문: `둥근 사각형 말고 직사각형으로 해줘`
+- 수행 결과: ending__canvas의 border-radius를 0으로 변경하고 모바일의 24px 재정의 제거. PC·모바일 모두 직각 모서리의 직사각형으로 표시되도록 수정. CSS 변경 diff 및 git diff --check 확인.
+- 수정 파일: `2프로필/styles.css`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`, `2프로필/docs/CHANGELOG.md`
+- 작업 상태: 완료
