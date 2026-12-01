@@ -2688,3 +2688,10 @@ if (나머지 연산자 식==0 ){ 더이상 어떤 걸 써야 할지 모르겠�
 - 수행 결과: ending__canvas의 border-radius를 0으로 변경하고 모바일의 24px 재정의 제거. PC·모바일 모두 직각 모서리의 직사각형으로 표시되도록 수정. CSS 변경 diff 및 git diff --check 확인.
 - 수정 파일: `2프로필/styles.css`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`, `2프로필/docs/CHANGELOG.md`
 - 작업 상태: 완료
+### PH-185
+
+- 입력 시각: 2026-12-01 19:47 KST (처리 중 확인; 정확한 수신 시각 확인 불가)
+- 원문: `showcase__card showcase__card--monitor 이미지를 넣고 싶어`
+- 수행 결과: index.html 106행의 빈 모니터 카드와 styles.css의 이미지 크기 규칙 확인. 이미지주소.md에 모니터 이미지 주소 3개가 있으나 사용자가 사용할 이미지를 지정하지 않아 임의 적용하지 않고 이미지 첨부 또는 파일명·CDN 주소 요청. 제품 코드 변경 없음.
+- 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`, `2프로필/docs/CHANGELOG.md`
+- 작업 상태: 미완료 (사용할 이미지 확인 대기)
