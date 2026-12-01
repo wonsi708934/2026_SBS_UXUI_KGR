@@ -463,3 +463,60 @@ https://khjsbs324.github.io/scroll-animation-lab/
 - 수행 결과: JavaScript `%` 연산자와 `if` 조건문 안에 실행할 코드를 작성하는 예시를 안내함. 제품 코드 변경 없음.
 - 수정 파일: `docs/PROMPT_HISTORY.md` (이 폴더 기준), 저장소 루트 `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
 - 작업 상태: 완료
+
+### 41. 코드 오류 검토 요청
+
+- 작업 일시: 2026-12-01 16:19 KST (처리 중 확인; 정확한 수신 시각 확인 불가)
+- 원문: `코드에 오류가 있는 부분을 검토해줘`
+- 수행 결과: 저장소를 확인한 뒤 후속 요청으로 범위를 세 파일로 좁혀 다음 항목에서 검토 완료.
+- 수정 파일: 이 폴더 `docs/PROMPT_HISTORY.md`, 저장소 루트 `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
+- 작업 상태: 완료 (후속 요청에 통합)
+
+### 42. index2.html / style2.css / script2.js 오류 검토
+
+- 작업 일시: 2026-12-01 16:20 KST (처리 중 확인; 정확한 수신 시각 확인 불가)
+- 원문: `2프로필 파일 속 index2.html/ style2.css/script2.js 코드에 오류가 있는지 확인해줘`
+- 수행 결과: index2.html 16행의 styles2.css 참조가 실제 파일명 style2.css와 달라 HTTP 404가 발생함을 확인. 원본 수정 없이 브라우저에서만 CSS 연결을 보완하여 팝업 열기·닫기·Esc, 화면 폭 1920/1440/1051/390px 전환, 동작 줄이기 설정 전환 정상 확인. script2.js 문법 검사 통과. 확인 범위에서 추가 실행 오류 없음.
+- 수정 파일: 이 폴더 `docs/PROMPT_HISTORY.md`, 저장소 루트 `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
+- 작업 상태: 완료
+
+### 43. CSS 연결 오류 해결
+
+- 작업 일시: 2026-12-01 16:27 KST (처리 중 확인; 정확한 수신 시각 확인 불가)
+- 원문: `오류 해결 방법은?`
+- 수행 결과: index2.html 16행의 styles2.css 참조를 style2.css로 수정. 수정한 링크 및 대상 파일 존재 확인과 script2.js 문법 검사 통과.
+- 수정 파일: 이 폴더 `index2.html`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, 저장소 루트 `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
+- 작업 상태: 완료
+
+### 44. 배너 효과 삭제
+
+- 작업 일시: 2026-12-01 16:32 KST (처리 중 확인; 정확한 수신 시각 확인 불가)
+- 원문: `2프로필 배너에 들어간 효과를 삭제해줘`
+- 수행 결과: 현재 index.html이 연결하는 script.js에서 상단 배너의 등장 애니메이션 및 스크롤 패럴랙스를 제거함. 배너 전용 mobile 미디어 조건도 제거. 나머지 애니메이션과 팝업 코드는 유지. JavaScript 문법 검사 및 변경 diff 확인 통과. 브라우저 검증은 수행하지 않음.
+- 수정 파일: `2프로필/script.js`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`, `2프로필/docs/CHANGELOG.md` (저장소 루트 기준)
+- 작업 상태: 완료
+
+
+### 45. 허용 목록 외 애니메이션 제거
+
+- 입력 시각: 2026-12-01 16:42 KST (처리 중 확인; 정확한 수신 시각 확인 불가)
+- 수행 결과: 목록 외 엔딩 도형 패럴랙스·글자 색상 변화·엔딩 고정, 가로 이동 완료 후 추가 고정, 버튼 전환 애니메이션 제거. 프로필 리빌을 28px 이동·페이드로 정리하고 고정형 가로 스크롤 유지. 목록에만 있고 현재 없는 효과는 추가하지 않음. 브라우저 1440px/390px, 엔딩 트리거 0개, 리빌 트리거 12개, 버튼 transition 0s, 팝업 및 JavaScript 실행 오류 없음 확인. 문법 검사 통과.
+- 수정 파일: `2프로필/script.js`, `2프로필/styles.css`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`, `2프로필/docs/CHANGELOG.md` (저장소 루트 기준)
+- 작업 상태: 완료
+
+원문:
+
+```text
+2프로필 파일에서 | 번호 | 효과명 | 적용 대상 | 동작 |
+|---:|---|---|---|
+| 1 | **페이드 인 업 · Fade In Up** | `.hero-picture`, `.hero-branch`, `.hero-label` | 투명한 상태에서 위로 이동하며 등장 |
+| 2 | **순차 등장 · Stagger Reveal** | `.hero-label p` | 문단이 `0.12초` 간격으로 위로 올라오며 등장 |
+| 3 | **컬러 리빌 · Color Reveal** | `.hero-flower` | 흑백에서 컬러로 바뀌며 불투명도 증가 |
+| 4 | **스크롤 패럴랙스 · Scroll Parallax** | `.hero-flower` | 스크롤에 따라 아래로 `40px` 이동하고 `3°` 회전 |
+| 5 | **스크롤 리빌 · Scroll Reveal** | `.profile-person`, `.profile-copy > .headline`, `.detail` | 화면에 진입하면 아래쪽 `28px` 위치에서 위로 올라오며 등장 |
+| 6 | **카드 순차 등장 · Staggered Card Reveal** | `.project-card` | 카드가 `0.16초` 간격으로 위로 올라오며 등장 |
+| 7 | **글자별 블러 리빌 · Character Blur Reveal** | `.closing-char` | 글자가 `0.055초` 간격으로 올라오면서 흐림이 사라짐 |
+| 8 | **가지 상승·회전 리빌 · Branch Reveal** | `.branch-growth` | 스크롤에 따라 가지가 올라오고 기울기가 복원되며 선명해짐 |
+| 9 | **꽃 개화 · Bloom / Scale Reveal** | `.blossom img` | 꽃이 크기 `12% → 100%`로 확대되며 순차 등장 |
+| 10 | **고정형 가로 스크롤 · Pinned Horizontal Scroll** | `.projects`, `.project-track` | 섹션을 화면에 고정하고 세로 스크롤에 따라 카드 트랙을 왼쪽으로 이동 | 여기에 있는 애니메이션 효과 외에 다른 효과는 삭제이
+```

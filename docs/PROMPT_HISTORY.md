@@ -2039,7 +2039,13 @@ cdn주소로 변환한 이미지 주소가 이미지주소.md파일에 기록되
 - 재수행 수정 파일: docs/PROMPT_HISTORY.md, docs/CHANGELOG.md
 - 재수행 작업 상태: 완료. 동일 규칙 원문은 PH-131에 누적.
 
+- 재입력 확인 시각(PH-131 규칙 원문): 2026-12-01 16:19 KST (처리 중 확인; 정확한 수신 시각 확인 불가)
+- 재수행 결과: PH-131과 같은 작업 기록 규칙을 이번 코드 검토에 적용함. 환경 메타데이터는 기록에서 제외함.
+- 재수행 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`
+- 재수행 작업 상태: 완료. 위 항목은 PH-131의 재입력 누적 기록임.
+
 ### PH-132 · 10:51:31 KST
+
 
 - 재입력 확인 시각: 2026-11-29 11:49:05 KST (요청 처리 중 확인한 시각; 정확한 수신 시각 확인 불가)
 - 재수행 결과: 원격 갱신 후 `2프로필/image/` 이미지 33개와 기존 CDN 주소 24개를 대조하여 신규 9개(bubble-01~04.png, hero-background.webp, hero_assets_preview.png, organic-lower.png, organic-ribbon.png, organic-upper.png)의 jsDelivr main 주소를 `2프로필/이미지주소.md`에 추가. 9개 모두 HTTP HEAD 200 및 image/png 8개·image/webp 1개 확인. 총 33개 기록, 누락 없음.
@@ -2541,3 +2547,60 @@ popup 안에 이미지를 넣을 공간을 만들고 싶은데, 어떻게 하면
 ````text
 if (나머지 연산자 식==0 ){ 더이상 어떤 걸 써야 할지 모르겠어
 ````
+
+### PH-169
+
+- 입력 시각: 2026-12-01 16:19 KST (처리 중 확인; 정확한 수신 시각 확인 불가)
+- 원문: `코드에 오류가 있는 부분을 검토해줘`
+- 수행 결과: 저장소 구조 및 작업 지침을 확인하고 검토를 시작함. 후속 요청에서 세 파일로 범위가 구체화되어 PH-170에서 검토를 완료함.
+- 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`
+- 작업 상태: 완료 (후속 요청에 통합)
+
+### PH-170
+
+- 입력 시각: 2026-12-01 16:20 KST (처리 중 확인; 정확한 수신 시각 확인 불가)
+- 원문: `2프로필 파일 속 index2.html/ style2.css/script2.js 코드에 오류가 있는지 확인해줘`
+- 수행 결과: index2.html 16행이 실제 style2.css 대신 존재하지 않는 styles2.css를 참조하는 오류를 확인함. 로컬 HTTP 요청 404 및 기본 body 여백 8px로 재현. 브라우저에서만 올바른 CSS를 임시 연결한 뒤 팝업 열기·닫기·Esc, 1920/1440/1051/390px 반응형 전환, 동작 줄이기 설정 전환을 확인함. script2.js는 node --check 통과. 검증한 범위에서 추가 실행 오류 없음. 제품 코드 수정 없음.
+- 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`
+- 작업 상태: 완료
+
+### PH-171
+
+- 입력 시각: 2026-12-01 16:27 KST (처리 중 확인; 정확한 수신 시각 확인 불가)
+- 원문: `오류 해결 방법은?`
+- 수행 결과: index2.html 16행의 CSS 참조를 styles2.css에서 실제 파일명 style2.css로 수정함. 수정된 링크와 대상 파일 존재 확인 통과, script2.js 문법 검사 통과. 브라우저 새로고침 방법 안내.
+- 수정 파일: `2프로필/index2.html`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`, `2프로필/docs/CHANGELOG.md`
+- 작업 상태: 완료
+
+### PH-172
+
+- 입력 시각: 2026-12-01 16:32 KST (처리 중 확인; 정확한 수신 시각 확인 불가)
+- 원문: `2프로필 배너에 들어간 효과를 삭제해줘`
+- 수행 결과: 현재 index.html이 연결하는 script.js에서 상단 배너의 등장 애니메이션 및 스크롤 패럴랙스를 제거함. 배너 전용 mobile 미디어 조건도 제거. 나머지 애니메이션과 팝업 코드는 유지. JavaScript 문법 검사 및 변경 diff 확인 통과. 브라우저 검증은 수행하지 않음.
+- 수정 파일: `2프로필/script.js`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`, `2프로필/docs/CHANGELOG.md` (저장소 루트 기준)
+- 작업 상태: 완료
+
+
+### PH-173
+
+- 입력 시각: 2026-12-01 16:42 KST (처리 중 확인; 정확한 수신 시각 확인 불가)
+- 수행 결과: 목록 외 엔딩 도형 패럴랙스·글자 색상 변화·엔딩 고정, 가로 이동 완료 후 추가 고정, 버튼 전환 애니메이션 제거. 프로필 리빌을 28px 이동·페이드로 정리하고 고정형 가로 스크롤 유지. 목록에만 있고 현재 없는 효과는 추가하지 않음. 브라우저 1440px/390px, 엔딩 트리거 0개, 리빌 트리거 12개, 버튼 transition 0s, 팝업 및 JavaScript 실행 오류 없음 확인. 문법 검사 통과.
+- 수정 파일: `2프로필/script.js`, `2프로필/styles.css`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`, `2프로필/docs/CHANGELOG.md` (저장소 루트 기준)
+- 작업 상태: 완료
+
+원문:
+
+```text
+2프로필 파일에서 | 번호 | 효과명 | 적용 대상 | 동작 |
+|---:|---|---|---|
+| 1 | **페이드 인 업 · Fade In Up** | `.hero-picture`, `.hero-branch`, `.hero-label` | 투명한 상태에서 위로 이동하며 등장 |
+| 2 | **순차 등장 · Stagger Reveal** | `.hero-label p` | 문단이 `0.12초` 간격으로 위로 올라오며 등장 |
+| 3 | **컬러 리빌 · Color Reveal** | `.hero-flower` | 흑백에서 컬러로 바뀌며 불투명도 증가 |
+| 4 | **스크롤 패럴랙스 · Scroll Parallax** | `.hero-flower` | 스크롤에 따라 아래로 `40px` 이동하고 `3°` 회전 |
+| 5 | **스크롤 리빌 · Scroll Reveal** | `.profile-person`, `.profile-copy > .headline`, `.detail` | 화면에 진입하면 아래쪽 `28px` 위치에서 위로 올라오며 등장 |
+| 6 | **카드 순차 등장 · Staggered Card Reveal** | `.project-card` | 카드가 `0.16초` 간격으로 위로 올라오며 등장 |
+| 7 | **글자별 블러 리빌 · Character Blur Reveal** | `.closing-char` | 글자가 `0.055초` 간격으로 올라오면서 흐림이 사라짐 |
+| 8 | **가지 상승·회전 리빌 · Branch Reveal** | `.branch-growth` | 스크롤에 따라 가지가 올라오고 기울기가 복원되며 선명해짐 |
+| 9 | **꽃 개화 · Bloom / Scale Reveal** | `.blossom img` | 꽃이 크기 `12% → 100%`로 확대되며 순차 등장 |
+| 10 | **고정형 가로 스크롤 · Pinned Horizontal Scroll** | `.projects`, `.project-track` | 섹션을 화면에 고정하고 세로 스크롤에 따라 카드 트랙을 왼쪽으로 이동 | 여기에 있는 애니메이션 효과 외에 다른 효과는 삭제이
+```

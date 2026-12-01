@@ -90,3 +90,15 @@
 ### 팝업 이미지 자리 빨간 테두리 표시 (11:32 KST)
 
 - 이미지 자리 요소를 추가하고 2px 빨간 테두리를 적용함. 브라우저에서 빨간 테두리, 기존 팝업 크기와 닫기 버튼 표시를 확인함. Git 반영 전.
+
+### CSS 연결 오류 수정 (2026-12-01 16:27 KST)
+
+- index2.html 16행에서 존재하지 않는 styles2.css 대신 실제 style2.css를 연결함. 수정 파일: 이 폴더 `index2.html`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, 저장소 루트 `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`. 확인 근거: 수정된 링크 및 대상 파일 존재 확인, script2.js 문법 검사 통과. Git 반영 전.
+
+### 상단 배너 효과 제거 (2026-12-01 16:32 KST)
+
+- `script.js`의 Hero 등장 애니메이션과 스크롤 패럴랙스 및 배너 전용 mobile 미디어 조건 제거. 수정 파일: `script.js`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md` (이 폴더 기준), 저장소 루트 `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`. 확인 근거: JavaScript 문법 검사, 변경 diff 및 `git diff --check` 통과. 브라우저 검증 미수행. Git 반영 전.
+
+### 허용 목록 외 애니메이션 제거 (2026-12-01 16:42 KST)
+
+- 엔딩 도형 패럴랙스·문구 색상 변화·엔딩 고정, 가로 이동 후 추가 고정, 버튼 색상 전환 애니메이션 삭제. 프로필 Scroll Reveal을 28px 이동·페이드로 정리하고 고정형 가로 스크롤 유지. 미구현 효과는 추가하지 않음. 수정 파일: `script.js`, `styles.css`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md` (이 폴더 기준), 저장소 루트 `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`. 확인 근거: 브라우저 PC·모바일 전환, 엔딩 트리거 0개, 팝업, 실행 오류 없음 확인 및 JavaScript 문법 검사·git diff 검사. Git 반영 전.
