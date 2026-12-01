@@ -431,6 +431,12 @@ button {
 /* 프로젝트 버튼 영역 */
 .back {
   background-color: rgba(0, 0, 0, 0.5);
+  background-image:
+    linear-gradient(to top, rgba(0, 0, 0, 0.55), transparent 40%),
+    url("https://cdn.jsdelivr.net/gh/wonsi708934/2026_SBS_UXUI_KGR@main/2%ED%94%84%EB%A1%9C%ED%95%84/image/View3.png");
+  background-size: 100% 100%, contain;
+  background-position: center;
+  background-repeat: no-repeat;
   position: absolute;
   left: 0;
   top: 0;
@@ -580,10 +586,11 @@ button {
 }
 
 .showcase__card--monitor img {
-  left: -10.5172%;
-  top: -9.9872%;
-  width: 121.0345%;
-  height: 119.9744%;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
 
 .web-btn.active {
@@ -599,10 +606,11 @@ button {
 }
 
 .showcase__card--mobile img {
-  left: -.4685%;
+  left: 0;
   top: 0;
-  width: 100.9369%;
+  width: 100%;
   height: 100%;
+  object-fit: contain;
 }
 
 .showcase.is-enhanced .showcase__viewport {

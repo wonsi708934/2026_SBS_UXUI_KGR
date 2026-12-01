@@ -595,3 +595,60 @@ https://khjsbs324.github.io/scroll-animation-lab/
 - 수행 결과: 로컬 image 폴더 30개와 기존 CDN 주소 34개 비교하여 미기록 View 1.png·VIiew2.png·View3.png 3개 확인. 파일명 URL 인코딩 후 이미지주소.md에 주소 추가(기존 주소 보존, 총 37개). git fetch origin 후 원격 main 게시 확인. CDN HEAD 응답 모두 HTTP 200 및 image/png, Content-Length는 로컬 파일 크기와 일치. VIiew2.png 실제 철자 유지. 카드 이미지 적용은 이 요청에서 수행하지 않음.
 - 수정 파일: `2프로필/이미지주소.md`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`, `2프로필/docs/CHANGELOG.md`
 - 작업 상태: 완료
+### PH-187
+
+- 입력 시각: 2026-12-01 19:53 KST (처리 중 확인; 정확한 수신 시각 확인 불가)
+- 원문: `showcase__card showcase__card--monitor 이미지를 넣고 싶어. 사이즈 맞춰서 넣을 수 있어?`
+- 수행 결과: 신규 이미지 3개의 미리보기를 확인하고 두 번째 작업물 VIiew2.png를 모니터 카드에 CDN 주소로 적용. width/height 원본 3000×2000 및 lazy loading 지정. 기존 확대·음수 위치 CSS를 left/top 0, 너비·높이 100%, object-fit contain으로 바꿔 비율 유지 및 전체 표시. 브라우저 1440px에서 카드·이미지 상자 약 1087×732px, 390px에서 약 332×223px 일치, 이미지 decode 성공, 가로 넘침 없음 확인. 스크린샷으로 배치 확인 및 git diff --check 통과.
+- 수정 파일: `2프로필/index.html`, `2프로필/styles.css`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`, `2프로필/docs/CHANGELOG.md`
+- 작업 상태: 완료
+### PH-188
+
+- 입력 시각: 2026-12-01 19:56 KST (처리 중 확인; 정확한 수신 시각 확인 불가)
+- 원문: `showcase__card showcase__card--mobile에 View2.png 넣어줘`
+- 수행 결과: View2.png 파일은 없고 실제 파일명은 VIiew2.png임을 확인 및 안내. 모바일 카드에 해당 CDN 이미지를 추가하고 원본 3000×2000 크기와 lazy loading 지정. CSS를 left/top 0, 너비·높이 100%, object-fit contain으로 설정. 브라우저 1440·390px에서 이미지 decode 및 카드·이미지 상자 크기 일치, 비율 유지, 가로 넘침 없음 확인. git diff --check 통과.
+- 수정 파일: `2프로필/index.html`, `2프로필/styles.css`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`, `2프로필/docs/CHANGELOG.md`
+- 작업 상태: 완료
+- PH-188 검증 정정: 도구에 지정한 창 크기는 1440·390px이지만 브라우저가 반환한 실제 CSS viewport는 2880·780px이었음. 검증된 카드·이미지 상자는 각각 1160×781px 및 약 664×447px로 일치했고 이미지 로딩·contain·가로 넘침 없음 확인. 위 1440·390px 표기는 창 크기 요청값이며 실제 CSS viewport 검증값과 구분함. 근거: browser_run_code 반환값.
+### PH-189
+
+- 입력 시각: 2026-12-01 19:59 KST (처리 중 확인; 정확한 수신 시각 확인 불가)
+- 원문: `아 방금 넣은 이비지 View1.png로 바꿔줘`
+- 수행 결과: 모바일 카드 이미지를 VIiew2.png에서 실제 파일명 View 1.png의 CDN 주소로 교체. 대체 텍스트와 원본 크기 속성을 4500×3000으로 갱신. 기존 contain 크기 맞춤 유지. 대상 HTML 및 기존 검증된 이미지주소.md URL 일치, git diff --check 확인.
+- 수정 파일: `2프로필/index.html`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`, `2프로필/docs/CHANGELOG.md`
+- 작업 상태: 완료
+### PH-190
+
+- 입력 시각: 2026-12-01 20:03 KST (처리 중 확인; 정확한 수신 시각 확인 불가)
+- 원문: `back에 View3.png 넣어줘`
+- 수행 결과: back의 CSS 배경에 View3.png CDN 주소 적용. contain으로 원본 비율과 이미지 전체 표시 유지하고 중앙 정렬·반복 없음 설정. 하단에 어두운 그라데이션을 겹쳐 기존 흰색 WEB·PROCESS·PDF 버튼 가독성 확보. 브라우저 배경 이미지 decode, 원본 크기, 배경 크기 속성과 버튼 3개 표시 및 WEB 클릭 팝업 열기 확인. git diff --check 통과.
+- 수정 파일: `2프로필/styles.css`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`, `2프로필/docs/CHANGELOG.md`
+- 작업 상태: 완료
+### PH-191
+
+- 입력 시각: 2026-12-01 20:07 KST (처리 중 확인; 정확한 수신 시각 확인 불가)
+- 원문: `showcase__card showcase__card--mobile에 있는 이미지를 View1.png로 바꿔줘`
+- 수행 결과: 요청 시점 모바일 카드 src가 VIiew2.png인 것을 확인하고 실제 파일명 View 1.png에 해당하는 CDN 경로 View%201.png로 변경. 원본 크기 4500×3000 및 대체 텍스트 갱신. 로컬 파일과 수정 HTML 확인, git diff --check 통과.
+- 수정 파일: `2프로필/index.html`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`, `2프로필/docs/CHANGELOG.md`
+- 작업 상태: 완료
+### PH-192
+
+- 입력 시각: 2026-12-01 20:08 KST (처리 중 확인; 정확한 수신 시각 확인 불가)
+- 원문: `2프로필 코드에 오류가 난 부분이 있는지 검토`
+- 수행 결과: index.html·styles.css·script.js 검토 완료. JavaScript node --check 통과, 로드한 페이지의 JS 오류·HTTP 400 이상 응답 없음, img 26개 및 back 배경 decode 성공, ID 중복·ARIA 대상 누락 없음. CSS viewport 너비 1440·768·390·320px에서 문서 가로 넘침과 버튼 영역 이탈 없음. 팝업 열기·닫기·Esc·이미지 영역 토글·닫은 뒤 초기화, 동작 줄이기에서 trigger 0개·세로 배치 확인. 오류: CSS viewport 1440×1800에서 문서 최대 스크롤 4697.6보다 showcase 종료 지점 4913이 커 가로 진행률 약 92.85%, 마지막 카드 오른쪽 약 119.6px 잘림 재현(script.js 187행 및 styles.css 753행). 미완성 기능: 팝업 이미지 영역 img 0개(index.html 26행), WEB·PROCESS·PDF 모두 동일 빈 팝업을 열고 별도 콘텐츠 분기 없음(script.js 12~22행). 제품 코드 수정 없음.
+- 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`, `2프로필/docs/CHANGELOG.md`
+- 작업 상태: 완료 (검토 결과 안내; 제품 수정 없음)
+### PH-193
+
+- 입력 시각: 2026-12-01 20:15 KST (처리 중 확인; 정확한 수신 시각 확인 불가)
+- 원문: `미완성 기능은 내버려둬. 오류 1개만 수정해`
+- 수행 결과: 가로 스크롤 end 값을 clamp(+=거리)로 변경하여 실제 최대 스크롤 범위 안에서 완료하도록 수정. GSAP 공식 ScrollTrigger end clamp 문서 확인(https://gsap.com/docs/v3/Plugins/ScrollTrigger/), 로드 버전 3.15.1. 1440×1800에서 종료 지점 4697px=최대 스크롤, 진행률 1 및 마지막 카드 잘림 0px 확인. 1440×900에서도 진행률 1·잘림 0px. 3회 refresh 후 결과 유지, End 키 완료, 390px 모바일 가로 넘침 없음 확인. node --check 및 git diff --check 통과. 미완성 팝업 기능 변경 없음.
+- 수정 파일: `2프로필/script.js`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`, `2프로필/docs/CHANGELOG.md`
+- 작업 상태: 완료
+### PH-194
+
+- 입력 시각: 2026-12-01 20:18 KST (처리 중 확인; 정확한 수신 시각 확인 불가)
+- 원문: `VIiew2.png 파일명을 View2.png로 수정 후 cdn 주소를 다시 받아`
+- 수행 결과: 이미지 파일명 변경 및 신규 CDN 주소 확인 진행.
+- 수정 파일: `docs/PROMPT_HISTORY.md`, `2프로필/docs/PROMPT_HISTORY.md`
+- 작업 상태: 진행 중

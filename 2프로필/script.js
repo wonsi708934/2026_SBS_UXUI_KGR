@@ -184,7 +184,8 @@
             id: "showcase",
             trigger: showcase,
             start: "top top",
-            end: () => "+=" + travelScroll(),
+            // 높은 화면에서도 페이지 끝 안에서 가로 이동을 완료합니다.
+            end: () => "clamp(+=" + travelScroll() + ")",
             pin: true,
             scrub: 0.6,
             invalidateOnRefresh: true
