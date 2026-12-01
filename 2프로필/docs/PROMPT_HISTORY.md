@@ -588,3 +588,10 @@ https://khjsbs324.github.io/scroll-animation-lab/
 - 수행 결과: index.html 106행의 빈 모니터 카드와 styles.css의 이미지 크기 규칙 확인. 이미지주소.md에 모니터 이미지 주소 3개가 있으나 사용자가 사용할 이미지를 지정하지 않아 임의 적용하지 않고 이미지 첨부 또는 파일명·CDN 주소 요청. 제품 코드 변경 없음.
 - 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`, `2프로필/docs/CHANGELOG.md`
 - 작업 상태: 미완료 (사용할 이미지 확인 대기)
+### PH-186
+
+- 입력 시각: 2026-12-01 19:50 KST (처리 중 확인; 정확한 수신 시각 확인 불가)
+- 원문: `가장 먼저 2프로필 파일 image 중 cdn으로 전환되지 않은 이미지를 확인 후 주소를 만들어줘`
+- 수행 결과: 로컬 image 폴더 30개와 기존 CDN 주소 34개 비교하여 미기록 View 1.png·VIiew2.png·View3.png 3개 확인. 파일명 URL 인코딩 후 이미지주소.md에 주소 추가(기존 주소 보존, 총 37개). git fetch origin 후 원격 main 게시 확인. CDN HEAD 응답 모두 HTTP 200 및 image/png, Content-Length는 로컬 파일 크기와 일치. VIiew2.png 실제 철자 유지. 카드 이미지 적용은 이 요청에서 수행하지 않음.
+- 수정 파일: `2프로필/이미지주소.md`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`, `2프로필/docs/CHANGELOG.md`
+- 작업 상태: 완료
