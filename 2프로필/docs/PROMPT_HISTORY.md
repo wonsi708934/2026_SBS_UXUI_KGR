@@ -528,3 +528,11 @@ https://khjsbs324.github.io/scroll-animation-lab/
 - 수행 결과: index.html의 중첩 요소와 긴 속성 줄 정리, styles.css의 묶음 선택자·구획 주석 정리, script.js의 이벤트 콜백·애니메이션 설정·조건식 줄바꿈 및 기능별 주석 추가. 삭제된 효과를 설명하던 주석을 현재 코드에 맞게 정정. 클래스·속성·값·로직과 CSS 순서 유지. 공백·주석 제외 코드 비교 및 JavaScript 문법 검사 통과. 브라우저 1440px/390px에서 정리 전후 DOM 구조·텍스트·영역 크기·트리거 수·팝업 크기와 열기·Esc 닫기 결과 동일, 실행 오류 없음 확인.
 - 수정 파일: `2프로필/index.html`, `2프로필/styles.css`, `2프로필/script.js`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`, `2프로필/docs/CHANGELOG.md` (저장소 루트 기준)
 - 작업 상태: 완료
+
+### PH-178
+
+- 입력 시각: 2026-12-01 18:26 KST (처리 중 확인; 정확한 수신 시각 확인 불가)
+- 원문: `2프로필 이미지 파일에 새로 추가된 이미지 확인 후 cdn 전환 및 주소 저장`
+- 수행 결과: 이미지 폴더와 기존 주소 목록 비교 및 원격 게시 상태 확인 중.
+- 수정 파일: `docs/PROMPT_HISTORY.md`, `2프로필/docs/PROMPT_HISTORY.md`
+- 작업 상태: 진행 중

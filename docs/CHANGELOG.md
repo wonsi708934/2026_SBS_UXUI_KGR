@@ -94,3 +94,4 @@
 
 - 2026-12-01 17:38 KST: 이미지 삽입 방법 안내(PH-175) 및 동일 기록 규칙 재입력(PH-131) 기록. 근거: `2프로필/index.html` 98행의 카드·버튼 구조와 `2프로필/styles.css` 417~429행의 이미지 확대·이동 규칙 직접 확인. 제품 코드 변경 없음. 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`. Git 반영 전.
 - 2026-12-01 17:39 KST: 첨부 이미지의 카드 배치 가능 여부 안내(PH-176) 기록. 이미지 미첨부로 제품 코드 변경 없음. 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`. 확인 근거: 이번 작업의 기록 파일 추가 내용 및 Git diff 대조. Git 반영 전.
+- 2026-12-01 18:20 KST: 프로필 배경 이미지 변경 방법 안내(PH-177) 기록. 근거: `2프로필/styles.css`의 .profile__inner 규칙 및 `2프로필/index.html`의 .profile__portrait img 확인. 제품 파일 변경 없음. 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`. Git 반영 전.
