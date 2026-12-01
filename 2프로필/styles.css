@@ -1,4 +1,5 @@
 ﻿
+/* 01. 공통 설정과 기본 스타일 */
 :root {
   font-family: "Noto Sans KR", sans-serif;
   color: #222;
@@ -20,11 +21,17 @@ img {
   display: block;
 }
 
-h1, h2, h3, p, figure, ul {
+h1,
+h2,
+h3,
+p,
+figure,
+ul {
   margin: 0;
 }
 
-ul, ol {
+ul,
+ol {
   padding: 0;
   margin: 0;
   list-style: none;
@@ -42,7 +49,8 @@ button {
   cursor: pointer;
 }
 
-/* 첫 프레임: 1920×950 기준, 중앙 1440px 그리드에서 그래픽을 자릅니다. */
+/* 02. Hero 배너
+   첫 프레임: 1920×950 기준, 중앙 1440px 그리드에서 그래픽을 자릅니다. */
 .hero {
   --hero-ink: #282733;
   --grid-width: 1440px;
@@ -82,7 +90,8 @@ button {
   position: absolute;
 }
 
-.hero__parallax, .hero__reveal {
+.hero__parallax,
+.hero__reveal {
   width: 100%;
   height: 100%;
 }
@@ -200,7 +209,8 @@ button {
   letter-spacing: -.01em;
 }
 
-/* 두 번째 프레임: 인물 사진과 오른쪽 소개·이력 그리드 */
+/* 03. 프로필과 이력
+   두 번째 프레임: 인물 사진과 오른쪽 소개·이력 그리드 */
 .profile {
   min-height: 950px;
 }
@@ -256,7 +266,8 @@ button {
   margin-top: 26px;
 }
 
-.profile__role, .profile__email {
+.profile__role,
+.profile__email {
   font-size: 18px;
   line-height: 28px;
   letter-spacing: -.18px;
@@ -300,7 +311,7 @@ button {
   margin-bottom: 12px;
 }
 
-/* 제목과 아이콘을 한 마스크 안에서 함께 올려 표시합니다. */
+/* 자격증·기술의 제목과 아이콘을 묶는 컨테이너 */
 .resume-block[data-reveal-group] {
   overflow: clip;
 }
@@ -316,13 +327,15 @@ button {
   padding-top: 4px;
 }
 
-.certificate__badges, .skills__icons {
+.certificate__badges,
+.skills__icons {
   display: flex;
   gap: 12px;
   align-items: center;
 }
 
-.certificate__badges li, .skill {
+.certificate__badges li,
+.skill {
   position: relative;
   flex: 0 0 40px;
   width: 40px;
@@ -378,7 +391,8 @@ button {
   display: block;
 }
 
-/* 세 번째 프레임: 이미지 원본 크롭을 유지하는 가로 목업 트랙 */
+/* 04. 작업물과 팝업
+   세 번째 프레임: 이미지 원본 크롭을 유지하는 가로 목업 트랙 */
 .showcase {
   height: 950px;
   padding-block: 84px 85px;
@@ -585,7 +599,8 @@ button {
   scroll-snap-type: none;
 }
 
-/* 네 번째 프레임: 자유 배치 그래픽과 중앙 엔딩 문구 */
+/* 05. 엔딩
+   네 번째 프레임: 자유 배치 그래픽과 중앙 엔딩 문구 */
 .ending {
   height: 570px;
   overflow: clip;
@@ -670,6 +685,7 @@ button {
   transform: rotate(86.51deg);
 }
 
+/* 06. 반응형: PC */
 @media (min-width: 1051px) and (prefers-reduced-motion: no-preference) {
   .showcase {
     height: min(950px, 100svh);
@@ -681,6 +697,7 @@ button {
   }
 }
 
+/* 07. 반응형: 작은 PC */
 @media (max-width: 1439px) {
   .hero {
     height: min(950px, 100svh);
@@ -734,6 +751,7 @@ button {
   }
 }
 
+/* 08. 반응형: 태블릿 */
 @media (max-width: 1050px) {
   /* 태블릿: 그래픽을 오른쪽으로 보내 텍스트와의 겹침을 줄입니다. */
   .hero__grid {
@@ -926,7 +944,8 @@ button {
     padding-inline: 20px;
   }
 
-  .ending, .ending__canvas {
+  .ending,
+.ending__canvas {
     height: 460px;
   }
 
@@ -1010,6 +1029,7 @@ button {
   }
 }
 
+/* 09. 접근성: 동작 줄이기 */
 @media (prefers-reduced-motion: reduce) {
   /* 고정·애니메이션 없이 모든 작업물을 읽을 수 있도록 세로 배치합니다. */
   .showcase {

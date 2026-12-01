@@ -102,3 +102,7 @@
 ### 허용 목록 외 애니메이션 제거 (2026-12-01 16:42 KST)
 
 - 엔딩 도형 패럴랙스·문구 색상 변화·엔딩 고정, 가로 이동 후 추가 고정, 버튼 색상 전환 애니메이션 삭제. 프로필 Scroll Reveal을 28px 이동·페이드로 정리하고 고정형 가로 스크롤 유지. 미구현 효과는 추가하지 않음. 수정 파일: `script.js`, `styles.css`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md` (이 폴더 기준), 저장소 루트 `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`. 확인 근거: 브라우저 PC·모바일 전환, 엔딩 트리거 0개, 팝업, 실행 오류 없음 확인 및 JavaScript 문법 검사·git diff 검사. Git 반영 전.
+
+### 기능 유지 코드 가독성 정리 (2026-12-01 17:20 KST)
+
+- HTML 중첩 구조·긴 속성 줄, CSS 선택자·구획 주석, JavaScript 이벤트 콜백·애니메이션 옵션·조건식과 기능별 구획 정리. 삭제된 효과를 설명하던 주석 정정. 기능·값·클래스·CSS 순서 유지. 수정 파일: `index.html`, `styles.css`, `script.js`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md` (이 폴더 기준), 저장소 루트 `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`. 확인 근거: 공백·주석 제외 코드 비교, JavaScript 문법 검사, 브라우저 PC·모바일 전후 DOM·문구·영역 크기·트리거 수·팝업 동작 동일 및 실행 오류 없음. Git 반영 전.
