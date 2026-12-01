@@ -1875,6 +1875,9 @@ KGR.jpg 이미지도 cdn주소로 전환해서 이미지 주소에 기록해
 
 ### PH-122 · 23:06:14 KST
 
+- 재입력 시각: 2026-12-01 18:28 KST (처리 중 확인; 정확한 수신 시각 확인 불가). 수행 결과: 새배경.png 원격 main 업로드 확인, 로컬과 원격 Git blob 해시 일치(75e5d1729a673162e561fc2bd3d472895acf6583). CDN HEAD HTTP 200, Content-Type image/png, Content-Length 1394897 확인. 이미지주소.md에 사용 가능 상태 추가. 수정 파일: `2프로필/이미지주소.md`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`, `2프로필/docs/CHANGELOG.md`. 작업 상태: 완료.
+
+
 - 입력 시각: 2026-11-28 23:06:14 KST (요청 처리 중 확인한 시각)
 - 수행 결과: 원격 정보를 다시 갱신하여 `origin/main`의 `2프로필/image/` 이미지 12장과 CDN 주소 기록 2건을 확인. CDN 주소가 기록되지 않은 이미지는 10장(CSS3.png, Figma.png, HTML5.png, Illustrator.png, InDesign.png, JavaScript.png, Photoshop.png, acp_일러스트.png, acp_포토+일러.jpeg, acp_포토샵.png). PH-121 확인 시점과 달리 이번 확인에서는 10장도 원격에 존재함을 확인하여 현재 상태를 정정함. CDN 응답 자체는 검사하지 않음.
 - 수정 파일: `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
@@ -2643,3 +2646,17 @@ if (나머지 연산자 식==0 ){ 더이상 어떤 걸 써야 할지 모르겠�
 - 수행 결과: 로컬 이미지 파일과 기존 주소 33개를 비교하여 신규 새배경.png 1개 확인. 파일명 URL 인코딩 후 이미지주소.md에 CDN 주소와 GitHub 업로드 대기 상태 저장. git fetch origin 후 원격 main에 해당 이미지 없음 및 CDN HEAD HTTP 404 확인. Git 커밋·푸시 및 제품 코드 변경 없음.
 - 수정 파일: `2프로필/이미지주소.md`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`, `2프로필/docs/CHANGELOG.md` (저장소 루트 기준)
 - 작업 상태: 주소 저장 완료 / CDN 사용은 GitHub 업로드 대기
+### PH-179
+
+- 입력 시각: 2026-12-01 18:30 KST (처리 중 확인; 정확한 수신 시각 확인 불가)
+- 원문: `이미지를 1440*950 사이즈로 조정해서 코드에 반영 후 이미지가 잘 들어갔는지 확인해줘`
+- 수행 결과: 새배경.png CDN 이미지를 .profile 배경으로 적용. CSS 표시 크기를 중앙 1440×950px 기준으로 설정하고 좁은 화면에서는 너비 축소, 반복 없음 적용. 원본 파일은 유지. 브라우저 이미지 decode 성공 및 원본 1672×941 확인. 1536px 화면에서 배경 너비 1440px, 높이 950px 표시를 스크린샷으로 확인. 1440px·390px 화면에서 가로 넘침 없음 확인. 모바일 프로필 전체 높이는 약 1587px이며 배경은 요청한 950px 높이로 상단에 표시됨.
+- 수정 파일: `2프로필/styles.css`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`, `2프로필/docs/CHANGELOG.md` (저장소 루트 기준)
+- 작업 상태: 완료
+### PH-180
+
+- 입력 시각: 2026-12-01 18:34 KST (처리 중 확인; 정확한 수신 시각 확인 불가)
+- 원문: `취소해줘`
+- 수행 결과: 직전 PH-179의 프로필 배경 이미지 적용을 취소. styles.css의 .profile에서 추가했던 배경 이미지·위치·1440×950 크기·반복 속성 및 주석을 제거하여 이전 코드로 복원. 기존 이미지 파일과 CDN 주소 기록 유지.
+- 수정 파일: `2프로필/styles.css`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`, `2프로필/docs/CHANGELOG.md` (저장소 루트 기준)
+- 작업 상태: 완료
