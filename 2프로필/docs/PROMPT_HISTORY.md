@@ -533,6 +533,6 @@ https://khjsbs324.github.io/scroll-animation-lab/
 
 - 입력 시각: 2026-12-01 18:26 KST (처리 중 확인; 정확한 수신 시각 확인 불가)
 - 원문: `2프로필 이미지 파일에 새로 추가된 이미지 확인 후 cdn 전환 및 주소 저장`
-- 수행 결과: 이미지 폴더와 기존 주소 목록 비교 및 원격 게시 상태 확인 중.
-- 수정 파일: `docs/PROMPT_HISTORY.md`, `2프로필/docs/PROMPT_HISTORY.md`
-- 작업 상태: 진행 중
+- 수행 결과: 로컬 이미지 파일과 기존 주소 33개를 비교하여 신규 새배경.png 1개 확인. 파일명 URL 인코딩 후 이미지주소.md에 CDN 주소와 GitHub 업로드 대기 상태 저장. git fetch origin 후 원격 main에 해당 이미지 없음 및 CDN HEAD HTTP 404 확인. Git 커밋·푸시 및 제품 코드 변경 없음.
+- 수정 파일: `2프로필/이미지주소.md`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`, `2프로필/docs/CHANGELOG.md` (저장소 루트 기준)
+- 작업 상태: 주소 저장 완료 / CDN 사용은 GitHub 업로드 대기

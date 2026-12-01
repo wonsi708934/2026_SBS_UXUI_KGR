@@ -106,3 +106,5 @@
 ### 기능 유지 코드 가독성 정리 (2026-12-01 17:20 KST)
 
 - HTML 중첩 구조·긴 속성 줄, CSS 선택자·구획 주석, JavaScript 이벤트 콜백·애니메이션 옵션·조건식과 기능별 구획 정리. 삭제된 효과를 설명하던 주석 정정. 기능·값·클래스·CSS 순서 유지. 수정 파일: `index.html`, `styles.css`, `script.js`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md` (이 폴더 기준), 저장소 루트 `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`. 확인 근거: 공백·주석 제외 코드 비교, JavaScript 문법 검사, 브라우저 PC·모바일 전후 DOM·문구·영역 크기·트리거 수·팝업 동작 동일 및 실행 오류 없음. Git 반영 전.
+
+- 2026-12-01 18:26 KST: 신규 이미지 새배경.png의 CDN 주소를 `2프로필/이미지주소.md`에 추가. 기존 주소 33개 보존. 근거: 로컬 이미지 파일명과 주소 목록 비교, git fetch origin 후 origin/main 경로 부재, CDN HEAD HTTP 404 확인. GitHub 업로드 대기 상태 명시. 제품 코드 및 이미지 원본 변경 없음. 수정 파일: `2프로필/이미지주소.md`, 루트 및 2프로필의 `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`. Git 반영 전.
