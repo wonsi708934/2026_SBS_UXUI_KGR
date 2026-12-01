@@ -2756,6 +2756,13 @@ if (나머지 연산자 식==0 ){ 더이상 어떤 걸 써야 할지 모르겠�
 
 - 입력 시각: 2026-12-01 20:18 KST (처리 중 확인; 정확한 수신 시각 확인 불가)
 - 원문: `VIiew2.png 파일명을 View2.png로 수정 후 cdn 주소를 다시 받아`
-- 수행 결과: 이미지 파일명 변경 및 신규 CDN 주소 확인 진행.
-- 수정 파일: `docs/PROMPT_HISTORY.md`, `2프로필/docs/PROMPT_HISTORY.md`
-- 작업 상태: 진행 중
+- 수행 결과: VIiew2.png를 View2.png로 로컬 이름 변경. Git blob 해시 f63df167380e883a294e9df97f828e9776f8bcae로 원본 내용 유지 확인. 현재 index.html에 남아 있는 기존 CDN 참조 2개(모니터·모바일)를 ./image/View2.png로 갱신하여 로딩 유지. 이미지주소.md에 새 CDN URL 및 업로드 대기 상태 추가, 과거 주소 보존. git fetch origin 후 원격에는 이전 이름만 있으며 새 URL HEAD HTTP 404 확인. 브라우저 두 카드의 로컬 새 경로 decode 및 3000×2000 이미지 로딩 성공. Git 커밋·푸시 수행 안 함. git diff --check 통과.
+- 수정 파일: `2프로필/image/VIiew2.png` → `2프로필/image/View2.png` (이름 변경), `2프로필/index.html`, `2프로필/이미지주소.md`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`, `2프로필/docs/CHANGELOG.md`
+- 작업 상태: 파일명·코드·주소 저장 완료 / 새 CDN 사용은 GitHub 반영 대기
+### PH-195
+
+- 입력 시각: 2026-12-01 20:21 KST (처리 중 확인; 정확한 수신 시각 확인 불가)
+- 원문: `class="showcase__card showcase__card--mobile" 이미지 계속 View1.png로 넣으라고 하지 않았나?`
+- 수행 결과: 사용자의 반복된 모바일 이미지 지정은 View 1.png임을 재확인. 직전 파일명 변경 작업에서 모바일까지 View2.png로 연결한 실수를 인정하고 모바일 카드만 View 1.png CDN 주소 및 4500×3000 크기로 복원. 모니터는 View2.png 유지. 브라우저 모바일 이미지 decode 성공 및 원본 4500×3000, 모니터 경로 확인. git diff --check 통과.
+- 수정 파일: `2프로필/index.html`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`, `2프로필/docs/PROMPT_HISTORY.md`, `2프로필/docs/CHANGELOG.md`
+- 작업 상태: 완료
