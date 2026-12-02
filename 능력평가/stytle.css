@@ -332,11 +332,11 @@ p {
 }
 
 .skills-card__visual-badge img {
-  width: 60px;
-  height: 48px;
+  width: 149.44%;
+  height: 119.27%;
   max-width: none;
-  margin-top: -4px;
-  margin-left: -10px;
+  margin-top: -4.024px;
+  margin-left: -9.832px;
 }
 
 .skills-card__tools {
@@ -360,6 +360,17 @@ p {
 .tool--ai { background: #300; color: #ff9a00; }
 .tool--id { background: #49021f; color: #f36; }
 .tool--js { background: #f7df1e; color: #171717; }
+
+.tool--figma {
+  position: relative;
+  display: block;
+}
+
+.tool--figma img {
+  position: absolute;
+  top: 0;
+  left: 8.5px;
+}
 
 .works {
   height: 1093px;
@@ -417,10 +428,29 @@ p {
 
 .footer {
   height: 699px;
-  background: url("./assets/footer-sand.png") center top / cover no-repeat;
+  padding-top: 284px;
+  background: var(--page) url("./assets/footer-sand.png") left 4px / 101.9% auto no-repeat;
+}
+
+.footer__message {
+  width: min(1328px, calc(100% - 48px));
+  margin: 0 auto;
+  color: var(--teal);
+  font-family: "Roboto", "Pretendard", sans-serif;
+  font-size: 48px;
+  font-weight: 500;
+  line-height: 66px;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
 }
 
 @media (max-width: 1600px) {
+  .footer__message {
+    font-size: clamp(24px, 2.5vw, 40px);
+    line-height: 1.5;
+    white-space: normal;
+  }
+
   .profile {
     height: auto;
     padding-bottom: 80px;
@@ -521,7 +551,8 @@ p {
   .project-card__index { margin-top: 24px; font-size: 15px; }
   .project-card h3 { margin-top: 16px; font-size: 25px; }
   .project-card__description { margin-top: 10px; font-size: 17px; }
-  .footer { height: 350px; }
+  .footer { height: auto; min-height: 350px; padding: 100px 0 80px; background-size: auto 100%; }
+  .footer__message { width: calc(100% - 40px); font-size: 22px; line-height: 1.6; word-break: keep-all; }
 }
 
 @media (prefers-reduced-motion: reduce) {
