@@ -450,6 +450,11 @@ button {
   padding-bottom: 70px;
 }
 
+.showcase__card--monitor .back,
+.showcase__card--mobile .back {
+  background-image: linear-gradient(to top, rgba(0, 0, 0, 0.55), transparent 40%);
+}
+
 .back-btn {
   display: flex;
   padding: 10px 32px;
