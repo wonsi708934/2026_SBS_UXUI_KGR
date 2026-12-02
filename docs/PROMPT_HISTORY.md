@@ -2797,3 +2797,35 @@ if (나머지 연산자 식==0 ){ 더이상 어떤 걸 써야 할지 모르겠�
 - 수행 결과: monitor와 mobile 카드에 WEB·PROCESS·PDF 버튼을 추가하고 기존 공용 팝업에 연결함. 카드 이미지는 유지하고 오버레이의 배경 이미지만 그라데이션으로 변경함. 브라우저에서 세 카드의 9개 버튼 모두 팝업 열기·닫기 및 선택 상태 초기화 확인.
 - 수정 파일: `2프로필/index.html`, `2프로필/styles.css`, `docs/PROMPT_HISTORY.md`, `docs/CHANGELOG.md`
 - 작업 상태: 완료
+
+### PH-198
+
+- 입력 시각: 2026-12-02 13:38 KST
+- 원문: 능력 평가파일 보여?
+- 수행 결과: 능력평가 폴더와 index.html, script.js, stytle.css 파일 존재 확인.
+- 수정 파일: docs/PROMPT_HISTORY.md, docs/CHANGELOG.md
+- 작업 상태: 완료
+
+### PH-199
+
+- 입력 시각: 2026-12-02 13:41 KST (처리 중 확인; 정확한 수신 시각 확인 불가)
+- 원문: https://www.figma.com/design/0r91pcrACup2CEBh3N4RYQ/[비공개]?node-id=620-574&t=3GfOgCkqvLNq7uuq-1 여기에 있는 피그마 내용 보여?
+- 수행 결과: Figma 노드 620:574에 접근해 구조와 화면 이미지 확인. 바다와 조개 표지, 소개, 프로필, 프로젝트 3개, 모래색 하단 배경으로 구성된 포트폴리오 시안 확인.
+- 수정 파일: docs/PROMPT_HISTORY.md, docs/CHANGELOG.md
+- 작업 상태: 완료
+
+### PH-200
+
+- 입력 시각: 2026-12-02 13:41 KST (처리 중 확인; 정확한 수신 시각 확인 불가)
+- 원문: 시안을 능력평가 파일에 있는  html/css/js 문서에  구현해줘
+- 수행 결과: 지정된 Figma 시안을 능력평가 포트폴리오로 구현. 표지, 소개, 프로필, 자격증 및 도구, 프로젝트 카드 3개, 하단 배경과 반응형 레이아웃을 작성하고 Figma 원본 자산 14개를 로컬에 저장. 1920px 화면에서 시안의 섹션 구성과 자산 표시 확인.
+- 수정 파일: 능력평가/index.html, 능력평가/stytle.css, 능력평가/script.js, 능력평가/assets/acp-illustrator.png, 능력평가/assets/acp-photoshop.png, 능력평가/assets/acp-visual-design.png, 능력평가/assets/css3.svg, 능력평가/assets/figma.svg, 능력평가/assets/footer-sand.png, 능력평가/assets/html5.svg, 능력평가/assets/intro-sand.png, 능력평가/assets/ocean.png, 능력평가/assets/portrait.png, 능력평가/assets/project-01.png, 능력평가/assets/project-02.png, 능력평가/assets/project-03.png, 능력평가/assets/sand.png, docs/PROMPT_HISTORY.md, docs/CHANGELOG.md
+- 작업 상태: 완료
+
+### PH-201
+
+- 입력 시각: 2026-12-02 13:49 KST (처리 중 확인; 정확한 수신 시각 확인 불가)
+- 원문: 수정된 부분 반영해줘
+- 수행 결과: 앞서 작성한 파일을 저장하고 모바일에서 모든 이미지가 로드되도록 조정. 작은 화면의 도구 아이콘을 한 줄로 맞추고 불필요한 JavaScript 동작과 파비콘 404를 정리. 1920px 및 390px 화면에서 이미지 로드, 가로 넘침 없음, 아이콘 정렬을 확인하고 node --check 통과.
+- 수정 파일: 능력평가/index.html, 능력평가/stytle.css, 능력평가/script.js, docs/PROMPT_HISTORY.md, docs/CHANGELOG.md
+- 작업 상태: 완료

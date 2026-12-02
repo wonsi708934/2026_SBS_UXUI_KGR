@@ -1,0 +1,529 @@
+@font-face {
+  font-family: "Pretendard";
+  src: url("../1코딩/모나미/font/Pretendard-Regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Pretendard";
+  src: url("../1코딩/모나미/font/Pretendard-Medium.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Pretendard";
+  src: url("../1코딩/모나미/font/Pretendard-Bold.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+  --page: #eef3ec;
+  --ink: #203f4b;
+  --teal: #437f7c;
+  --mint: #a5c5b7;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  overflow-x: hidden;
+  background: var(--page);
+  color: var(--ink);
+  font-family: "Pretendard", "Noto Sans KR", sans-serif;
+}
+
+img {
+  display: block;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+.cover,
+.intro,
+.profile,
+.works,
+.footer {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.cover {
+  height: 950px;
+  background: url("./assets/sand.png") center / cover no-repeat;
+}
+
+.cover__art {
+  position: absolute;
+  top: -47px;
+  left: 0;
+  width: 100%;
+  height: calc(100% + 131px);
+  object-fit: cover;
+  object-position: center;
+}
+
+.intro {
+  height: 950px;
+  background: var(--page) url("./assets/intro-sand.png") center -6px / 100% 960px no-repeat;
+}
+
+.intro__inner {
+  position: relative;
+  width: min(1482px, calc(100% - 48px));
+  height: 100%;
+  margin: 0 auto;
+}
+
+.intro__card {
+  position: absolute;
+  top: 141px;
+  left: 0;
+  width: 936px;
+  height: 706px;
+  padding: 48px;
+  border-radius: 24px;
+  background: var(--ink);
+  color: #fff;
+}
+
+.intro__index,
+.intro__role,
+.intro__year,
+.intro__keywords,
+.project-card__index {
+  font-family: "Pretendard", Arial, sans-serif;
+}
+
+.intro__index {
+  color: var(--mint);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.intro h1 {
+  margin-top: 64px;
+  font-size: 64px;
+  line-height: 1.2;
+}
+
+.intro__role {
+  margin-top: 42px;
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.intro__year {
+  margin-top: 24px;
+  margin-left: -12px;
+  color: var(--teal);
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.intro__tagline {
+  margin-top: 49px;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.48;
+}
+
+.intro__keywords {
+  position: absolute;
+  bottom: 58px;
+  left: 48px;
+  color: var(--mint);
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.profile {
+  height: 950px;
+  background: var(--page);
+}
+
+.profile__inner,
+.works__inner {
+  width: min(1440px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+.profile h2,
+.works h2 {
+  font-size: 64px;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+.profile h2 {
+  padding-top: 70px;
+}
+
+.profile__layout {
+  display: grid;
+  grid-template-columns: 344px 1084px;
+  gap: 73px;
+  margin-top: 33px;
+}
+
+.portrait-card {
+  height: 660px;
+  padding: 24px 28px;
+  border-radius: 24px;
+  background: #fff;
+  overflow: hidden;
+}
+
+.portrait-card__photo {
+  width: 296px;
+  height: 400px;
+  margin-left: -4px;
+  object-fit: cover;
+  object-position: center 32%;
+}
+
+.portrait-card h3 {
+  margin-top: 34px;
+  font-size: 32px;
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+  white-space: nowrap;
+}
+
+.portrait-card__role {
+  margin-top: 20px;
+  color: var(--teal);
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.portrait-card__detail {
+  margin-top: 17px;
+  color: #666;
+  font-size: 18px;
+  line-height: 28px;
+}
+
+.portrait-card__detail + .portrait-card__detail {
+  margin-top: 7px;
+}
+
+.profile__details {
+  position: relative;
+  margin-top: 41px;
+  height: 621px;
+}
+
+.about-card,
+.training-card,
+.skills-card {
+  border-radius: 24px;
+  overflow: hidden;
+}
+
+.about-card {
+  width: 1084px;
+  height: 208px;
+  padding: 22px 29px;
+  background: var(--teal);
+  color: #fff;
+}
+
+.about-card p {
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 66px;
+  letter-spacing: -0.02em;
+}
+
+.training-cards {
+  display: grid;
+  gap: 17px;
+  position: absolute;
+  top: 289px;
+  left: 0;
+}
+
+.training-card {
+  width: 423px;
+  height: 150px;
+  padding: 24px 28px;
+  background: var(--mint);
+}
+
+.training-card h3 {
+  font-size: 24px;
+  line-height: 1.2;
+}
+
+.training-card p {
+  margin: 15px 0 0 12px;
+  color: #666;
+  font-size: 18px;
+  line-height: 28px;
+}
+
+.skills-card {
+  position: absolute;
+  top: 289px;
+  left: 478px;
+  width: 602px;
+  height: 332px;
+  padding: 28px;
+  background: #fff;
+}
+
+.skills-card h3 {
+  color: var(--teal);
+  font-size: 25px;
+  line-height: 1.2;
+}
+
+.skills-card__badges,
+.skills-card__tools {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.skills-card__badges {
+  margin-top: 66px;
+}
+
+.skills-card__badges > img,
+.skills-card__visual-badge,
+.skills-card__tools > img,
+.tool {
+  width: 40px;
+  height: 40px;
+  flex: 0 0 40px;
+}
+
+.skills-card__badges > img {
+  object-fit: cover;
+}
+
+.skills-card__visual-badge {
+  display: block;
+  overflow: hidden;
+}
+
+.skills-card__visual-badge img {
+  width: 60px;
+  height: 48px;
+  max-width: none;
+  margin-top: -4px;
+  margin-left: -10px;
+}
+
+.skills-card__tools {
+  margin-top: 59px;
+}
+
+.skills-card__tools > img {
+  object-fit: contain;
+}
+
+.tool {
+  display: grid;
+  place-items: center;
+  border-radius: 7px;
+  font-family: Arial, sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.tool--ps { background: #001e36; color: #31a8ff; }
+.tool--ai { background: #300; color: #ff9a00; }
+.tool--id { background: #49021f; color: #f36; }
+.tool--js { background: #f7df1e; color: #171717; }
+
+.works {
+  height: 1093px;
+  background: var(--page);
+}
+
+.works h2 {
+  padding-top: 76px;
+}
+
+.works__description {
+  margin-top: 7px;
+  color: var(--teal);
+  font-size: 24px;
+}
+
+.works__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 464px);
+  gap: 24px;
+  margin-top: 47px;
+}
+
+.project-card {
+  height: 690px;
+  padding: 24px;
+  border-radius: 24px;
+  background: #fff;
+  overflow: hidden;
+}
+
+.project-card > img {
+  width: 416px;
+  height: 430px;
+  object-fit: cover;
+}
+
+.project-card__index {
+  margin-top: 36px;
+  color: var(--teal);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.project-card h3 {
+  margin-top: 25px;
+  font-size: 30px;
+  line-height: 1.2;
+}
+
+.project-card__description {
+  margin-top: 17px;
+  font-size: 20px;
+}
+
+.footer {
+  height: 699px;
+  background: url("./assets/footer-sand.png") center top / cover no-repeat;
+}
+
+@media (max-width: 1600px) {
+  .profile {
+    height: auto;
+    padding-bottom: 80px;
+  }
+
+  .profile__layout {
+    grid-template-columns: minmax(280px, 344px) minmax(0, 1fr);
+    gap: clamp(24px, 3vw, 73px);
+  }
+
+  .profile__details {
+    height: auto;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+    gap: 24px;
+  }
+
+  .about-card {
+    grid-column: 1 / -1;
+    width: 100%;
+  }
+
+  .training-cards,
+  .skills-card {
+    position: static;
+  }
+
+  .training-card,
+  .skills-card {
+    width: 100%;
+  }
+
+  .skills-card__tools { gap: 8px; }
+
+  .works {
+    height: auto;
+    padding-bottom: 100px;
+  }
+
+  .works__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .project-card > img {
+    width: 100%;
+  }
+}
+
+@media (max-width: 1050px) {
+  .cover { height: 60vw; min-height: 360px; }
+  .cover__art { top: 0; height: 100%; }
+  .intro { height: 720px; background-size: cover; }
+  .intro__card { top: 70px; width: min(100%, 780px); height: 580px; }
+  .intro h1 { margin-top: 45px; }
+  .intro__tagline { margin-top: 35px; }
+  .profile__layout { grid-template-columns: 1fr; }
+  .portrait-card { width: 344px; }
+  .profile__details { margin-top: 0; }
+  .works__grid { gap: 16px; }
+  .project-card { height: auto; min-height: 560px; }
+  .project-card > img { height: 300px; }
+}
+
+@media (max-width: 700px) {
+  .cover { min-height: 0; height: 56vw; }
+  .intro { height: 610px; }
+  .intro__inner,
+  .profile__inner,
+  .works__inner { width: calc(100% - 40px); }
+  .intro__card { top: 60px; height: 490px; padding: 30px; border-radius: 20px; }
+  .intro__index { font-size: 14px; }
+  .intro h1 { margin-top: 55px; font-size: 46px; }
+  .intro__role { margin-top: 20px; font-size: 18px; }
+  .intro__year { margin: 15px 0 0; font-size: 14px; }
+  .intro__tagline { margin-top: 44px; font-size: 24px; }
+  .intro__keywords { bottom: 32px; left: 30px; font-size: 12px; }
+  .profile h2,
+  .works h2 { font-size: 42px; }
+  .profile h2 { padding-top: 65px; }
+  .profile__layout { margin-top: 25px; gap: 24px; }
+  .portrait-card { width: min(100%, 344px); }
+  .portrait-card__photo { width: 100%; }
+  .portrait-card h3 { font-size: 27px; }
+  .profile__details { display: block; }
+  .about-card { height: auto; min-height: 180px; padding: 24px; }
+  .about-card p { font-size: 22px; line-height: 1.8; }
+  .training-cards { display: grid; margin-top: 20px; }
+  .training-card { height: 145px; }
+  .skills-card { height: auto; margin-top: 20px; padding: 20px 20px 32px; }
+  .skills-card h3 { font-size: 19px; }
+  .skills-card__badges { margin-top: 35px; }
+  .skills-card__tools { margin-top: 35px; gap: 2px; flex-wrap: wrap; }
+  .works h2 { padding-top: 65px; }
+  .works__description { font-size: 16px; line-height: 1.5; }
+  .works__grid { grid-template-columns: 1fr; margin-top: 35px; gap: 20px; }
+  .project-card { min-height: 0; padding: 20px; }
+  .project-card > img { height: min(83vw, 430px); }
+  .project-card__index { margin-top: 24px; font-size: 15px; }
+  .project-card h3 { margin-top: 16px; font-size: 25px; }
+  .project-card__description { margin-top: 10px; font-size: 17px; }
+  .footer { height: 350px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
