@@ -136,3 +136,7 @@
 - 2026-12-04: GDWEB WEB 선정작 세 번째 줄 10개 분석 계획과 예상 소요 시간 안내(PH-214). 근거: 지디웹.md의 WEB 분석 절과 도입된 FigJam 집계 기준 확인. 수정 파일: docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
 - 2026-12-04: GDWEB WEB 선정작 네 번째 줄 10개 분석 계획과 예상 소요 시간 안내(PH-215). 근거: 지디웹.md 기존 분석 절과 FigJam 집계 기준 확인. 수정 파일: docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
 - 2026-12-04: GDWEB 네 번째 줄 분석 진행 상태 안내(PH-216~217). 근거: PH-215 계획 전달 기록 및 지디웹.md에서 네 번째 줄 분석 절 미작성 확인. 수정 파일: docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
+- 2026-12-04 11:31:42 KST: GDWEB 디자인 분석의 중단 지점 확인 및 기록(PH-218~219). 첫 줄 10개 분석과 FigJam 예시 반영 완료, 두 번째부터 네 번째 줄까지는 계획 안내 단계. 근거: PH-210~217, 지디웹.md의 01~10 절 및 28df998 대조. 수정 파일: docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
+- 2026-12-04: 지디웹 WEB 네 번째 줄 31~40번 디자인 분석을 재개해 지디웹.md에 추가(PH-220). 근거는 지디웹 기본 목록·상세, Chromium 929 × 869 CSS px 원본 화면과 DOM, ACRYL AI·디마이너스원 등록 캡처, 양식 160개와 요약·상세 집계 대조. 수정 파일은 3기획안/2디자인 분석/지디웹.md, docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
+- 2026-12-04 11:51 KST: 지디웹 WEB 다섯 번째 줄 41~50번 분석 계획과 예상 시간 안내(PH-221). 근거는 기본 목록, 디자인 분석 양식, 지디웹.md의 기존 분석 위치 대조. 수정 파일은 docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
+- 2026-12-04: 지디웹 WEB 다섯 번째 줄 41~50번 작품 분석을 지디웹.md에 추가(PH-222). 근거는 GDWEB 원본 목록·상세, 1,440 × 900 CSS px 원본 9개 실측, 교보 SBI저축은행 GDWEB 등록 캡처, 양식 160개 항목 및 집계 대조. 수정 파일은 3기획안/2디자인 분석/지디웹.md, docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
