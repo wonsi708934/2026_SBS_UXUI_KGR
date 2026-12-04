@@ -144,3 +144,5 @@
 - 2026-12-04: 지디웹 WEB 여섯 번째 줄 51~60번 작품 분석을 지디웹.md에 추가(PH-224). 근거는 지디웹 기본 목록·상세와 1,440 × 900 CSS px 원본 10개 화면 및 DOM, 160개 분석 항목과 집계 값 대조. 수정 파일은 3기획안/2디자인 분석/지디웹.md, docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
 - 2026-12-04 12:46 KST: Pinterest web design 검색 결과에서 핀 30개 이상을 분석해 핀터레스트.md를 작성하는 계획과 예상 시간 안내(PH-225). 근거는 검색 화면, 대상 문서, 디자인 분석 양식 확인. 수정 파일은 docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
 - 2026-12-04 12:47 KST: 직접 조작 가능한 Chrome에 Pinterest web design 검색 화면 표시(PH-226). 근거는 Playwright의 페이지 URL·제목과 Windows 전면 창 확인. 수정 파일은 docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
+- 2026-12-04 12:48 KST: Playwright MCP 전용 Chrome의 Pinterest 검색 화면을 열고 별도 프로세스를 활성화함(PH-227). 근거는 MCP 페이지 URL과 Windows 전면 프로세스 일치 확인. PH-226의 전면 Chrome과 MCP 연결 창은 별개 프로세스였음을 정정함. 수정 파일은 docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
+- 2026-12-04: Pinterest web design 핀 30개 분석을 핀터레스트.md에 작성(PH-228). 근거는 검색 결과의 고유 핀 ID, 이미지 30개 시각 확인 및 해시 대조, 양식 480개 항목과 적용 판단 60개 검증. 수정 파일은 3기획안/2디자인 분석/핀터레스트.md, docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
