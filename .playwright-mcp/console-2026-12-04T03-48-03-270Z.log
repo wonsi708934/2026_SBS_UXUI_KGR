@@ -1,0 +1,27 @@
+[    1289ms] [ERROR] Unexpected hydration error Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings. 
+    at Suspense (<anonymous>)
+    at g (https://s.pinimg.com/webapp/95365.ko_KR-94764740320de8f5.mjs:23:31672)
+    at o6 (https://s.pinimg.com/webapp/www/_client.ko_KR-06c6d41af20e6422.mjs:232:14189)
+    at t7 (https://s.pinimg.com/webapp/www/_client.ko_KR-06c6d41af20e6422.mjs:232:35032)
+    at ra (https://s.pinimg.com/webapp/www/_client.ko_KR-06c6d41af20e6422.mjs:232:36116)
+    at uo (https://s.pinimg.com/webapp/www/_client.ko_KR-06c6d41af20e6422.mjs:262:92260)
+    at reduxProvider (https://s.pinimg.com/webapp/www/_client.ko_KR-06c6d41af20e6422.mjs:266:171026)
+    at https://s.pinimg.com/webapp/www/_client.ko_KR-06c6d41af20e6422.mjs:266:152445
+    at mP (https://s.pinimg.com/webapp/www/_client.ko_KR-06c6d41af20e6422.mjs:266:121235)
+    at mx (https://s.pinimg.com/webapp/www/_client.ko_KR-06c6d41af20e6422.mjs:266:121310)
+    at ms (https://s.pinimg.com/webapp/www/_client.ko_KR-06c6d41af20e6422.mjs:266:117473)
+    at T (https://s.pinimg.com/webapp/83183.ko_KR-ac647abbd1c28cd3.mjs:1:82400)
+    at u (https://s.pinimg.com/webapp/95365.ko_KR-94764740320de8f5.mjs:23:18002)
+    at https://s.pinimg.com/webapp/vendor-react-503f564410da7f65.mjs:9:80705
+    at s (https://s.pinimg.com/webapp/83124.ko_KR-b5d92b5f696d40da.mjs:1:81644)
+    at m (https://s.pinimg.com/webapp/95365.ko_KR-94764740320de8f5.mjs:23:1826)
+    at mc (https://s.pinimg.com/webapp/www/_client.ko_KR-06c6d41af20e6422.mjs:266:118359)
+    at tB (https://s.pinimg.com/webapp/vendor-react-503f564410da7f65.mjs:14:6445)
+    at tV (https://s.pinimg.com/webapp/vendor-react-503f564410da7f65.mjs:14:4339)
+    at https://s.pinimg.com/webapp/vendor-react-503f564410da7f65.mjs:14:12727
+    at nr (https://s.pinimg.com/webapp/vendor-react-503f564410da7f65.mjs:14:15375)
+    at t5 (https://s.pinimg.com/webapp/vendor-react-503f564410da7f65.mjs:14:9086)
+    at Suspense (<anonymous>) @ https://s.pinimg.com/webapp/www/_client.ko_KR-06c6d41af20e6422.mjs:266
+[    1344ms] [WARNING] [GSI_LOGGER]: Your client application uses one of the Google One Tap prompt UI status methods that may stop functioning when FedCM becomes mandatory. Refer to the migration guide to update your code accordingly and opt-in to FedCM to test your changes. Learn more: https://developers.google.com/identity/gsi/web/guides/fedcm-migration?s=dc#display_moment and https://developers.google.com/identity/gsi/web/guides/fedcm-migration?s=dc#skipped_moment @ https://accounts.google.com/gsi/client?hl=ko:89
+[    1527ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://kr.pinterest.com/secure/unauth_user_data/:1
+[    1617ms] [ERROR] FedCM was disabled either temporarily based on previous user action or permanently via site settings. Try manage third-party sign-in via the icon to the left of the URL bar or via site settings. @ https://kr.pinterest.com/search/pins/?q=web%20design&rs=typed:1
