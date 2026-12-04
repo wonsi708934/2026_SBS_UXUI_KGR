@@ -122,3 +122,17 @@
 - 2026-12-02: 반응형 자산 로딩 및 모바일 도구 아이콘 정렬 보완(PH-201). 파일: 능력평가/index.html, 능력평가/stytle.css, 능력평가/script.js, docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. 확인 근거: 브라우저 1920px/390px에서 이미지 로드, 모바일 가로 넘침 없음, 도구 아이콘 한 줄 정렬, node --check 통과. Git 반영 전.
 - 2026-12-02 14:16 KST: 작업 기록 규칙 재확인 및 능력평가 검토 결과 기록(PH-131 재입력, PH-202). HTML/CSS 로컬 참조 누락 0개, JavaScript 문법 검사 통과, 임시 문구와 보고서 이미지 14개 누락 확인. 근거: 로컬 원문 및 Test-Path 대조, node --check. 제품 파일 변경 없음. 수정 파일: docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
 - 2026-12-02: 수정된 Figma 620:574 시안을 코드에 반영(PH-203). 자기소개 문구 갱신, 푸터 다짐 두 줄 추가 및 배경·반응형 배치 조정, Figma 아이콘 원본 크기와 자격증 크롭 정합성 보완. 파일: 능력평가/index.html, 능력평가/stytle.css, docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. 근거: Figma 디자인 컨텍스트·스크린샷, 자산 14개 대조, 실제 CSS viewport 1920×1080·390×844·320×740에서 이미지 로드 및 가로 넘침 없음 확인, node --check 및 git diff --check 통과. 자산·JavaScript 최종 변경 없음. Git 반영 전.
+- 2026-12-04 09:14 KST: Playwright MCP 브라우저 열기 요청 처리(PH-105 재입력). 확인 근거: 새 about:blank 탭이 활성 탭으로 표시되었고 Playwright 페이지 응답 및 Windows Chrome 창 활성화 성공을 확인함. 수정 파일: docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
+- 2026-12-04 09:16 KST: 강의장 Figma 파일의 링크 대상 리서치 페이지와 틈새로 브랜드 발표 구성 확인(PH-204). 근거: Figma MCP 페이지·레이어 메타데이터 및 표지 스크린샷. 수정 파일: docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
+- 2026-12-04 09:29 KST: FigJam 리서치 보드의 지정 섹션 확인 및 요약(PH-205). 근거: 대상 섹션 구조와 자료 이미지 7장. 수정 파일: docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
+- 2026-12-04 09:33 KST: Figma Design·FigJam의 지정 섹션을 대조해 틈새로 시각디자인 리서치 보고서 작성(PH-206). 근거: Figma 발표·보완 프레임, FigJam 자료 이미지, Markdown 표와 출처 링크 확인. 수정 파일: 3기획안/1리서치/2026.12.04(금).md, docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
+- 2026-12-04 09:42 KST: 지디웹 사이트 분석 보고서 작성(PH-207). 근거: 공식 심사 안내, Playwright 화면·쇼핑 필터·작품 상세 확인, WEB 선정작 60장의 디자인 실측, 문서 항목 순서 및 표 검증. 수정 파일: 3기획안/2디자인 분석/지디웹.md, docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
+- 2026-12-04 09:47 KST: 디자인 분석 양식 조회(PH-208). 근거: 원문에서 디자인 분석 16개 항목과 적용 후 분석 2개 항목 확인. 수정 파일: docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
+- 2026-12-04 09:51 KST: GDWEB WEB 선정작 상단 10개 분석 계획과 예상 시간 안내(PH-209). 근거: 기존 디자인 분석 양식과 지디웹.md 목차 확인. 수정 파일: docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
+- 2026-12-04: GDWEB WEB 선정작 첫 줄 10개 디자인 분석을 지디웹.md의 실측과 UX 평가 사이에 추가(PH-210). 원본 9개 실측, ddai 1개 등록 캡처 분석. 기준: Chromium 1440×900, 작품별 양식 16개 항목과 순서 검증. 수정 파일: 3기획안/2디자인 분석/지디웹.md, docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
+- 2026-12-04: 지디웹 디자인 분석을 그리드 시스템·Scroll Lab 수업 예시와 디자인 분석 양식에 맞춰 보완(PH-211). 근거: 참고자료 링크 직접 확인, 사이트 10개×16항목 및 모션 비교·적용 판단 검증. 수정 파일: 3기획안/2디자인 분석/지디웹.md, docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
+- 2026-12-04: FigJam 디자인 분석 예시를 반영해 지디웹 목록 및 WEB 선정작 10개의 시각적 요소 분류와 합계를 보완(PH-212). 근거: FigJam 예시 이미지와 선정작 캡처, 양식 순서·요약/상세 합계 대조. 수정 파일: 3기획안/2디자인 분석/지디웹.md, docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
+- 2026-12-04: GDWEB WEB 선정작 두 번째 줄 10개 분석 계획과 예상 소요 시간 안내(PH-213). 근거: 지디웹.md 기존 첫 줄 분석 및 FigJam 집계 기준 확인. 수정 파일: docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
+- 2026-12-04: GDWEB WEB 선정작 세 번째 줄 10개 분석 계획과 예상 소요 시간 안내(PH-214). 근거: 지디웹.md의 WEB 분석 절과 도입된 FigJam 집계 기준 확인. 수정 파일: docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
+- 2026-12-04: GDWEB WEB 선정작 네 번째 줄 10개 분석 계획과 예상 소요 시간 안내(PH-215). 근거: 지디웹.md 기존 분석 절과 FigJam 집계 기준 확인. 수정 파일: docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
+- 2026-12-04: GDWEB 네 번째 줄 분석 진행 상태 안내(PH-216~217). 근거: PH-215 계획 전달 기록 및 지디웹.md에서 네 번째 줄 분석 절 미작성 확인. 수정 파일: docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
