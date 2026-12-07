@@ -162,3 +162,11 @@
 - Behance web design 최신순 웹사이트 프로젝트 30개 분석 계획과 예상 시간 4시간 30분~7시간을 기록함(PH-241). 근거는 검색 화면의 최신순 메뉴, 공식 도움말, 기존 분석 문서와 양식 확인. 수정 파일은 docs/PROMPT_HISTORY.md와 docs/CHANGELOG.md. Git 반영 전.
 - 디자인 분석 양식.md의 [디자인 분석 예시] 아래에 FigJam 이미지의 16개 항목을 정리함(PH-242). 근거는 섹션 288:1620의 이미지 확인과 구성요소 합계 72개 검산. 수정 파일은 3기획안/2디자인 분석/디자인 분석 양식.md, docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
 - Behance 최신순 30개 분석 계획 및 현재 진행 상태 안내를 기록함(PH-243). 근거는 PH-241~242와 빈해스.md 확인. 수정 파일은 docs/PROMPT_HISTORY.md와 docs/CHANGELOG.md. Git 반영 전.
+- Behance web design 최신순 웹사이트 프로젝트 30개 분석을 빈해스.md의 프로젝트 상세 화면 뒤에 추가함(PH-244). 각 작품의 16항목과 틈새로 적용 판단, 별도 그리드·모션 비교를 기록함. 근거는 검색 두 페이지와 프로젝트 상세, 공개 시안, 원본 웹 2개의 DOM, 그리드·Scroll Lab 수업 및 FigJam 예시 대조. 수정 파일은 3기획안/2디자인 분석/빈해스.md, docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
+- 빈해스.md의 전체 내용을 비핸스.md로 옮기고 빈해스.md를 삭제함(PH-245). 근거는 이전 전후 SHA-256과 바이트 수 일치, 대상 상대 링크 5개 확인. 수정 파일은 3기획안/2디자인 분석/비핸스.md 및 빈해스.md(삭제), docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
+- 2디자인 분석 폴더의 결과를 FigJam의 2027 디자인트렌드 분석 페이지에 정리함(PH-246). 작품 100건 목록, 요약과 안내 9개 섹션, Markdown 원문 13개·빈 문서 표시 1개, Behance 캡처 2장을 구성함. 근거는 작품 링크와 이미지 배치, 원문 체크섬, 기존 실행 계획 및 대표 스크린샷 확인. 수정 대상은 지정 FigJam 보드와 docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. 저장소 기록 Git 반영 전.
+- Behance 계획과 관련한 이전 프롬프트 입력 여부 확인을 기록함(PH-247). 현재 대화와 저장소 기록에서 인용 문구의 이전 입력을 찾지 못했고, PH-241의 계획 요청과 PH-244의 분석 요청을 대조함. 수정 파일은 docs/PROMPT_HISTORY.md와 docs/CHANGELOG.md. Git 반영 전.
+- Behance 분석 계획 안내 이후의 실행 지시 여부 확인을 기록함(PH-248). 근거는 PH-241~244의 원문과 요청 순서 대조. 수정 파일은 docs/PROMPT_HISTORY.md와 docs/CHANGELOG.md. Git 반영 전.
+- 2027년 웹사이트 트렌드 조사 계획과 FigJam 기록 위치 안내를 기록함(PH-249). 근거는 PH-237·238·246의 수립 및 보드 정리 기록. 수정 파일은 docs/PROMPT_HISTORY.md와 docs/CHANGELOG.md. Git 반영 전.
+- 2027년 웹사이트 트렌드 조사 실행 계획을 별도 Markdown으로 기록함(PH-250). 기존 계획과 FigJam의 출처·실행 6단계·완료 기준을 대조하고 예상 시간 합계 480~690분을 확인함. 수정 파일은 3기획안/2디자인 분석/2027년 웹사이트 트렌드 조사 실행 계획.md, docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
+- codex resume 관련 프로세스의 종료 상태를 다시 확인함(PH-251). 근거는 앞서 실행한 프로세스 ID 4개의 Windows 조회 결과. 수정 파일은 docs/PROMPT_HISTORY.md와 docs/CHANGELOG.md. Git 반영 전.
