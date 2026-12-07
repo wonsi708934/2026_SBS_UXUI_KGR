@@ -146,3 +146,19 @@
 - 2026-12-04 12:47 KST: 직접 조작 가능한 Chrome에 Pinterest web design 검색 화면 표시(PH-226). 근거는 Playwright의 페이지 URL·제목과 Windows 전면 창 확인. 수정 파일은 docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
 - 2026-12-04 12:48 KST: Playwright MCP 전용 Chrome의 Pinterest 검색 화면을 열고 별도 프로세스를 활성화함(PH-227). 근거는 MCP 페이지 URL과 Windows 전면 프로세스 일치 확인. PH-226의 전면 Chrome과 MCP 연결 창은 별개 프로세스였음을 정정함. 수정 파일은 docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
 - 2026-12-04: Pinterest web design 핀 30개 분석을 핀터레스트.md에 작성(PH-228). 근거는 검색 결과의 고유 핀 ID, 이미지 30개 시각 확인 및 해시 대조, 양식 480개 항목과 적용 판단 60개 검증. 수정 파일은 3기획안/2디자인 분석/핀터레스트.md, docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
+
+## 2026-12-07
+
+- 저장소 기록 지침 및 Codex 세션 재개 명령 실행을 기록함(PH-229~230). CLI 도움말과 새 PowerShell 및 Codex 프로세스 실행을 확인함. 수정 파일은 docs/PROMPT_HISTORY.md와 docs/CHANGELOG.md. Git 반영 전.
+- Codex CLI 세션 목록 위치 안내와 PowerShell 재실행을 기록함(PH-231). CLI 도움말, 공식 문서, 새 프로세스 실행을 확인함. 수정 파일은 docs/PROMPT_HISTORY.md와 docs/CHANGELOG.md. Git 반영 전.
+- 2027년 웹디자인·시각디자인 리서치 출처 가이드를 작성함(PH-232). 웹·UX 5곳, 시각디자인 4곳, 국내 2곳의 전문 자료와 활용 범위를 기록함. 근거는 발행처 원문, 조사 방법, 공식 보고서 목록과 학술지 검색 페이지. 수정 파일은 3기획안/1리서치/2027트렌드 조사.md, docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
+- 2027트렌드 조사.md를 3기획안/1리서치에서 3기획안/2디자인 분석으로 이동함(PH-233). 기존 경로의 파일 부재와 이동 전후 SHA-256 일치를 확인함. 수정 파일은 조사 문서의 이전·이동 경로와 docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
+- Codex 세션 재개용 PowerShell 창 종료를 기록함(PH-234). 실행 시 확인한 프로세스 ID를 대조해 종료를 확인함. 수정 파일은 docs/PROMPT_HISTORY.md와 docs/CHANGELOG.md. Git 반영 전.
+- 사용자 및 팀원 문서 8개를 3기획안/2디자인 분석/2027트렌드 조사.md에 주제별 병합하고, 3기획안/2027트렌드조사_팀원 안의 파일 7개 이름을 주제에 맞게 변경함(PH-235). 원문 865줄, 외부 URL 223건, 내부 목차 앵커와 팀원 파일의 SHA-256을 대조함. 수정 파일은 병합 문서와 docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. 파일명 변경 내역은 PH-235에 기록함. Git 반영 전.
+- 2027트렌드조사_팀원 폴더를 3기획안/2디자인 분석 안으로 옮기고, 2027트렌드 조사.md의 원본 링크 43개를 갱신함(PH-236). 이동한 파일 7개의 SHA-256 일치와 링크 대상 경로를 확인함. 변경 경로는 팀원 폴더의 이전·이동 경로, 최종 기록, docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
+- 2027년 웹사이트 트렌드 조사의 출처 선정 및 실행 계획 수립을 기록함(PH-237). 근거는 기존 최종 조사 기록의 전망·실측·사용성 자료와 기록 양식 대조. 수정 파일은 docs/PROMPT_HISTORY.md와 docs/CHANGELOG.md. Git 반영 전.
+- FigJam의 2027 디자인트렌드 분석 페이지에 웹사이트 트렌드 조사 실행 계획을 기록함(PH-238). 페이지 78:477에 생성한 섹션 79:477의 텍스트 39개와 스크린샷을 확인함. 수정 대상은 지정 FigJam 보드와 docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. 저장소 기록 Git 반영 전.
+- Behance 사이트 1차 분석 및 요청 파일명 정정을 기록함(PH-239~240). 빈해스.md에 탐색 구조, 반응형 4·2·1열, 16개 분석 항목과 상세·적용 검토를 기록함. 근거는 공식 도움말, Chromium 화면·DOM·계산 스타일과 필터 조작 확인. 수정 파일은 3기획안/2디자인 분석/빈해스.md, 같은 폴더의 behance-evidence/search-desktop.png와 project-desktop.png, docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
+- Behance web design 최신순 웹사이트 프로젝트 30개 분석 계획과 예상 시간 4시간 30분~7시간을 기록함(PH-241). 근거는 검색 화면의 최신순 메뉴, 공식 도움말, 기존 분석 문서와 양식 확인. 수정 파일은 docs/PROMPT_HISTORY.md와 docs/CHANGELOG.md. Git 반영 전.
+- 디자인 분석 양식.md의 [디자인 분석 예시] 아래에 FigJam 이미지의 16개 항목을 정리함(PH-242). 근거는 섹션 288:1620의 이미지 확인과 구성요소 합계 72개 검산. 수정 파일은 3기획안/2디자인 분석/디자인 분석 양식.md, docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
+- Behance 최신순 30개 분석 계획 및 현재 진행 상태 안내를 기록함(PH-243). 근거는 PH-241~242와 빈해스.md 확인. 수정 파일은 docs/PROMPT_HISTORY.md와 docs/CHANGELOG.md. Git 반영 전.
