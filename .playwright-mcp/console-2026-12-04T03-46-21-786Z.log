@@ -1,0 +1,2 @@
+[   58486ms] [ERROR] User declined or dismissed prompt. API exponential cool down triggered. @ https://kr.pinterest.com/search/pins/?q=web%20design&rs=typed:1
+[   58486ms] [ERROR] [GSI_LOGGER]: FedCM get() rejects with NetworkError: Error retrieving a token. @ https://accounts.google.com/gsi/client?hl=ko:89
