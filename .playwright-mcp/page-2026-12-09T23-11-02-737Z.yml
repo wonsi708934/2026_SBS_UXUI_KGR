@@ -1,0 +1,775 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]: Loading finished
+  - generic [ref=e5]:
+    - paragraph [ref=e7]:
+      - link "Skip to main content" [ref=e8] [cursor=pointer]:
+        - /url: "#main"
+    - banner [ref=e10]:
+      - generic [ref=e14]:
+        - link "Canva home" [ref=e17] [cursor=pointer]:
+          - /url: /
+        - navigation [ref=e24]:
+          - list [ref=e25]:
+            - listitem [ref=e26]:
+              - button "Design" [ref=e27] [cursor=pointer]
+            - listitem [ref=e29]:
+              - button "Product" [ref=e30] [cursor=pointer]
+            - listitem [ref=e32]:
+              - button "Plans" [ref=e33] [cursor=pointer]
+            - listitem [ref=e35]:
+              - button "Business" [ref=e36] [cursor=pointer]
+            - listitem [ref=e38]:
+              - button "Education" [ref=e39] [cursor=pointer]
+            - listitem [ref=e41]:
+              - button "Help" [ref=e42] [cursor=pointer]
+        - generic [ref=e46]:
+          - button "Sign up" [ref=e48] [cursor=pointer]
+          - button "Log in" [ref=e50] [cursor=pointer]
+    - main [ref=e52]:
+      - generic [ref=e59]:
+        - heading "Design Trends" [level=1] [ref=e60]
+        - paragraph [ref=e63]: Hold that prompt. Let’s take ideas beyond the screen and into the real world. Explore the Design Trends, make them unmistakably yours, and shape 2027 into your Year of Making It Real.
+      - generic [ref=e66]:
+        - heading "Explore the five trends" [level=2] [ref=e69]
+        - generic [ref=e71]:
+          - list "Explore the five trends Carousel" [ref=e72]:
+            - listitem [ref=e73]:
+              - link [ref=e75] [cursor=pointer]:
+                - /url: "#archive-era"
+                - generic [ref=e85]:
+                  - heading "Archive Era" [level=3] [ref=e86]
+                  - paragraph [ref=e87]: Memory-keeping through mementos and keepsakes drawn from life’s moments.
+                  - paragraph [ref=e89]:
+                    - generic [ref=e90]: Discover more
+            - listitem [ref=e91]:
+              - link [ref=e93] [cursor=pointer]:
+                - /url: "#codebreaking"
+                - generic [ref=e103]:
+                  - heading "Codebreaking" [level=3] [ref=e104]
+                  - paragraph [ref=e105]: Expressive interfaces, bitmap fonts, and glowy gradients bring the spark of joy back to tech.
+                  - paragraph [ref=e107]:
+                    - generic [ref=e108]: Discover more
+            - listitem [ref=e109]:
+              - link [ref=e111] [cursor=pointer]:
+                - /url: "#slow-burn"
+                - generic [ref=e121]:
+                  - heading "Slow Burn" [level=3] [ref=e122]
+                  - paragraph [ref=e123]: Not perfect? Not a problem. What matters is the care that goes into making it.
+                  - paragraph [ref=e125]:
+                    - generic [ref=e126]: Discover more
+            - listitem [ref=e127]:
+              - link [ref=e129] [cursor=pointer]:
+                - /url: "#rebel-by-design"
+                - generic [ref=e139]:
+                  - heading "Rebel by Design" [level=3] [ref=e140]
+                  - paragraph [ref=e141]: All caps, sharp edges, zero apologies. And it’s not just a phase.
+                  - paragraph [ref=e143]:
+                    - generic [ref=e144]: Discover more
+            - listitem [ref=e145]:
+              - link [ref=e147] [cursor=pointer]:
+                - /url: "#wonderstruck"
+                - generic [ref=e157]:
+                  - heading "Wonderstruck" [level=3] [ref=e158]
+                  - paragraph [ref=e159]: "This is what fairytale dreams are made of: sparkles, mystery, and a whole lot of magic."
+                  - paragraph [ref=e161]:
+                    - generic [ref=e162]: Discover more
+          - 'button "Next page of list: Explore the five trends Carousel" [ref=e164] [cursor=pointer]'
+      - generic [ref=e168]:
+        - button "Play" [ref=e176] [cursor=pointer]
+        - generic [ref=e179]:
+          - heading "Archive Era" [level=2] [ref=e180]
+          - paragraph [ref=e183]: "In the Archive Era, memories are never flat nor fleeting in a digital void. It honors our instinct to hold on to the things that matter to us: photographs, letters, tickets, and trinkets. And turning them into tactile records with archival type, sentimental imagery, printed ephemera, and paper textures."
+      - generic [ref=e186]:
+        - heading "Archive Era Trending Searches" [level=2] [ref=e189]
+        - generic [ref=e190]:
+          - generic [ref=e191]:
+            - heading "+123%" [level=3] [ref=e192]
+            - paragraph [ref=e194]: Keepsake
+          - generic [ref=e195]:
+            - heading "+94%" [level=3] [ref=e196]
+            - paragraph [ref=e198]: Scrapbooking
+          - generic [ref=e199]:
+            - heading "+249%" [level=3] [ref=e200]
+            - paragraph [ref=e202]: Junk Journal
+      - generic [ref=e205]:
+        - heading "Dig into the Archive Era" [level=2] [ref=e208]
+        - generic [ref=e209]:
+          - generic: "Start of section: Dig into the Archive Era"
+          - paragraph [ref=e212]:
+            - link "Skip to end of “Dig into the Archive Era” section" [ref=e213] [cursor=pointer]:
+              - /url: "#_R_18mpt6H1_"
+          - generic [ref=e215]:
+            - link "AI Effect Discover more (opens in a new tab or window)" [ref=e217] [cursor=pointer]:
+              - /url: https://www.canva.com/templates/EAHX91Olo4g/ai/
+              - generic [ref=e225]:
+                - heading "AI Effect" [level=3] [ref=e226]
+                - paragraph [ref=e228]:
+                  - generic [ref=e229]: Discover more
+              - generic: (opens in a new tab or window)
+            - link "Mobile Video Discover more (opens in a new tab or window)" [ref=e232] [cursor=pointer]:
+              - /url: https://canva.com/templates/EAHXxjfH2M4
+              - generic [ref=e240]:
+                - heading "Mobile Video" [level=3] [ref=e241]
+                - paragraph [ref=e243]:
+                  - generic [ref=e244]: Discover more
+              - generic: (opens in a new tab or window)
+            - link "Code Website Discover more (opens in a new tab or window)" [ref=e247] [cursor=pointer]:
+              - /url: https://canva.com/templates/EAHXvzBKtQc
+              - generic [ref=e255]:
+                - heading "Code Website" [level=3] [ref=e256]
+                - paragraph [ref=e258]:
+                  - generic [ref=e259]: Discover more
+              - generic: (opens in a new tab or window)
+            - link "Font Curation Discover more (opens in a new tab or window)" [ref=e262] [cursor=pointer]:
+              - /url: https://canva.com/templates/EAHXtkwCZ50
+              - generic [ref=e272]:
+                - heading "Font Curation" [level=3] [ref=e273]
+                - paragraph [ref=e275]:
+                  - generic [ref=e276]: Discover more
+              - generic: (opens in a new tab or window)
+            - 'link "Tool: Collage Builder Discover more (opens in a new tab or window)" [ref=e279] [cursor=pointer]':
+              - /url: https://canva.com/templates/EAHXwF0koRc
+              - generic [ref=e289]:
+                - 'heading "Tool: Collage Builder" [level=3] [ref=e290]'
+                - paragraph [ref=e292]:
+                  - generic [ref=e293]: Discover more
+              - generic: (opens in a new tab or window)
+            - link "3D Interactive Elements Discover more (opens in a new tab or window)" [ref=e296] [cursor=pointer]:
+              - /url: https://www.canva.com/design/play?type=TADyKgZrACU&ui=eyJFIjp7IkE_IjoiTCIsIkEiOiJjYW52YXNrZXRjaGZhYmNsZXZlbGFuZG11c2V1bW9mYXJ0dXMifSwiRyI6eyJCIjp0cnVlfX0
+              - generic [ref=e306]:
+                - heading "3D Interactive Elements" [level=3] [ref=e307]
+                - paragraph [ref=e309]:
+                  - generic [ref=e310]: Discover more
+              - generic: (opens in a new tab or window)
+            - link "Audio Curation Discover more (opens in a new tab or window)" [ref=e313] [cursor=pointer]:
+              - /url: https://www.canva.com/design/play?type=TADyKgZrACU&ui=eyJFIjp7IkE_IjoiRiIsIkEiOiJjYW52YWF1ZGlvRFQyMDI3QXJjaGl2ZUVyYSJ9LCJHIjp7IkIiOnRydWV9fQ
+              - generic [ref=e323]:
+                - heading "Audio Curation" [level=3] [ref=e324]
+                - paragraph [ref=e326]:
+                  - generic [ref=e327]: Discover more
+              - generic: (opens in a new tab or window)
+            - link "3D Interactive Elements Discover more (opens in a new tab or window)" [ref=e330] [cursor=pointer]:
+              - /url: https://www.canva.com/design/play?type=TADyKgZrACU&ui=eyJFIjp7IkE_IjoiTCIsIkEiOiJjYW52YXNrZXRjaGZhYm11c2VzYWludHJheW1vbmRmciJ9LCJHIjp7IkIiOnRydWV9fQ
+              - generic [ref=e340]:
+                - heading "3D Interactive Elements" [level=3] [ref=e341]
+                - paragraph [ref=e343]:
+                  - generic [ref=e344]: Discover more
+              - generic: (opens in a new tab or window)
+            - 'link "Print: Poster Discover more (opens in a new tab or window)" [ref=e347] [cursor=pointer]':
+              - /url: https://canva.com/templates/EAHXf1smAF4
+              - generic [ref=e358]:
+                - 'heading "Print: Poster" [level=3] [ref=e359]'
+                - paragraph [ref=e361]:
+                  - generic [ref=e362]: Discover more
+              - generic: (opens in a new tab or window)
+          - paragraph [ref=e365]:
+            - link "Skip to start of “Dig into the Archive Era” section" [ref=e366] [cursor=pointer]:
+              - /url: "#_R_18mpt6_"
+          - generic: "End of section: Dig into the Archive Era"
+      - generic [ref=e371]:
+        - heading "Explore more trends" [level=2] [ref=e374]
+        - generic [ref=e376]:
+          - list "Explore more trends Carousel" [ref=e377]:
+            - listitem [ref=e378]:
+              - link [ref=e380] [cursor=pointer]:
+                - /url: "#codebreaking"
+                - heading "Codebreaking" [level=3] [ref=e391]
+            - listitem [ref=e392]:
+              - link [ref=e394] [cursor=pointer]:
+                - /url: "#slow-burn"
+                - heading "Slow Burn" [level=3] [ref=e405]
+            - listitem [ref=e406]:
+              - link [ref=e408] [cursor=pointer]:
+                - /url: "#rebel-by-design"
+                - heading "Rebel by Design" [level=3] [ref=e419]
+            - listitem [ref=e420]:
+              - link [ref=e422] [cursor=pointer]:
+                - /url: "#wonderstruck"
+                - heading "Wonderstruck" [level=3] [ref=e433]
+            - listitem [ref=e434]:
+              - link [ref=e436] [cursor=pointer]:
+                - /url: "#archive-era"
+                - heading "Archive Era" [level=3] [ref=e447]
+          - 'button "Next page of list: Explore more trends Carousel" [ref=e449] [cursor=pointer]'
+      - generic [ref=e453]:
+        - button "Play" [ref=e461] [cursor=pointer]
+        - generic [ref=e464]:
+          - heading "Codebreaking" [level=2] [ref=e465]
+          - paragraph [ref=e468]: Codebreaking puts personality back into technology. It moves past the standard-issue look, tinkering with expressive interfaces, bitmap fonts, luminous color play, and offbeat imagery. The agenda? Rediscover the optimism in breaking and remaking tech as a tool for self-expression.
+      - generic [ref=e471]:
+        - heading "Codebreaking Trending Searches" [level=2] [ref=e474]
+        - generic [ref=e475]:
+          - generic [ref=e476]:
+            - heading "+334%" [level=3] [ref=e477]
+            - paragraph [ref=e479]: Vibe Coding
+          - generic [ref=e480]:
+            - heading "+20%" [level=3] [ref=e481]
+            - paragraph [ref=e483]: Pixel Art
+          - generic [ref=e484]:
+            - heading "+58%" [level=3] [ref=e485]
+            - paragraph [ref=e487]: Frutiger Aero
+      - generic [ref=e490]:
+        - generic [ref=e491]:
+          - generic [ref=e492]:
+            - heading "Try this Code Generator" [level=2] [ref=e493]
+            - paragraph [ref=e496]: Encrypt a message, customize its look to make the website your own, and explore a new way to express yourself.
+          - link "Try it out (opens in a new tab or window)" [ref=e499] [cursor=pointer]:
+            - /url: https://www.canva.com/templates/EAHXwPAfAxM
+            - generic [ref=e500]: Try it out
+            - generic: (opens in a new tab or window)
+        - generic [ref=e513]:
+          - button [disabled] [expanded] [pressed] [ref=e514]:
+            - heading "Open the Code Generator tool" [level=3] [ref=e516]
+            - paragraph [ref=e525]: Click the button above to access the tool. Step into the world of Codebreaking, experiment with the features, and make something your own.
+          - button [ref=e527] [cursor=pointer]:
+            - heading "Explore the controls panel" [level=3] [ref=e529]
+          - button [ref=e533] [cursor=pointer]:
+            - heading "Publish your creation" [level=3] [ref=e535]
+          - button [ref=e539] [cursor=pointer]:
+            - heading "Share your message" [level=3] [ref=e541]
+      - generic [ref=e547]:
+        - heading "Decode the look" [level=2] [ref=e550]
+        - generic [ref=e551]:
+          - generic: "Start of section: Decode the look"
+          - paragraph [ref=e554]:
+            - link "Skip to end of “Decode the look” section" [ref=e555] [cursor=pointer]:
+              - /url: "#_R_19ept6H1_"
+          - generic [ref=e557]:
+            - link "AI Effect Discover more (opens in a new tab or window)" [ref=e559] [cursor=pointer]:
+              - /url: https://www.canva.com/templates/EAHX9-WigsE/ai/
+              - generic [ref=e569]:
+                - heading "AI Effect" [level=3] [ref=e570]
+                - paragraph [ref=e572]:
+                  - generic [ref=e573]: Discover more
+              - generic: (opens in a new tab or window)
+            - link "Font Curation Discover more (opens in a new tab or window)" [ref=e576] [cursor=pointer]:
+              - /url: https://canva.com/templates/EAHXthSs1I0
+              - generic [ref=e586]:
+                - heading "Font Curation" [level=3] [ref=e587]
+                - paragraph [ref=e589]:
+                  - generic [ref=e590]: Discover more
+              - generic: (opens in a new tab or window)
+            - link "GFX Collection Discover more (opens in a new tab or window)" [ref=e593] [cursor=pointer]:
+              - /url: https://www.canva.com/design/play?type=TADyKgZrACU&ui=eyJFIjp7IkE_IjoiTCIsIkEiOiJzZXQ6bkFIQnV4QWhiNm8ifSwiRyI6eyJCIjp0cnVlfX0
+              - generic [ref=e604]:
+                - heading "GFX Collection" [level=3] [ref=e605]
+                - paragraph [ref=e607]:
+                  - generic [ref=e608]: Discover more
+              - generic: (opens in a new tab or window)
+            - link "Audio Curation Discover more (opens in a new tab or window)" [ref=e611] [cursor=pointer]:
+              - /url: https://www.canva.com/design/play?type=TADyKgZrACU&ui=eyJFIjp7IkE_IjoiRiIsIkEiOiJjYW52YWF1ZGlvRFQyMDI3Q29kZWJyZWFraW5nIn0sIkciOnsiQiI6dHJ1ZX19
+              - generic [ref=e621]:
+                - heading "Audio Curation" [level=3] [ref=e622]
+                - paragraph [ref=e624]:
+                  - generic [ref=e625]: Discover more
+              - generic: (opens in a new tab or window)
+            - link "3D Interactive Elements Discover more (opens in a new tab or window)" [ref=e628] [cursor=pointer]:
+              - /url: https://www.canva.com/design/play?type=TADyKgZrACU&ui=eyJFIjp7IkE_IjoiTCIsIkEiOiJjYW52YWNvZGVicmVha2luZ2J1dHRvbnMifSwiRyI6eyJCIjp0cnVlfX0
+              - generic [ref=e638]:
+                - heading "3D Interactive Elements" [level=3] [ref=e639]
+                - paragraph [ref=e641]:
+                  - generic [ref=e642]: Discover more
+              - generic: (opens in a new tab or window)
+            - link "AIGC Photos Discover more (opens in a new tab or window)" [ref=e645] [cursor=pointer]:
+              - /url: https://www.canva.com/design/play?type=TADyKgZrACU&ui=eyJFIjp7IkE_IjoiTCIsIkEiOiJzZXQ6bkFIWDlSdzlsc1EifSwiRyI6eyJCIjp0cnVlfX0
+              - generic [ref=e656]:
+                - heading "AIGC Photos" [level=3] [ref=e657]
+                - paragraph [ref=e659]:
+                  - generic [ref=e660]: Discover more
+              - generic: (opens in a new tab or window)
+            - link "GFX Collection Discover more (opens in a new tab or window)" [ref=e663] [cursor=pointer]:
+              - /url: https://www.canva.com/design/play?type=TADyKgZrACU&ui=eyJFIjp7IkE_IjoiTCIsIkEiOiJzZXQ6bkFGMHJhZUprNDAifSwiRyI6eyJCIjp0cnVlfX0
+              - generic [ref=e674]:
+                - heading "GFX Collection" [level=3] [ref=e675]
+                - paragraph [ref=e677]:
+                  - generic [ref=e678]: Discover more
+              - generic: (opens in a new tab or window)
+            - link "Motion Elements Collection Discover more (opens in a new tab or window)" [ref=e681] [cursor=pointer]:
+              - /url: https://www.canva.com/design/play?type=TADyKgZrACU&ui=eyJFIjp7IkE_IjoiTCIsIkEiOiJzZXQ6bkFIVExSdk9OZkUifSwiRyI6eyJCIjp0cnVlfX0
+              - generic [ref=e691]:
+                - heading "Motion Elements Collection" [level=3] [ref=e692]
+                - paragraph [ref=e694]:
+                  - generic [ref=e695]: Discover more
+              - generic: (opens in a new tab or window)
+            - 'link "Print: Stickers Discover more (opens in a new tab or window)" [ref=e698] [cursor=pointer]':
+              - /url: https://canva.com/templates/EAHX9c_MSTs
+              - generic [ref=e709]:
+                - 'heading "Print: Stickers" [level=3] [ref=e710]'
+                - paragraph [ref=e712]:
+                  - generic [ref=e713]: Discover more
+              - generic: (opens in a new tab or window)
+            - link "GFX Collection Discover more (opens in a new tab or window)" [ref=e716] [cursor=pointer]:
+              - /url: https://www.canva.com/design/play?type=TADyKgZrACU&ui=eyJFIjp7IkE_IjoiTCIsIkEiOiJzZXQ6bkFFN3pkMTd2OGsifSwiRyI6eyJCIjp0cnVlfX0
+              - generic [ref=e727]:
+                - heading "GFX Collection" [level=3] [ref=e728]
+                - paragraph [ref=e730]:
+                  - generic [ref=e731]: Discover more
+              - generic: (opens in a new tab or window)
+            - 'link "Tool: ASCII Image Maker Discover more (opens in a new tab or window)" [ref=e734] [cursor=pointer]':
+              - /url: https://canva.com/templates/EAHXwIGujE0
+              - generic [ref=e745]:
+                - 'heading "Tool: ASCII Image Maker" [level=3] [ref=e746]'
+                - paragraph [ref=e748]:
+                  - generic [ref=e749]: Discover more
+              - generic: (opens in a new tab or window)
+          - paragraph [ref=e752]:
+            - link "Skip to start of “Decode the look” section" [ref=e753] [cursor=pointer]:
+              - /url: "#_R_19ept6_"
+          - generic: "End of section: Decode the look"
+      - generic [ref=e758]:
+        - heading "Explore more trends" [level=2] [ref=e761]
+        - generic [ref=e763]:
+          - list "Explore more trends Carousel" [ref=e764]:
+            - listitem [ref=e765]:
+              - link [ref=e767] [cursor=pointer]:
+                - /url: "#slow-burn"
+                - heading "Slow Burn" [level=3] [ref=e778]
+            - listitem [ref=e779]:
+              - link [ref=e781] [cursor=pointer]:
+                - /url: "#rebel-by-design"
+                - heading "Rebel by Design" [level=3] [ref=e792]
+            - listitem [ref=e793]:
+              - link [ref=e795] [cursor=pointer]:
+                - /url: "#wonderstruck"
+                - heading "Wonderstruck" [level=3] [ref=e806]
+            - listitem [ref=e807]:
+              - link [ref=e809] [cursor=pointer]:
+                - /url: "#archive-era"
+                - heading "Archive Era" [level=3] [ref=e820]
+            - listitem [ref=e821]:
+              - link [ref=e823] [cursor=pointer]:
+                - /url: "#codebreaking"
+                - heading "Codebreaking" [level=3] [ref=e834]
+          - 'button "Next page of list: Explore more trends Carousel" [ref=e836] [cursor=pointer]'
+      - generic [ref=e840]:
+        - button "Play" [ref=e848] [cursor=pointer]
+        - generic [ref=e851]:
+          - heading "Slow Burn" [level=2] [ref=e852]
+          - paragraph [ref=e855]: "Are you taking your time? Slow Burn makes the case for it, swapping speedy outputs for intricate ornament, typography you can touch, and deliciously imperfect details. It’s a celebration of craft as a human signature: effortful and fulfilling in equal measure."
+      - generic [ref=e858]:
+        - heading "Slow Burn Trending Searches" [level=2] [ref=e861]
+        - generic [ref=e862]:
+          - generic [ref=e863]:
+            - heading "+196%" [level=3] [ref=e864]
+            - paragraph [ref=e866]: Craft Paper
+          - generic [ref=e867]:
+            - heading "+57%" [level=3] [ref=e868]
+            - paragraph [ref=e870]: Brush Stroke
+          - generic [ref=e871]:
+            - heading "+50%" [level=3] [ref=e872]
+            - paragraph [ref=e874]: Craft Night
+      - generic [ref=e877]:
+        - heading "Take your time to design" [level=2] [ref=e880]
+        - generic [ref=e881]:
+          - generic: "Start of section: Take your time to design"
+          - paragraph [ref=e884]:
+            - link "Skip to end of “Take your time to design” section" [ref=e885] [cursor=pointer]:
+              - /url: "#_R_1a2pt6H1_"
+          - generic [ref=e887]:
+            - link "AI Effect Discover more (opens in a new tab or window)" [ref=e889] [cursor=pointer]:
+              - /url: https://www.canva.com/templates/EAHX94Uah4Y/ai/
+              - generic [ref=e899]:
+                - heading "AI Effect" [level=3] [ref=e900]
+                - paragraph [ref=e902]:
+                  - generic [ref=e903]: Discover more
+              - generic: (opens in a new tab or window)
+            - link "Carousel Discover more (opens in a new tab or window)" [ref=e906] [cursor=pointer]:
+              - /url: https://canva.com/templates/EAHX2eEDatE
+              - generic [ref=e917]:
+                - heading "Carousel" [level=3] [ref=e918]
+                - paragraph [ref=e920]:
+                  - generic [ref=e921]: Discover more
+              - generic: (opens in a new tab or window)
+            - 'link "Tool: Hole Puncher Discover more (opens in a new tab or window)" [ref=e924] [cursor=pointer]':
+              - /url: https://canva.com/templates/EAHXxfYfhiI
+              - generic [ref=e935]:
+                - 'heading "Tool: Hole Puncher" [level=3] [ref=e936]'
+                - paragraph [ref=e938]:
+                  - generic [ref=e939]: Discover more
+              - generic: (opens in a new tab or window)
+            - 'link "GFX Collection: Frames Discover more (opens in a new tab or window)" [ref=e942] [cursor=pointer]':
+              - /url: https://www.canva.com/design/play?type=TADyKgZrACU&ui=eyJFIjp7IkE_IjoiTCIsIkEiOiJzZXQ6bkFIWEd0NF9zQTQifSwiRyI6eyJCIjp0cnVlfX0
+              - generic [ref=e953]:
+                - 'heading "GFX Collection: Frames" [level=3] [ref=e954]'
+                - paragraph [ref=e956]:
+                  - generic [ref=e957]: Discover more
+              - generic: (opens in a new tab or window)
+            - link "Font Curation Discover more (opens in a new tab or window)" [ref=e960] [cursor=pointer]:
+              - /url: https://canva.com/templates/EAHXtl1drPo
+              - generic [ref=e970]:
+                - heading "Font Curation" [level=3] [ref=e971]
+                - paragraph [ref=e973]:
+                  - generic [ref=e974]: Discover more
+              - generic: (opens in a new tab or window)
+            - link "Audio Curation Discover more (opens in a new tab or window)" [ref=e977] [cursor=pointer]:
+              - /url: https://www.canva.com/design/play?type=TADyKgZrACU&ui=eyJFIjp7IkE_IjoiRiIsIkEiOiJjYW52YWF1ZGlvRFQyMDI3U2xvd0J1cm4ifSwiRyI6eyJCIjp0cnVlfX0
+              - generic [ref=e987]:
+                - heading "Audio Curation" [level=3] [ref=e988]
+                - paragraph [ref=e990]:
+                  - generic [ref=e991]: Discover more
+              - generic: (opens in a new tab or window)
+            - link "Carousel Discover more (opens in a new tab or window)" [ref=e994] [cursor=pointer]:
+              - /url: https://canva.com/templates/EAHX8h4VyHI
+              - generic [ref=e1004]:
+                - heading "Carousel" [level=3] [ref=e1005]
+                - paragraph [ref=e1007]:
+                  - generic [ref=e1008]: Discover more
+              - generic: (opens in a new tab or window)
+            - link "Photo and Video Collection Discover more (opens in a new tab or window)" [ref=e1011] [cursor=pointer]:
+              - /url: https://www.canva.com/design/play?type=TADyKgZrACU&ui=eyJFIjp7IkE_IjoiTCIsIkEiOiJjYW52YWFpZ2NzbG93YnVybiJ9LCJHIjp7IkIiOnRydWV9fQ
+              - generic [ref=e1022]:
+                - heading "Photo and Video Collection" [level=3] [ref=e1023]
+                - paragraph [ref=e1025]:
+                  - generic [ref=e1026]: Discover more
+              - generic: (opens in a new tab or window)
+            - link "Mobile Video Discover more (opens in a new tab or window)" [ref=e1029] [cursor=pointer]:
+              - /url: https://canva.com/templates/EAHX8HQctc4
+              - generic [ref=e1039]:
+                - heading "Mobile Video" [level=3] [ref=e1040]
+                - paragraph [ref=e1042]:
+                  - generic [ref=e1043]: Discover more
+              - generic: (opens in a new tab or window)
+            - 'link "Print: Invitation Discover more (opens in a new tab or window)" [ref=e1046] [cursor=pointer]':
+              - /url: https://canva.com/templates/EAHXfmqVJU4
+              - generic [ref=e1057]:
+                - 'heading "Print: Invitation" [level=3] [ref=e1058]'
+                - paragraph [ref=e1060]:
+                  - generic [ref=e1061]: Discover more
+              - generic: (opens in a new tab or window)
+          - paragraph [ref=e1064]:
+            - link "Skip to start of “Take your time to design” section" [ref=e1065] [cursor=pointer]:
+              - /url: "#_R_1a2pt6_"
+          - generic: "End of section: Take your time to design"
+      - generic [ref=e1070]:
+        - heading "Explore more trends" [level=2] [ref=e1073]
+        - generic [ref=e1075]:
+          - list "Explore more trends Carousel" [ref=e1076]:
+            - listitem [ref=e1077]:
+              - link [ref=e1079] [cursor=pointer]:
+                - /url: "#rebel-by-design"
+                - heading "Rebel by Design" [level=3] [ref=e1090]
+            - listitem [ref=e1091]:
+              - link [ref=e1093] [cursor=pointer]:
+                - /url: "#wonderstruck"
+                - heading "Wonderstruck" [level=3] [ref=e1104]
+            - listitem [ref=e1105]:
+              - link [ref=e1107] [cursor=pointer]:
+                - /url: "#archive-era"
+                - heading "Archive Era" [level=3] [ref=e1118]
+            - listitem [ref=e1119]:
+              - link [ref=e1121] [cursor=pointer]:
+                - /url: "#codebreaking"
+                - heading "Codebreaking" [level=3] [ref=e1132]
+            - listitem [ref=e1133]:
+              - link [ref=e1135] [cursor=pointer]:
+                - /url: "#slow-burn"
+                - heading "Slow Burn" [level=3] [ref=e1146]
+          - 'button "Next page of list: Explore more trends Carousel" [ref=e1148] [cursor=pointer]'
+      - generic [ref=e1152]:
+        - button "Play" [ref=e1160] [cursor=pointer]
+        - generic [ref=e1163]:
+          - heading "Rebel by Design" [level=2] [ref=e1164]
+          - paragraph [ref=e1167]: Nothing iconic comes from sameness. With loud type, layered collage, spilt-ink marks, spiky bursts, and high-voltage color, Rebel by Design turns its back on sameness with conviction. This isn’t chaos for chaos’ sake; it’s a deliberate refusal to blend in.
+      - generic [ref=e1170]:
+        - heading "Rebel by Design Trending Searches" [level=2] [ref=e1173]
+        - generic [ref=e1174]:
+          - generic [ref=e1175]:
+            - heading "+31%" [level=3] [ref=e1176]
+            - paragraph [ref=e1178]: Punk Poster
+          - generic [ref=e1179]:
+            - heading "+36%" [level=3] [ref=e1180]
+            - paragraph [ref=e1182]: Maximalist
+          - generic [ref=e1183]:
+            - heading "+75%" [level=3] [ref=e1184]
+            - paragraph [ref=e1186]: Get To Know Me
+      - generic [ref=e1189]:
+        - heading "Unleash your rebellious side" [level=2] [ref=e1192]
+        - generic [ref=e1193]:
+          - generic: "Start of section: Unleash your rebellious side"
+          - paragraph [ref=e1196]:
+            - link "Skip to end of “Unleash your rebellious side” section" [ref=e1197] [cursor=pointer]:
+              - /url: "#_R_1ampt6H1_"
+          - generic [ref=e1199]:
+            - link "AI Effect Discover more (opens in a new tab or window)" [ref=e1201] [cursor=pointer]:
+              - /url: https://www.canva.com/templates/EAHX9wvAHYg/ai/
+              - generic [ref=e1211]:
+                - heading "AI Effect" [level=3] [ref=e1212]
+                - paragraph [ref=e1214]:
+                  - generic [ref=e1215]: Discover more
+              - generic: (opens in a new tab or window)
+            - link "Mobile Video Discover more (opens in a new tab or window)" [ref=e1218] [cursor=pointer]:
+              - /url: https://canva.com/templates/EAHX8OiNIKM
+              - generic [ref=e1228]:
+                - heading "Mobile Video" [level=3] [ref=e1229]
+                - paragraph [ref=e1231]:
+                  - generic [ref=e1232]: Discover more
+              - generic: (opens in a new tab or window)
+            - 'link "Tool: Image Distorter Discover more (opens in a new tab or window)" [ref=e1235] [cursor=pointer]':
+              - /url: https://canva.com/templates/EAHXv-Lo4jU
+              - generic [ref=e1245]:
+                - 'heading "Tool: Image Distorter" [level=3] [ref=e1246]'
+                - paragraph [ref=e1248]:
+                  - generic [ref=e1249]: Discover more
+              - generic: (opens in a new tab or window)
+            - link "Audio Curation Discover more (opens in a new tab or window)" [ref=e1252] [cursor=pointer]:
+              - /url: https://www.canva.com/design/play?type=TADyKgZrACU&ui=eyJFIjp7IkE_IjoiRiIsIkEiOiJjYW52YWF1ZGlvRFQyMDI3UmViZWxCeURlc2lnbiJ9LCJHIjp7IkIiOnRydWV9fQ
+              - generic [ref=e1262]:
+                - heading "Audio Curation" [level=3] [ref=e1263]
+                - paragraph [ref=e1265]:
+                  - generic [ref=e1266]: Discover more
+              - generic: (opens in a new tab or window)
+            - link "Font Curation Discover more (opens in a new tab or window)" [ref=e1269] [cursor=pointer]:
+              - /url: https://canva.com/templates/EAHXtpdN43c
+              - generic [ref=e1279]:
+                - heading "Font Curation" [level=3] [ref=e1280]
+                - paragraph [ref=e1282]:
+                  - generic [ref=e1283]: Discover more
+              - generic: (opens in a new tab or window)
+            - link "GFX Collection Discover more (opens in a new tab or window)" [ref=e1286] [cursor=pointer]:
+              - /url: https://www.canva.com/design/play?type=TADyKgZrACU&ui=eyJFIjp7IkE_IjoiTCIsIkEiOiJzZXQ6bkFHTVl5VzhNemcifSwiRyI6eyJCIjp0cnVlfX0
+              - generic [ref=e1297]:
+                - heading "GFX Collection" [level=3] [ref=e1298]
+                - paragraph [ref=e1300]:
+                  - generic [ref=e1301]: Discover more
+              - generic: (opens in a new tab or window)
+            - link "Carousel Discover more (opens in a new tab or window)" [ref=e1304] [cursor=pointer]:
+              - /url: https://canva.com/templates/EAHX8oVZBIQ
+              - generic [ref=e1315]:
+                - heading "Carousel" [level=3] [ref=e1316]
+                - paragraph [ref=e1318]:
+                  - generic [ref=e1319]: Discover more
+              - generic: (opens in a new tab or window)
+            - link "AIGC Photos and Videos Discover more (opens in a new tab or window)" [ref=e1322] [cursor=pointer]:
+              - /url: https://www.canva.com/design/play?type=TADyKgZrACU&ui=eyJFIjp7IkE_IjoiTCIsIkEiOiJjYW52YWFpZ2NyZWJlbGJ5ZGVzaWduIn0sIkciOnsiQiI6dHJ1ZX19
+              - generic [ref=e1333]:
+                - heading "AIGC Photos and Videos" [level=3] [ref=e1334]
+                - paragraph [ref=e1336]:
+                  - generic [ref=e1337]: Discover more
+              - generic: (opens in a new tab or window)
+            - link "GFX Collection Discover more (opens in a new tab or window)" [ref=e1340] [cursor=pointer]:
+              - /url: https://www.canva.com/design/play?type=TADyKgZrACU&ui=eyJFIjp7IkE_IjoiTCIsIkEiOiJzZXQ6bkFIWFpCclBVLTgifSwiRyI6eyJCIjp0cnVlfX0
+              - generic [ref=e1351]:
+                - heading "GFX Collection" [level=3] [ref=e1352]
+                - paragraph [ref=e1354]:
+                  - generic [ref=e1355]: Discover more
+              - generic: (opens in a new tab or window)
+            - 'link "Print: Poster Discover more (opens in a new tab or window)" [ref=e1358] [cursor=pointer]':
+              - /url: https://canva.com/templates/EAHXf-iKSno
+              - generic [ref=e1369]:
+                - 'heading "Print: Poster" [level=3] [ref=e1370]'
+                - paragraph [ref=e1372]:
+                  - generic [ref=e1373]: Discover more
+              - generic: (opens in a new tab or window)
+            - link "GFX Collection Discover more (opens in a new tab or window)" [ref=e1376] [cursor=pointer]:
+              - /url: https://www.canva.com/design/play?type=TADyKgZrACU&ui=eyJFIjp7IkE_IjoiTCIsIkEiOiJzZXQ6bkFHZGZyNnA1X1UifSwiRyI6eyJCIjp0cnVlfX0
+              - generic [ref=e1387]:
+                - heading "GFX Collection" [level=3] [ref=e1388]
+                - paragraph [ref=e1390]:
+                  - generic [ref=e1391]: Discover more
+              - generic: (opens in a new tab or window)
+          - paragraph [ref=e1394]:
+            - link "Skip to start of “Unleash your rebellious side” section" [ref=e1395] [cursor=pointer]:
+              - /url: "#_R_1ampt6_"
+          - generic: "End of section: Unleash your rebellious side"
+      - generic [ref=e1400]:
+        - heading "Explore more trends" [level=2] [ref=e1403]
+        - generic [ref=e1405]:
+          - list "Explore more trends Carousel" [ref=e1406]:
+            - listitem [ref=e1407]:
+              - link [ref=e1409] [cursor=pointer]:
+                - /url: "#wonderstruck"
+                - heading "Wonderstruck" [level=3] [ref=e1420]
+            - listitem [ref=e1421]:
+              - link [ref=e1423] [cursor=pointer]:
+                - /url: "#archive-era"
+                - heading "Archive Era" [level=3] [ref=e1434]
+            - listitem [ref=e1435]:
+              - link [ref=e1437] [cursor=pointer]:
+                - /url: "#codebreaking"
+                - heading "Codebreaking" [level=3] [ref=e1448]
+            - listitem [ref=e1449]:
+              - link [ref=e1451] [cursor=pointer]:
+                - /url: "#slow-burn"
+                - heading "Slow Burn" [level=3] [ref=e1462]
+            - listitem [ref=e1463]:
+              - link [ref=e1465] [cursor=pointer]:
+                - /url: "#rebel-by-design"
+                - heading "Rebel by Design" [level=3] [ref=e1476]
+          - 'button "Next page of list: Explore more trends Carousel" [ref=e1478] [cursor=pointer]'
+      - generic [ref=e1482]:
+        - button "Play" [ref=e1490] [cursor=pointer]
+        - generic [ref=e1493]:
+          - heading "Wonderstruck" [level=2] [ref=e1494]
+          - paragraph [ref=e1497]: Once upon a time, wonder was at the center of it all. Wonderstruck brings back glowing landscapes, ornamental type, illustrated vignettes, and creatures that feel plucked from a dream. It’s a call to fully commit to the idea that magic is everywhere once you decide to see it.
+      - generic [ref=e1500]:
+        - heading "Wonderstruck Trending Searches" [level=2] [ref=e1503]
+        - generic [ref=e1504]:
+          - generic [ref=e1505]:
+            - heading "+720%" [level=3] [ref=e1506]
+            - paragraph [ref=e1508]: Whimsy
+          - generic [ref=e1509]:
+            - heading "+40%" [level=3] [ref=e1510]
+            - paragraph [ref=e1512]: Iridescent
+          - generic [ref=e1513]:
+            - heading "+24%" [level=3] [ref=e1514]
+            - paragraph [ref=e1516]: Golden Hour
+      - generic [ref=e1519]:
+        - heading "Make room for magic" [level=2] [ref=e1522]
+        - generic [ref=e1523]:
+          - generic: "Start of section: Make room for magic"
+          - paragraph [ref=e1526]:
+            - link "Skip to end of “Make room for magic” section" [ref=e1527] [cursor=pointer]:
+              - /url: "#_R_1bapt6H1_"
+          - generic [ref=e1529]:
+            - link "AI Effect Discover more (opens in a new tab or window)" [ref=e1531] [cursor=pointer]:
+              - /url: https://www.canva.com/templates/EAHX9_7Arco/ai/
+              - generic [ref=e1541]:
+                - heading "AI Effect" [level=3] [ref=e1542]
+                - paragraph [ref=e1544]:
+                  - generic [ref=e1545]: Discover more
+              - generic: (opens in a new tab or window)
+            - link "Carousel Discover more (opens in a new tab or window)" [ref=e1548] [cursor=pointer]:
+              - /url: https://canva.com/templates/EAHX8mR3Agw
+              - generic [ref=e1558]:
+                - heading "Carousel" [level=3] [ref=e1559]
+                - paragraph [ref=e1561]:
+                  - generic [ref=e1562]: Discover more
+              - generic: (opens in a new tab or window)
+            - link "Code Website Discover more (opens in a new tab or window)" [ref=e1565] [cursor=pointer]:
+              - /url: https://canva.com/templates/EAHXwOPmL2U
+              - generic [ref=e1576]:
+                - heading "Code Website" [level=3] [ref=e1577]
+                - paragraph [ref=e1579]:
+                  - generic [ref=e1580]: Discover more
+              - generic: (opens in a new tab or window)
+            - link "Audio Curation Discover more (opens in a new tab or window)" [ref=e1583] [cursor=pointer]:
+              - /url: https://www.canva.com/design/play?type=TADyKgZrACU&ui=eyJFIjp7IkE_IjoiRiIsIkEiOiJjYW52YWF1ZGlvRFQyMDI3V29uZGVyc3RydWNrIn0sIkciOnsiQiI6dHJ1ZX19
+              - generic [ref=e1593]:
+                - heading "Audio Curation" [level=3] [ref=e1594]
+                - paragraph [ref=e1596]:
+                  - generic [ref=e1597]: Discover more
+              - generic: (opens in a new tab or window)
+            - link "Font Curation Discover more (opens in a new tab or window)" [ref=e1600] [cursor=pointer]:
+              - /url: https://canva.com/templates/EAHXtqxmp-8
+              - generic [ref=e1610]:
+                - heading "Font Curation" [level=3] [ref=e1611]
+                - paragraph [ref=e1613]:
+                  - generic [ref=e1614]: Discover more
+              - generic: (opens in a new tab or window)
+            - link "AIGC Photos Discover more (opens in a new tab or window)" [ref=e1617] [cursor=pointer]:
+              - /url: https://www.canva.com/design/play?type=TADyKgZrACU&ui=eyJFIjp7IkE_IjoiTCIsIkEiOiJzZXQ6bkFIWHY1ZUxTNHMifSwiRyI6eyJCIjp0cnVlfX0
+              - generic [ref=e1628]:
+                - heading "AIGC Photos" [level=3] [ref=e1629]
+                - paragraph [ref=e1631]:
+                  - generic [ref=e1632]: Discover more
+              - generic: (opens in a new tab or window)
+            - link "Mobile Video Discover more (opens in a new tab or window)" [ref=e1635] [cursor=pointer]:
+              - /url: https://canva.com/templates/EAHX8GzEbJI
+              - generic [ref=e1645]:
+                - heading "Mobile Video" [level=3] [ref=e1646]
+                - paragraph [ref=e1648]:
+                  - generic [ref=e1649]: Discover more
+              - generic: (opens in a new tab or window)
+            - link "GFX Collection Discover more (opens in a new tab or window)" [ref=e1652] [cursor=pointer]:
+              - /url: https://www.canva.com/design/play?type=TADyKgZrACU&ui=eyJFIjp7IkE_IjoiTCIsIkEiOiJzZXQ6bkFIWFlxSHhXTWMifSwiRyI6eyJCIjp0cnVlfX0
+              - generic [ref=e1663]:
+                - heading "GFX Collection" [level=3] [ref=e1664]
+                - paragraph [ref=e1666]:
+                  - generic [ref=e1667]: Discover more
+              - generic: (opens in a new tab or window)
+            - link "3D Interactive Elements Discover more (opens in a new tab or window)" [ref=e1670] [cursor=pointer]:
+              - /url: https://www.canva.com/design/play?type=TADyKgZrACU&ui=eyJFIjp7IkE_IjoiTCIsIkEiOiJjYW52YXdvbmRlcnN0cnVja2NyZWF0dXJlcyJ9LCJHIjp7IkIiOnRydWV9fQ
+              - generic [ref=e1680]:
+                - heading "3D Interactive Elements" [level=3] [ref=e1681]
+                - paragraph [ref=e1683]:
+                  - generic [ref=e1684]: Discover more
+              - generic: (opens in a new tab or window)
+            - 'link "Print: Brochure Discover more (opens in a new tab or window)" [ref=e1687] [cursor=pointer]':
+              - /url: https://canva.com/templates/EAHXf8w2dxo
+              - generic [ref=e1698]:
+                - 'heading "Print: Brochure" [level=3] [ref=e1699]'
+                - paragraph [ref=e1701]:
+                  - generic [ref=e1702]: Discover more
+              - generic: (opens in a new tab or window)
+          - paragraph [ref=e1705]:
+            - link "Skip to start of “Make room for magic” section" [ref=e1706] [cursor=pointer]:
+              - /url: "#_R_1bapt6_"
+          - generic: "End of section: Make room for magic"
+      - generic [ref=e1714]:
+        - generic [ref=e1715]:
+          - heading "There’s more to discover" [level=2] [ref=e1716]
+          - paragraph [ref=e1719]: Revisit the Design Trends reports, references, and creative worlds that got us here.
+        - generic [ref=e1721]:
+          - link "Design Trends 2026 (opens in a new tab or window)" [ref=e1722] [cursor=pointer]:
+            - /url: https://www.canva.com/design-trends/2026/
+            - generic [ref=e1723]: Design Trends 2026
+            - generic: (opens in a new tab or window)
+          - link "Design Trends 2025 (opens in a new tab or window)" [ref=e1725] [cursor=pointer]:
+            - /url: https://www.canva.com/design-trends/2025/
+            - generic [ref=e1726]: Design Trends 2025
+            - generic: (opens in a new tab or window)
+      - generic [ref=e1729]:
+        - heading "Frequently Asked Questions" [level=2] [ref=e1731]
+        - list [ref=e1733]:
+          - listitem [aria-hidden] [ref=e1734]:
+            - separator [ref=e1735]
+          - listitem [ref=e1736]:
+            - heading [level=3] [ref=e1737]:
+              - button [expanded] [ref=e1738] [cursor=pointer]:
+                - paragraph [ref=e1741]: How are Canva’s Design Trends created?
+            - region "How are Canva’s Design Trends created?" [ref=e1743]:
+              - generic [ref=e1744]:
+                - paragraph [ref=e1745]: We analyze millions of searches, plus element and template usage, to spot patterns that help shape our predictions for the year ahead.
+                - paragraph [ref=e1746]
+                - paragraph [ref=e1747]: Our design team keeps our Design Trends ahead of culture by observing how and why our collective visual expression is evolving each year.
+                - paragraph [ref=e1748]
+                - paragraph [ref=e1749]: We then bring the most exciting and impactful trends together and bring them to life in exciting templates so you can use them in your own designs.
+          - listitem [aria-hidden] [ref=e1750]:
+            - separator [ref=e1751]
+    - paragraph [ref=e1753]:
+      - link "Skip to end of footer" [ref=e1754] [cursor=pointer]:
+        - /url: "#_R_2tt6H1_"
+    - contentinfo [ref=e1756]:
+      - generic [ref=e1766]:
+        - generic:
+          - generic [ref=e1769]:
+            - generic:
+              - button "English (US)" [ref=e1775] [cursor=pointer]
+              - generic [ref=e1780]:
+                - generic:
+                  - link "LinkedIn" [ref=e1782] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/company/canva
+                    - generic: (opens in a new tab or window)
+                  - link "Instagram" [ref=e1786] [cursor=pointer]:
+                    - /url: https://www.instagram.com/canva/
+                    - generic: (opens in a new tab or window)
+                  - link "Facebook" [ref=e1790] [cursor=pointer]:
+                    - /url: https://www.facebook.com/canva
+                    - generic: (opens in a new tab or window)
+                  - link "TikTok" [ref=e1794] [cursor=pointer]:
+                    - /url: https://www.tiktok.com/@canva
+                    - generic: (opens in a new tab or window)
+                  - link "Pinterest" [ref=e1798] [cursor=pointer]:
+                    - /url: https://au.pinterest.com/canva/
+                    - generic: (opens in a new tab or window)
+                  - link "X" [ref=e1802] [cursor=pointer]:
+                    - /url: https://x.com/canva
+                    - generic: (opens in a new tab or window)
+                  - link "YouTube" [ref=e1806] [cursor=pointer]:
+                    - /url: https://www.youtube.com/@canva
+                    - generic: (opens in a new tab or window)
+          - generic [ref=e1810]:
+            - generic:
+              - generic [ref=e1813]:
+                - generic:
+                  - link "Privacy" [ref=e1815] [cursor=pointer]:
+                    - /url: https://www.canva.com/policies/privacy-policy/
+                  - link "Terms" [ref=e1819] [cursor=pointer]:
+                    - /url: https://www.canva.com/policies/terms-of-use/
+                  - link "Help" [ref=e1823] [cursor=pointer]:
+                    - /url: https://www.canva.com/help/
+              - paragraph [ref=e1828]: © 2026 All Rights Reserved
+    - paragraph [ref=e1830]:
+      - link "Skip to start of footer" [ref=e1831] [cursor=pointer]:
+        - /url: "#_R_2tt6_"
+  - alert [ref=e1833]

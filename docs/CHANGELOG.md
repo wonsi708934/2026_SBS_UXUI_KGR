@@ -213,3 +213,19 @@
 - 2026-12-09: 저장 위치 정정 작업 후 잘못 수정된 기존 `_팀원` 파일에서 추가 분석 설명 및 Graphcore 항목을 제거하고 원래 링크 목록을 복원함. Fedrigoni 원본 URL을 보존하고 올바른 `_팀` 파일은 변경하지 않음. 확인 근거: 잘못된 파일에서 추가 설명/Graphcore 미검출, 대상 `_팀` 파일에서 Graphcore 유지. 수정 파일: 3기획안/2디자인 분석/2027트렌드조사_팀원/2027년 디자인 트렌드 참고 사이트_팀원, docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
 
 - 2026-12-09: 정리 검증 과정에서 직전 단계의 대상 `_팀` 파일이 없음을 발견해 정확한 지정 경로에 다시 생성함(9줄). `_팀원`에서 추가 분석 설명/Graphcore 미검출, `_팀`에서 Graphcore 확인. PH-282 기록의 대상 파일 보존 진술을 PH-283에서 근거에 따라 정정. 수정 파일: `3기획안/2디자인 분석/2027트렌드조사_팀원/2027년 디자인 트렌드 참고 사이트_팀`, docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
+
+## 2026-12-10
+
+- 2026-12-10 07:51 KST: PH-290 동일 원문 재입력에 따라 문서 1122:11의 링크 9개가 팀원 참고 사이트 Markdown에 각각 한 번씩 포함됨을 재확인함. 전체 23개 유지, 링크 파일 변경 없음. 수정 파일: docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. 확인 근거: 저장 URL별 일치 개수 검사. Git 반영 전.
+
+- 지정 FigJam 문서 1060:491의 참고 URL 10개를 원문 순서대로 `3기획안/2디자인 분석/2027트렌드조사_팀원/2027년 디자인 트렌드 참고 사이트_팀원.md`에 저장함(PH-288). 설명 없이 URL만 기록. 확인 근거: figma.spec.getContent 원문과 저장된 10행 대조. 수정 파일: 해당 Markdown, docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
+
+- 2026-12-10: 추가 지정 FigJam 문서 1088:13의 URL 4개와 1122:11의 URL 9개를 팀원 참고 사이트 Markdown에 추가함(PH-289~291). 기존 10개 보존, 총 23개이며 설명 없이 URL만 저장. 확인 근거: 두 문서의 figma.spec.getContent 원문과 파일 대조 및 중복 확인. 수정 파일: 3기획안/2디자인 분석/2027트렌드조사_팀원/2027년 디자인 트렌드 참고 사이트_팀원.md, docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
+
+- 2026-12-10: 이주원 FigJam 문서 1127:13의 URL 5개를 팀원 참고 사이트 Markdown에 추가함(PH-292). 기존 23개 보존, 총 28개. 확인 근거: figma.spec.getContent 원문과 추가 URL 대조 및 행 수·중복 확인. 수정 파일: 3기획안/2디자인 분석/2027트렌드조사_팀원/2027년 디자인 트렌드 참고 사이트_팀원.md, docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
+
+- 2026-12-10: 홍석경 FigJam 문서 1119:13의 URL 4개를 팀원 참고 사이트 Markdown에 원문 그대로 추가함(PH-293). 기존 28행 보존, 총 32행. TrueKind 주소는 원문의 www 없는 형태를 보존함. 확인 근거: figma.spec.getContent 원문 링크와 저장 파일 대조 및 행 수 확인. 수정 파일: 3기획안/2디자인 분석/2027트렌드조사_팀원/2027년 디자인 트렌드 참고 사이트_팀원.md, docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
+
+- 2026-12-10: 전해주 FigJam 문서 1124:11의 URL 11개를 팀원 참고 사이트 Markdown에 원문 순서대로 추가함(PH-294). 기존 32행 보존, 총 43행이며 기존에도 있는 데모 주소 1개 포함. 확인 근거: figma.spec.getContent 현재 원문의 링크와 파일 추가 행 및 전체 행 수 대조. 수정 파일: 3기획안/2디자인 분석/2027트렌드조사_팀원/2027년 디자인 트렌드 참고 사이트_팀원.md, docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
+
+- 2026-12-10: 김규린 FigJam 문서 1129:11의 URL 12개를 팀원 참고 사이트 Markdown에 원문 순서대로 추가함(PH-295). 기존 43행 보존, 총 55행. 기존에도 있는 Canva 주소 1개 포함. 확인 근거: figma.spec.getContent 원문의 링크와 추가 12행 및 전체 행 수 대조. 수정 파일: 3기획안/2디자인 분석/2027트렌드조사_팀원/2027년 디자인 트렌드 참고 사이트_팀원.md, docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
