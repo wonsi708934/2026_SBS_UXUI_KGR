@@ -1,0 +1,3 @@
+[     706ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://www.figma.com/board/A33ZuBokjM4rBSFgJ5aMaW/%EA%B0%95%EC%9D%98%EC%9E%A5?node-id=1072-492:1
+[     737ms] [LOG] Running frontend commit 83f252cd1433b2c107f69759ba3a9ec25bdacb50 @ https://www.figma.com/board/A33ZuBokjM4rBSFgJ5aMaW/%EA%B0%95%EC%9D%98%EC%9E%A5?node-id=1072-492:498
+[    5907ms] [WARNING] The resource https://www.figma.com/i18n-artifacts/locales/1150bd675c7609fce9e1bf0fe603dbb62dc5c434 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://www.figma.com/board/A33ZuBokjM4rBSFgJ5aMaW/%EA%B0%95%EC%9D%98%EC%9E%A5?node-id=1072-492:1
