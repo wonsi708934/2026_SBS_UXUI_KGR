@@ -1,0 +1,41 @@
+[
+  {
+    "name": "pdf-p3-print-blendz-cup",
+    "file": "pdf-p3-3.png",
+    "rect": [
+      0.5604575163398693,
+      0.11742424242424243,
+      0.16993464052287582,
+      0.12626262626262627
+    ],
+    "filename": "pdf-p3-print-blendz-cup.jpg",
+    "width": 312,
+    "height": 300
+  },
+  {
+    "name": "pdf-p3-print-blendz-wrap",
+    "file": "pdf-p3-3.png",
+    "rect": [
+      0.5604575163398693,
+      0.25252525252525254,
+      0.16993464052287582,
+      0.08164983164983165
+    ],
+    "filename": "pdf-p3-print-blendz-wrap.jpg",
+    "width": 312,
+    "height": 194
+  },
+  {
+    "name": "pdf-p7-print-luxury",
+    "file": "pdf-p7-7.png",
+    "rect": [
+      0.5430283224400871,
+      0.11742424242424243,
+      0.3393246187363834,
+      0.2609427609427609
+    ],
+    "filename": "pdf-p7-print-luxury.jpg",
+    "width": 623,
+    "height": 620
+  }
+]

@@ -2367,7 +2367,8 @@
     "width": 3840,
     "height": 4660,
     "bytes": 831284,
-    "contentType": "image/webp"
+    "contentType": "image/webp",
+    "convertedFilename": "loco-05.jpg"
   },
   {
     "id": 159,
@@ -2382,7 +2383,8 @@
     "width": 3840,
     "height": 3216,
     "bytes": 990716,
-    "contentType": "image/webp"
+    "contentType": "image/webp",
+    "convertedFilename": "loco-06.jpg"
   },
   {
     "id": 160,
@@ -2397,7 +2399,8 @@
     "width": 3840,
     "height": 2560,
     "bytes": 795108,
-    "contentType": "image/webp"
+    "contentType": "image/webp",
+    "convertedFilename": "loco-07.jpg"
   },
   {
     "id": 161,
@@ -2412,7 +2415,8 @@
     "width": 3840,
     "height": 5541,
     "bytes": 1303920,
-    "contentType": "image/webp"
+    "contentType": "image/webp",
+    "convertedFilename": "loco-08.jpg"
   },
   {
     "id": 162,
@@ -2427,7 +2431,8 @@
     "width": 3840,
     "height": 5626,
     "bytes": 876204,
-    "contentType": "image/webp"
+    "contentType": "image/webp",
+    "convertedFilename": "loco-09.jpg"
   },
   {
     "id": 163,
@@ -2442,7 +2447,8 @@
     "width": 3840,
     "height": 2920,
     "bytes": 1386026,
-    "contentType": "image/webp"
+    "contentType": "image/webp",
+    "convertedFilename": "loco-10.jpg"
   },
   {
     "id": 164,
@@ -2847,7 +2853,8 @@
     "width": 3024,
     "height": 4032,
     "bytes": 740676,
-    "contentType": "image/webp"
+    "contentType": "image/webp",
+    "convertedFilename": "blaze-14.jpg"
   },
   {
     "id": 191,
