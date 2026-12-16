@@ -1,0 +1,47 @@
+/* Per-slide pieces that inline coordinates can't express */
+
+/* 05 · scenario markers: beginner = outlined, experienced = filled */
+/* Figma: 38.4px circle with a centred 2.4px stroke → 40.8px outer, shifted by half the stroke */
+.dot-05 { width: 40.8px; height: 40.8px; margin: -1.2px 0 0 -1.2px; border-radius: 50%; border: 2.4px solid var(--red); background: var(--panel); }
+.dot-05.filled { background: var(--red); }
+
+/* 02 · photo: its edges fade into the panel (Figma: four linear gradients, panel colour 100% → 68% at 45% → 0%) */
+.photo-02 { overflow: hidden; }
+.photo-02 img { display: block; width: 264px; height: 171.6px; object-fit: cover; }
+.photo-02 i { position: absolute; --g: #EAE8DF 0%, rgba(234, 232, 223, .68) 45%, rgba(234, 232, 223, 0) 100%; }
+.photo-02 .edge-l { left: 0; top: 0; width: 26px; height: 171.6px; background: linear-gradient(to right, var(--g)); }
+.photo-02 .edge-t { left: 0; top: 0; width: 194.8px; height: 13px; background: linear-gradient(to bottom, var(--g));
+  clip-path: polygon(0 0, 100% 0, 92.14% 100%, 0 100%); }
+.photo-02 .edge-b { left: 0; top: 158.6px; width: 264px; height: 13px; background: linear-gradient(to top, var(--g)); }
+.photo-02 .edge-r { left: 248px; top: 86.7px; width: 16px; height: 84.9px; background: linear-gradient(to left, var(--g));
+  clip-path: polygon(100% 0, 0 12.13%, 0 100%, 100% 100%); }
+
+/* 08 · count chips on the positioning map (Figma strokes sit inside) */
+.chip-08 { position: absolute; box-sizing: border-box; border-radius: 999px; border: 1px solid #8C8A80;
+  font-weight: 700; font-size: 20px; line-height: 32px; text-align: center; color: var(--muted); }
+.chip-08.target { border: 1.5px solid var(--red); color: var(--red); }
+.chip-08.most { border: 0; background: var(--ink); color: #fff; }
+.axis-08 { position: absolute; height: 36px; background: var(--bg); }
+.axis-08 p { position: absolute; left: 0; top: 3px; width: 100%; text-align: center;
+  font-weight: 700; font-size: 22px; line-height: 30.4px; }
+
+/* 12 · before/after pages are windows onto one image; a band of light passes once over the patch */
+.page-12 { background: url("../assets/12-pages.png") no-repeat; background-size: 1150px 647px; }
+.tag-12 { box-sizing: border-box; height: 36px; padding: 6px 16px; font-weight: 700; font-size: 20px; line-height: 24px; color: #fff; }
+.sweep-12 { overflow: hidden; pointer-events: none; }
+.sweep-12::after { content: ""; position: absolute; top: -20%; bottom: -20%; left: 0; width: 60%;
+  transform: translateX(-120%) skewX(-12deg);
+  background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,.55) 50%, rgba(255,255,255,0) 100%); }
+.sweep-12.on::after { animation: sweep-12 1100ms ease-in-out 1 both; }
+@keyframes sweep-12 { from { transform: translateX(-120%) skewX(-12deg); } to { transform: translateX(260%) skewX(-12deg); } }
+.step-12 { width: 534px; height: 127px; border-top: 1px solid var(--rule); box-sizing: border-box; }
+
+/* 13 · tone swatches fan out from the left: they rise while tipped left, then straighten */
+.fan-13 { transform-origin: left bottom; }
+.fan-13[data-fx~="rise"]:not(.on) { transform: translateY(14px) rotate(-8deg); }
+.swatch-13 { position: absolute; left: 0; top: 0; width: 104px; height: 38.4px; box-shadow: inset 0 0 0 1.2px var(--rule); }
+
+/* 15 · dark closing slide */
+.slide.dark { color: #FAF9F4; }
+.dark .pink { color: #FF9B8C; }
+.dark .soft { color: #C7C4BB; }
