@@ -3894,3 +3894,21 @@ if (나머지 연산자 식==0 ){ 더이상 어떤 걸 써야 할지 모르겠�
 - 확인 근거: Figma 원본 3장과 브라우저 렌더링을 대조함. 18장 번호, 탐색, 등장 애니메이션, 320px 화면, 원본 SVG와 Inter Medium 로딩, PDF 18쪽을 브라우저에서 검증함. 기존 15장 본문은 번호 및 참조를 제외하고 일치함.
 - 수정 파일: 1218 능력평가/index.html, 1218 능력평가/css/base.css, 1218 능력평가/css/slides.css, 1218 능력평가/css/fonts.css, 1218 능력평가/assets/closing-grid.svg, 1218 능력평가/fonts/inter/inter-latin-500-normal.woff2, docs/PROMPT_HISTORY.md, docs/CHANGELOG.md
 - 작업 상태: 완료 (Git 반영 전)
+
+### PH-307
+
+- 입력 확인 시각: 2026-12-17 10:42:59 KST (처리 중 확인, 정확한 수신 시각 확인 불가)
+- 원문: 현재 어떤 애니메이션도 적용되지 않은 슬라이드 몇장인지 확인
+- 수행 결과: 전체 18장 중 개별 애니메이션이 없는 슬라이드는 0장임을 확인함.
+- 확인 근거: 1218 능력평가/index.html의 슬라이드 18개에서 공통 전환을 제외한 data-at, data-fx, data-dim-at 속성을 확인함. 각 장에 개별 애니메이션 설정이 3개 이상 있음.
+- 수정 파일: docs/PROMPT_HISTORY.md, docs/CHANGELOG.md
+- 작업 상태: 완료 (Git 반영 전)
+
+### PH-308
+
+- 입력 확인 시각: 2026-12-17 10:43:39 KST (처리 중 확인, 정확한 수신 시각 확인 불가)
+- 원문: 방금 추가한 슬라이드 3장에도 애니메이션 적용했어?
+- 수행 결과: 새 슬라이드 02, 03, 18 모두에 순차 등장 효과가 적용됨을 확인함. 대상 요소는 각각 5개, 5개, 3개임.
+- 확인 근거: 1218 능력평가/index.html의 해당 슬라이드에서 data-at 시각 및 data-fx="rise" 속성을 확인함.
+- 수정 파일: docs/PROMPT_HISTORY.md, docs/CHANGELOG.md
+- 작업 상태: 완료 (Git 반영 전)
