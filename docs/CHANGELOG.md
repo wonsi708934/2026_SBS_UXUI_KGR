@@ -261,3 +261,5 @@
 - 웹 발표자료 전체 18장의 개별 애니메이션 설정을 확인했으며 미적용 슬라이드는 0장임(PH-307). 확인 근거는 1218 능력평가/index.html의 슬라이드별 애니메이션 속성. 수정 파일은 docs/PROMPT_HISTORY.md와 docs/CHANGELOG.md. Git 반영 전.
 
 - 새 슬라이드 02, 03, 18의 순차 등장 효과를 재확인함(PH-308). 확인 근거는 1218 능력평가/index.html의 각 슬라이드에 설정된 등장 시각과 효과. 수정 파일은 docs/PROMPT_HISTORY.md와 docs/CHANGELOG.md. Git 반영 전.
+
+- 브라우저 세션 종료 및 열린 탭·로컬 브라우저 창 여부를 확인함(PH-309). 확인 근거는 브라우저 종료 도구 결과와 로컬 프로세스 창 핸들. 수정 파일은 docs/PROMPT_HISTORY.md와 docs/CHANGELOG.md. Git 반영 전.
