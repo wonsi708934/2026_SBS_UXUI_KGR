@@ -1,0 +1,108 @@
+/* Restored Continuity — portfolio web: stage, effects, HUD, print */
+:root {
+  --bg: #F5F4EF; --ink: #191919; --muted: #575651; --red: #BC392D;
+  --rule: #C5C2B8; --panel: #EAE8DF; --pink: #F2E0DC;
+  --kr: "Noto Sans KR", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+  --en: "Inter", "Noto Sans KR", "Malgun Gothic", sans-serif;
+  --hud: 52px;          /* control bar height under the stage */
+  --fade: 250ms;        /* slide cross-fade */
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #2A2926; overflow: hidden; }
+body { font-family: var(--kr); color: var(--ink); -webkit-font-smoothing: antialiased; }
+button { font: inherit; }
+
+/* ---------- 1920×1080 stage, scaled to fit above the control bar ---------- */
+.viewport { position: fixed; left: 0; top: 0; right: 0; bottom: var(--hud); touch-action: pan-y; }
+.stage { position: absolute; left: 50%; top: 50%; width: 1920px; height: 1080px; transform-origin: center center; transform: translate(-50%, -50%); }
+.slide { position: absolute; inset: 0; overflow: hidden; background: var(--bg);
+  opacity: 0; visibility: hidden; transition: opacity var(--fade) ease, visibility 0s linear var(--fade); }
+.slide.cur { opacity: 1; visibility: visible; transition: opacity var(--fade) ease; z-index: 1; }
+.slide.dark { background: var(--ink); color: var(--bg); }
+.slide * { margin: 0; }
+.slide > *, .abs { position: absolute; }
+.slide p, .slide h1 { white-space: pre; }
+/* the web build of Noto Sans KR has a 0.28em space; Figma's is 0.225em — match Figma's line widths.
+   Set on each text element: an inherited em value would be fixed at the parent's font size. */
+.slide p, .slide h1, .slide span { word-spacing: -.055em; }
+
+.en { font-family: var(--en); font-weight: 700; }
+.slide .en { word-spacing: 0; }
+.b { font-weight: 700; }
+.red { color: var(--red); }
+.muted { color: var(--muted); }
+.fill-ink { background: var(--ink); }
+.fill-rule { background: var(--rule); }
+
+/* ---------- effects (timing comes from data-at / data-dim-at, see js/player.js) ---------- */
+/* rise: fade in and move up into place */
+[data-fx~="rise"] { opacity: 0; transform: translateY(var(--dy, 14px));
+  transition: opacity var(--d, 400ms) ease-out, transform var(--d, 400ms) ease-out; }
+[data-fx~="rise"].on { opacity: 1; transform: none; }
+
+/* draw: lines grow from their origin (HTML: scale, SVG: stroke-dashoffset with pathLength="1") */
+[data-fx~="draw"]:not(line):not(path) { transform: scaleX(0); transform-origin: left center;
+  transition: transform var(--d, 600ms) cubic-bezier(.4, 0, .2, 1); }
+[data-fx~="draw"][data-axis="y"]:not(line):not(path) { transform: scaleY(0); transform-origin: center top; }
+[data-fx~="draw"][data-from-mid]:not(line):not(path) { transform-origin: center center; }
+[data-fx~="draw"].on:not(line):not(path) { transform: none; }
+line[data-fx~="draw"], path[data-fx~="draw"] { stroke-dasharray: 1 1; stroke-dashoffset: 1;
+  transition: stroke-dashoffset var(--d, 600ms) cubic-bezier(.4, 0, .2, 1); }
+line[data-fx~="draw"].on, path[data-fx~="draw"].on { stroke-dashoffset: 0; }
+
+/* grow: a mark grows out of its corner */
+[data-fx~="grow"] { transform: scale(0); transform-origin: 0 0; transition: transform var(--d, 300ms) ease-out; }
+[data-fx~="grow"].on { transform: none; }
+
+/* wipe: a cover pulls away from left to right */
+[data-fx~="wipe"] { clip-path: inset(0 100% 0 0); transition: clip-path var(--d, 900ms) cubic-bezier(.65, 0, .35, 1); }
+[data-fx~="wipe"].on { clip-path: inset(0 0 0 0); }
+
+/* dim: recede so the conclusion stands out (0.4 keeps it readable) */
+[data-dim-at] { transition: opacity var(--d, 400ms) ease, transform var(--d, 400ms) ease-out; }
+[data-dim-at].dim { opacity: .4; }
+
+/* jump straight to a state without animating (skip, back, reduced motion) */
+.slide.instant, .slide.instant * { transition: none !important; animation: none !important; }
+
+/* ---------- control bar, outside the slide ---------- */
+.hud { position: fixed; left: 0; right: 0; bottom: 0; height: var(--hud); display: flex; align-items: center; justify-content: center; gap: 22px;
+  color: #B9B6AC; font: 13px/1 var(--kr); user-select: none; }
+.hud .num { font: 700 13px/1 var(--en); letter-spacing: .04em; min-width: 64px; text-align: right; font-variant-numeric: tabular-nums; }
+.hud .num b { color: #F5F4EF; }
+.dots { display: flex; gap: 4px; }
+.dots button { width: 18px; height: 22px; padding: 0; border: 0; background: none; cursor: pointer; position: relative; }
+.dots button::before { content: ""; position: absolute; left: 5px; top: 7px; width: 8px; height: 8px; border-radius: 50%; background: #55534D; transition: background .2s; }
+.dots button:hover::before { background: #8A877E; }
+.dots button[aria-current="step"]::before { background: var(--red); }
+.replay { height: 32px; padding: 0 14px 0 12px; border: 1px solid #55534D; border-radius: 16px; background: none; color: #E4E2DA; cursor: pointer;
+  display: flex; align-items: center; gap: 6px; font-size: 12px; line-height: 1; min-width: 64px; }
+.replay:hover { border-color: #B9B6AC; }
+.replay i { font-style: normal; font-size: 16px; }
+.hud button:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+
+@media (max-width: 560px) {
+  .hud { gap: 6px; }
+  .dots { display: grid; grid-template-columns: repeat(9, 18px); gap: 0 2px; }
+  .replay { padding: 0 7px; gap: 4px; }
+}
+
+/* ---------- reduced motion, ?still ---------- */
+@media (prefers-reduced-motion: reduce) {
+  :root { --fade: 0ms; }
+}
+:root.still { --fade: 0ms; }
+
+/* ---------- print / PDF: every slide, finished, nothing dimmed ---------- */
+@media print {
+  @page { size: 1920px 1080px; margin: 0; }
+  html, body { background: none; overflow: visible; height: auto; }
+  .viewport { position: static; }
+  .stage { position: static; transform: none !important; width: 1920px; height: auto; }
+  .slide { position: relative; width: 1920px; height: 1080px; opacity: 1 !important; visibility: visible !important; break-after: page; page-break-after: always;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .slide *, .slide { transition: none !important; animation: none !important; }
+  [data-fx], [data-dim-at] { opacity: 1 !important; transform: none !important; clip-path: none !important; }
+  line[data-fx~="draw"], path[data-fx~="draw"] { stroke-dashoffset: 0 !important; }
+  .hud, .no-print { display: none !important; }
+}

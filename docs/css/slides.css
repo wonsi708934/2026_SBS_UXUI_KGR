@@ -1,0 +1,94 @@
+/* Per-slide pieces that inline coordinates can't express */
+
+/* Scenario markers: beginner = outlined, experienced = filled */
+/* Figma: 38.4px circle with a centred 2.4px stroke → 40.8px outer, shifted by half the stroke */
+.dot-05 { width: 40.8px; height: 40.8px; margin: -1.2px 0 0 -1.2px; border-radius: 50%; border: 2.4px solid var(--red); background: var(--panel); }
+.dot-05.filled { background: var(--red); }
+
+/* Torn-paper photo: its edges fade into the panel. */
+.photo-02 { overflow: hidden; }
+.photo-02 img { display: block; width: 264px; height: 171.6px; object-fit: cover; }
+.photo-02 i { position: absolute; --g: #EAE8DF 0%, rgba(234, 232, 223, .68) 45%, rgba(234, 232, 223, 0) 100%; }
+.photo-02 .edge-l { left: 0; top: 0; width: 26px; height: 171.6px; background: linear-gradient(to right, var(--g)); }
+.photo-02 .edge-t { left: 0; top: 0; width: 194.8px; height: 13px; background: linear-gradient(to bottom, var(--g));
+  clip-path: polygon(0 0, 100% 0, 92.14% 100%, 0 100%); }
+.photo-02 .edge-b { left: 0; top: 158.6px; width: 264px; height: 13px; background: linear-gradient(to top, var(--g)); }
+.photo-02 .edge-r { left: 248px; top: 86.7px; width: 16px; height: 84.9px; background: linear-gradient(to left, var(--g));
+  clip-path: polygon(100% 0, 0 12.13%, 0 100%, 100% 100%); }
+
+/* Count chips on the positioning map (Figma strokes sit inside). */
+.chip-08 { position: absolute; box-sizing: border-box; border-radius: 999px; border: 1px solid #8C8A80;
+  font-weight: 700; font-size: 20px; line-height: 32px; text-align: center; color: var(--muted); }
+.chip-08.target { border: 1.5px solid var(--red); color: var(--red); }
+.chip-08.most { border: 0; background: var(--ink); color: #fff; }
+.axis-08 { position: absolute; height: 36px; background: var(--bg); }
+.axis-08 p { position: absolute; left: 0; top: 3px; width: 100%; text-align: center;
+  font-weight: 700; font-size: 22px; line-height: 30.4px; }
+
+/* Before/after pages share one image. A band of light passes once over the patch. */
+.page-12 { background: url("../assets/12-pages.png") no-repeat; background-size: 1150px 647px; }
+.tag-12 { box-sizing: border-box; height: 36px; padding: 6px 16px; font-weight: 700; font-size: 20px; line-height: 24px; color: #fff; }
+.sweep-12 { overflow: hidden; pointer-events: none; }
+.sweep-12::after { content: ""; position: absolute; top: -20%; bottom: -20%; left: 0; width: 60%;
+  transform: translateX(-120%) skewX(-12deg);
+  background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,.55) 50%, rgba(255,255,255,0) 100%); }
+.sweep-12.on::after { animation: sweep-12 1100ms ease-in-out 1 both; }
+@keyframes sweep-12 { from { transform: translateX(-120%) skewX(-12deg); } to { transform: translateX(260%) skewX(-12deg); } }
+.step-12 { width: 534px; height: 127px; border-top: 1px solid var(--rule); box-sizing: border-box; }
+
+/* Tone swatches rise tipped to the left, then straighten. */
+.fan-13 { transform-origin: left bottom; }
+.fan-13[data-fx~="rise"]:not(.on) { transform: translateY(14px) rotate(-8deg); }
+.swatch-13 { position: absolute; left: 0; top: 0; width: 104px; height: 38.4px; box-shadow: inset 0 0 0 1.2px var(--rule); }
+
+/* Dark validation slide */
+.slide.dark { color: #FAF9F4; }
+.dark .pink { color: #FF9B8C; }
+.dark .soft { color: #C7C4BB; }
+
+/* Shared rules for the introduction, contents, and closing slides. */
+.slide-top-rule, .slide-footer-rule { left: 96px; width: 1728px; }
+.slide-top-rule { top: 67.35px; height: 2.1px; }
+.slide-footer-rule { top: 987px; height: 1.2px; }
+.slide-running-head { top: 85.1px; right: 96px; font-size: 19.2px; line-height: 24.6px; }
+.slide-page-number { top: 1001.9px; right: 96px; font-size: 20.4px; line-height: 26.2px; }
+.presenter-card h2, .project-overview :is(h2, h3), .contents-list h2 { word-spacing: -.055em; }
+
+/* 02 · presenter and project */
+.intro-heading { top: 133.9px; left: 96px; font-size: 69.6px; line-height: 89.04px; letter-spacing: -2.34px; }
+.presenter-card { top: 300px; left: 96px; width: 570px; height: 630px; background: var(--panel); }
+.presenter-identity { display: grid; align-content: start; gap: 12px; height: 262px; padding: 48px 54px 0; background: var(--ink); color: #FAF9F4; }
+.presenter-latin-name { color: #FF9B8C; font-size: 24px; line-height: 30.72px; letter-spacing: 1.5px; }
+.presenter-name { font-size: 74px; line-height: 94.72px; letter-spacing: -3px; }
+.presenter-role { font-size: 27px; line-height: 34.56px; letter-spacing: -.4px; }
+.slide .presenter-detail { height: 181.2px; margin: 0 54px; padding-top: 28px; border-top: 1.2px solid var(--rule); }
+.presenter-detail h2 { font-size: 24px; line-height: 31px; }
+.presenter-detail h2 span { display: inline-block; width: 38px; }
+.slide .presenter-detail p { margin-top: 12px; font-size: 27px; line-height: 38px; }
+.project-overview { top: 396px; left: 738px; width: 1086px; display: grid; gap: 12px; }
+.project-intro { padding: 26px 0 20px; border-top: 3.6px solid var(--red); }
+.project-intro h2 { font-size: 26px; line-height: 34px; }
+.slide .project-name { margin-top: 20px; font-size: 70px; line-height: 84px; letter-spacing: -3.7px; }
+.slide .project-item { margin-top: 12px; font-size: 30px; line-height: 42px; }
+.project-callout { height: 99px; padding: 13px 48px; background: var(--panel); }
+.project-callout h3 { font-size: 24px; line-height: 31px; }
+.slide .project-callout p { margin-top: 6px; font-size: 26.4px; line-height: 33.84px; }
+
+/* 03 · contents */
+.contents-heading { top: 121.8px; left: 96px; font-size: 112px; line-height: 134.4px; letter-spacing: -7px; }
+.contents-list { top: 300px; left: 96px; width: 1728px; padding: 0; list-style: none; }
+.contents-list li { display: grid; grid-template-columns: 189px 1fr 249px; align-items: center; height: 162px; border-top: 1.2px solid var(--rule); }
+.contents-number { font-size: 65px; line-height: 83.2px; letter-spacing: -3px; }
+.contents-list h2 { font-size: 42px; line-height: 54px; letter-spacing: -.85px; }
+.slide .contents-list p { margin-top: 4px; font-size: 30px; line-height: 42px; }
+.contents-pages { font: 500 29px/37.12px var(--en); text-align: right; }
+
+/* 18 · closing */
+.closing-message { top: 328.8px; left: 96px; width: 1020px; }
+.closing-message h1 { font-size: 86px; line-height: 116px; letter-spacing: -3.6px; }
+.slide .closing-message .en { margin-top: 40px; font-size: 40px; line-height: 51.2px; letter-spacing: -1.2px; }
+.slide .closing-item { margin-top: 10px; font-size: 26px; line-height: 33.28px; }
+.closing-grid { top: 300.8px; left: 1156.8px; width: 667.2px; height: 571.886px; }
+.closing-grid img { display: block; width: 100%; height: 100%; }
+.closing-grid::before { content: ""; position: absolute; inset: 0 0 auto; border-top: 1px solid var(--rule); }
+.closing-thanks { top: 880.8px; left: 96px; font-size: 32px; line-height: 40.96px; }
