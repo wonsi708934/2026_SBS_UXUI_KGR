@@ -249,3 +249,11 @@
 - 동일 요청 재입력에 따라 다꾸용품 구매 조사 페르소나 31~40번을 추가해 총 40명으로 확장함(PH-303). 기존 프로필 본문을 대조하고 신규 10명의 양식, 연령대, 성별, 직무 및 전체 유형·이름의 중복 여부를 검증함. 수정 파일은 3기획안/2디자인 분석/페르소나.md, docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
 
 - 동일 요청 재입력에 따라 다꾸용품 구매 조사 페르소나 41~50번을 추가해 총 50명으로 확장함(PH-303). 기존 프로필 본문을 대조하고 신규 10명의 양식, 연령대, 성별, 직무 및 전체 유형·이름의 중복 여부를 검증함. 수정 파일은 3기획안/2디자인 분석/페르소나.md, docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.
+
+## 2026-12-17
+
+- Figma의 ‘Restored Continuity’ 발표자료 18장 열람을 기록함(PH-304). 확인 근거는 노드 1002:730 아래 18개 프레임의 표시 텍스트 및 표지 캡처. 수정 파일은 docs/PROMPT_HISTORY.md와 docs/CHANGELOG.md. Git 반영 전.
+
+- 기존 웹 발표자료 15장과 Figma 수정본 18장을 대조해 추가 슬라이드 3장(발표자 및 프로젝트 소개, Contents, 마무리)을 확인함(PH-305). 확인 근거는 1218 능력평가/index.html의 슬라이드 제목 및 순서와 Figma 노드 1002:730의 하위 프레임. 수정 파일은 docs/PROMPT_HISTORY.md와 docs/CHANGELOG.md. Git 반영 전.
+
+- Figma에 추가된 발표자 및 프로젝트 소개, Contents, 마무리 슬라이드를 웹 발표자료에 구현해 총 18장으로 확장함(PH-306). 페이지 번호와 본문 참조, 좁은 화면의 탐색을 갱신함. 확인 근거는 Figma 캡처와 웹 렌더링 대조, 브라우저 탐색·애니메이션 검증 및 PDF 18쪽 확인. 수정 파일: 1218 능력평가/index.html, 1218 능력평가/css/base.css, 1218 능력평가/css/slides.css, 1218 능력평가/css/fonts.css, 1218 능력평가/assets/closing-grid.svg, 1218 능력평가/fonts/inter/inter-latin-500-normal.woff2, docs/PROMPT_HISTORY.md, docs/CHANGELOG.md. Git 반영 전.

@@ -81,6 +81,12 @@ line[data-fx~="draw"].on, path[data-fx~="draw"].on { stroke-dashoffset: 0; }
 .replay i { font-style: normal; font-size: 16px; }
 .hud button:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
 
+@media (max-width: 560px) {
+  .hud { gap: 6px; }
+  .dots { display: grid; grid-template-columns: repeat(9, 18px); gap: 0 2px; }
+  .replay { padding: 0 7px; gap: 4px; }
+}
+
 /* ---------- reduced motion, ?still ---------- */
 @media (prefers-reduced-motion: reduce) {
   :root { --fade: 0ms; }
